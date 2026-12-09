@@ -2,7 +2,9 @@
 
 # Chemscape
 
-**Procedural Chemical Plant Scene Generator & Code-Compliant 3D Industrial Worlds for Embodied AI and Sim2Real**
+**Realistic Virtual Chemical Plant Workshops for Training Humanoid & Industrial Inspection Robots**
+
+*Procedural P&ID-to-3D Scene Generator & Open-Source Simulation-Ready Chemical Workshops (OpenUSD · NVIDIA Isaac Sim · glTF 2.0)*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-0ea5e9.svg?style=flat-square)](LICENSE)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-CC199398%2FChemscape-1d4ed8.svg?style=flat-square)](https://huggingface.co/datasets/CC199398/Chemscape)
@@ -11,43 +13,45 @@
 [![Rusty Valve](https://img.shields.io/badge/Companion-Rusty%20Valve-1e40af.svg?style=flat-square)](https://github.com/rusty-valve/rusty-valve)
 
 <p align="center">
-  <img src="assets/001_preview_isaac.gif" alt="Chemscape Scene 001 Preview" width="88%">
+  <img src="assets/001_preview_isaac.gif" alt="Chemscape Virtual Chemical Plant Workshop for Humanoid and Inspection Robot Training" width="88%">
 </p>
 
 </div>
 
 ---
 
-## Overview
+## Mission: Real-World Chemical Workshops Built for Robot Training
 
-**Chemscape** is a procedural **chemical plant scene generator** and growing open library of **generated 3D chemical plant worlds** built for **Physical AI, mobile navigation, SLAM, and Sim2Real industrial manipulation**.
+**Chemscape** is an open-source **chemical plant scene generator** and growing library of **realistic, physics-ready virtual chemical workshops** specifically engineered for training **humanoid robots** and **industrial inspection robots** (quadrupeds, wheeled AMRs, and mobile manipulators).
 
-Unlike purely generative 3D meshes that produce floating pipes, blocked walkways, and unreachable valves, Chemscape synthesizes complete plant layouts directly from **2D industrial P&IDs** under **22 hard/soft plant-engineering constraints**:
+Standard generative 3D rooms break down in Embodied AI training—pipes float in mid-air, walkways narrow into dead-end collision traps, and valves are placed at impossible heights or buried inside equipment. Every Chemscape workshop is procedurally synthesized from **real 2D industrial P&IDs** and verified against **22 hard/soft chemical-plant engineering codes**, turning real engineering standards directly into **physically grounded robot affordances**:
 
-- **Collision-Free & Physics-Ready**: Full static triangle-mesh `UsdPhysics` colliders across vessels, pumps, floor-mounted steel gantries, pipe racks, stairs, platforms, and flanged pipelines (`361` colliders, `0` geometric collisions in Scene 001).
-- **Navigable by Construction**: Guaranteed `≥ 1.25 m` main maintenance walkways and `≥ 2.20 m` portal pipe-bridge headroom (`+2.36 m` in Scene 001) for quadrupeds (Unitree Go2, Spot), humanoids (G1, H1), and AMRs (Nova Carter).
-- **Manipulation-Ready Valve Affordances**: Every manual valve is placed inside a verified `0.7–1.6 m` reachable SE(3) envelope (`≤ 400 mm` from platform edges, `≥ 100 mm` handle clearance) and exported as structured OpenUSD anchors for drop-in articulated valves from **[Rusty Valve](https://github.com/rusty-valve/rusty-valve)**.
-- **OpenUSD + glTF 2.0 Pipeline**: Distributed as **Z-up binary OpenUSD (`.usd`)** for NVIDIA Isaac Sim / Omniverse and **Y-up glTF 2.0 (`.glb`)** for WebGL, Blender, Genesis, or MuJoCo—complete with an open `glTF → Isaac Sim OpenUSD` exporter (`scripts/export_isaac_usd.py`).
+### Built for Two Core Robotics Training Pipelines
+
+| Target Robot Class | Supported Platforms | Ready-to-Train Tasks in Chemscape Workshops | Engineered Physical Guarantees |
+| :--- | :--- | :--- | :--- |
+| **Humanoid Robots & Mobile Manipulators** | Unitree G1 / H1, Figure-class, mobile bimanual arms | Whole-body loco-manipulation, turning manual ball valves (lever/handwheel), sampling-station operation, climbing/working alongside grated steel platforms (`PLT1`–`PLT3`) | **`23/23` manual valves inside `0.7–1.6 m`** human-ergonomic SE(3) workspace · **`≤ 400 mm`** reach from platform edges · **`≥ 100 mm`** adjacent handle clearance · Drop-in **[Rusty Valve](https://github.com/rusty-valve/rusty-valve)** torque-accurate articulated valve anchors |
+| **Industrial Inspection Robots** | Unitree Go2, Boston Dynamics Spot, ANYmal, Nova Carter (AMR) | Autonomous factory patrol, LiDAR & visual SLAM in dense piping, obstacle-aware navigation under pipe bridges, visual reading of rotameters (`FI-1`–`FI-3`), leak/spill-bund monitoring | **`≥ 1.25 m`** clear maintenance aisles · **`+2.36 m` (`≥ 2.20 m` spec)** overhead pipe-bridge headroom · **`0`** ceiling hanger rods · **`361`** full static `UsdPhysics` triangle-mesh colliders & **`0`** geometric collisions |
 
 <p align="center">
-  <img src="assets/001_gantry_bridge.png" alt="Code-Compliant Geometry and Physical Affordances" width="96%">
+  <img src="assets/001_gantry_bridge.png" alt="Code-Compliant Geometry and Robot Affordances" width="96%">
 </p>
 
 ---
 
-## Generated Scene Catalog
+## Generated Virtual Chemical Workshops
 
 Large 3D assets (`.usd`, `.glb`) are hosted on [Hugging Face Datasets](https://huggingface.co/datasets/CC199398/Chemscape) to keep this GitHub repository lightweight and fast to clone.
 
-| Scene ID | Industrial Process | Footprint (m) | Equipment | Pipelines | Valves / Inst. | Code Audit | Status |
+| Scene ID | Virtual Chemical Workshop | Footprint (m) | Equipment | Pipelines | Trainable Valve Anchors | Code Audit | Status |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| [`001_resin_purification_pilot`](scenes/001_resin_purification_pilot/README.md) | Fine-Chemical Resin Purification Pilot Plant | `17.0 × 10.0 × 4.4` | 19 | 37 (`162.8 m`) | 30 (`23` manual) | **100%** (`0` collisions) | ✅ **Released** |
+| [`001_resin_purification_pilot`](scenes/001_resin_purification_pilot/README.md) | Fine-Chemical Resin Purification Pilot Workshop | `17.0 × 10.0 × 4.4` | 19 | 37 (`162.8 m`) | 30 (`23` manual) | **100%** (`0` collisions) | ✅ **Released** |
 | `002_distillation_column_farm` | Multi-Column Distillation & Dual-Tier Pipe Rack | — | — | — | — | — | 🔜 Upcoming |
 | `003_battery_recycling_skid` | Hydrometallurgical Precipitation & 6-Column Ion Exchange | — | — | — | — | — | 🔜 Upcoming |
-| `004_bio_desulfurization_tower` | Biogas Desulfurization & Scrubber Skid | — | — | — | — | — | 🔜 Upcoming |
+| `004_bio_desulfurization_tower` | Biogas Desulfurization & Scrubber Workshop | — | — | — | — | — | 🔜 Upcoming |
 | `005_rto_thermal_oxidizer` | Regenerative Thermal Oxidizer (3-Chamber RTO) | — | — | — | — | — | 🔜 Upcoming |
 
-> **Explore in your browser (zero install):** Open the interactive [Chemscape 3D Viewer Space](https://huggingface.co/spaces/CC199398/Chemscape) to orbit the plant, toggle pipeline services, inspect valve ergonomics, and audit all 22 engineering checks.
+> **Inspect the workshop in your browser (zero install):** Open the interactive [Chemscape 3D Viewer Space](https://huggingface.co/spaces/CC199398/Chemscape) to orbit the workshop, inspect every robot-reachable valve's Z-up coordinates, toggle pipeline services, and audit all 22 engineering constraints.
 
 <p align="center">
   <img src="assets/001_overview.png" alt="Interactive WebGL Overview and Code Audit" width="96%">
@@ -65,13 +69,13 @@ cd Chemscape
 pip install -r requirements.txt
 ```
 
-### 2. Download Scene 001 from Hugging Face
+### 2. Download Virtual Workshop 001 from Hugging Face
 
 ```bash
 python scripts/download_scene.py --scene 001_resin_purification_pilot
 ```
 
-This downloads `plant_isaac.usd` (`5.25 MB`), `plant.glb` (`16.25 MB`), and structured metadata into `./downloads/scenes/001_resin_purification_pilot/`.
+Downloads `plant_isaac.usd` (`5.25 MB`), `plant.glb` (`16.25 MB`), and full robot-affordance metadata into `./downloads/scenes/001_resin_purification_pilot/`.
 
 ### 3. Launch in NVIDIA Isaac Sim (4.2 / 4.5 / 5.0+)
 
@@ -89,32 +93,32 @@ This downloads `plant_isaac.usd` (`5.25 MB`), `plant.glb` (`16.25 MB`), and stru
       --robot go2 `
       --camera MainAisle_PipeBridge
   ```
-- **Zero-code GUI option:** Open `downloads/scenes/001_resin_purification_pilot/plant_isaac.usd` via `File → Open` in Isaac Sim, switch cameras under `Perspective → Cameras`, and drag any robot onto the main walkway (`X=8.2, Y=3.55, Z=0.42`).
+- **Training Humanoid Robots (Unitree G1 / H1, etc.):** Open `downloads/scenes/001_resin_purification_pilot/plant_isaac.usd` directly in Isaac Sim (or launch with `--robot none`), then spawn your humanoid asset onto the main walkway (`X=8.2, Y=3.55, Z=0.0`) or directly in front of the resin column (`A003`) and solvent bay (`D001`–`D005`) valve banks.
 
 CLI flags:
-- `--robot`: `go2` (Unitree Go2), `spot` (Boston Dynamics Spot), `carter` (Nova Carter), or `none`
+- `--robot`: `go2` (Unitree Go2 quadruped), `spot` (Boston Dynamics Spot), `carter` (Nova Carter AMR), or `none` (bring your own humanoid / custom robot)
 - `--camera`: `Hero_Isometric`, `MainAisle_PipeBridge`, `SolventBay_Gantry`, `ResinColumn_Valves`, `Quadruped_EyeLevel_Walkway`
-- `--headless`: Run headless for cloud batch rendering or RL training
+- `--headless`: Run headless for parallel RL / VLA training and cloud batch data collection
 
 ---
 
-## Articulated Valve Anchors & Rusty Valve Integration
+## Humanoid Manipulation: Valve Anchors & Rusty Valve Integration
 
-Every OpenUSD scene exports `/World/ChemScape_PilotPlant/Interactive_Valves_Anchors` with exact **Z-up meter poses** and custom USD attributes:
+Every OpenUSD workshop exports `/World/ChemScape_PilotPlant/Interactive_Valves_Anchors` with exact **Z-up meter poses** and structured manipulation metadata for every inline valve and instrument:
 
 - `chemscape:valveTag` (e.g., `V-R0`, `V-MW`, `V-T1`)
 - `chemscape:deviceKind` (`ball`, `drain`, `check`, `rota`)
 - `chemscape:pipeline` (e.g., `PL-A00305`)
 - `chemscape:dn` (nominal diameter in mm, e.g., `25`)
-- `chemscape:ergoHeightM` (ergonomic height above floor or platform, `0.70–1.60 m`)
+- `chemscape:ergoHeightM` (height above floor or operator platform, `0.70–1.60 m`)
 
-Inspect all 30 manipulation targets locally without Isaac Sim:
+Inspect all 30 manipulation/inspection targets locally without Isaac Sim:
 
 ```bash
 python scripts/inspect_valves.py --scene 001_resin_purification_pilot
 ```
 
-Or iterate them directly in Isaac Sim to mount articulated `PhysicsRevoluteJoint` valves from **[Rusty Valve](https://github.com/rusty-valve/rusty-valve)**:
+Or iterate them directly in Isaac Sim to swap in torque-calibrated, articulated `PhysicsRevoluteJoint` valves from **[Rusty Valve](https://github.com/rusty-valve/rusty-valve)** for humanoid RL / VLA policy training:
 
 ```python
 import omni.usd
@@ -132,18 +136,18 @@ for prim in root.GetChildren():
 
 ---
 
-## Generator Architecture & Open-Source Roadmap
+## Scene Generator Architecture & Open-Source Roadmap
 
-Chemscape's P&ID-to-3D generation pipeline consists of four stages:
+Chemscape turns real chemical engineering specifications into diverse, Sim2Real-ready training workshops:
 
 ```text
-2D P&ID & Equipment Spec ──▶ Spatial Layout & Rules Engine (22 Hard/Soft Constraints)
+2D P&ID & Equipment Spec ──▶ Spatial Layout & Rules Engine (22 Hard/Soft Engineering Constraints)
                          ──▶ Orthogonal SE(3) Auto-Piping & Floor-Gantry Support Synthesis
-                         ──▶ OpenUSD / glTF / WebGL Export (Isaac Sim + Rusty Valve Anchors)
+                         ──▶ OpenUSD / glTF / WebGL Export (Isaac Sim + Humanoid & Inspection Targets)
 ```
 
-- ✅ **Released now**: Generated Scene `001_resin_purification_pilot` (`.usd`, `.glb`, metadata, audit report), multi-scene downloader/launcher, valve affordance inspector, and `scripts/export_isaac_usd.py` (`glTF → Z-up Isaac Sim OpenUSD` compiler).
-- 🔜 **Next releases**: Additional P&ID-generated industrial plant scenes (distillation columns, hydrometallurgical battery recycling skids, biogas scrubbers, RTO units), MuJoCo MJCF exports, and modular open-source releases of the procedural layout/routing generator components.
+- ✅ **Released now**: Virtual Workshop `001_resin_purification_pilot` (`.usd`, `.glb`, metadata, audit report), multi-scene downloader & Isaac Sim launcher, valve affordance inspector, and `scripts/export_isaac_usd.py` (`glTF → Z-up Isaac Sim OpenUSD` exporter).
+- 🔜 **Next releases**: More P&ID-generated virtual chemical workshops (distillation column farms, battery recycling skids, biogas scrubbers, RTO units), MuJoCo MJCF exports, randomized workshop topologies for Sim2Real domain randomization, and modular generator components.
 
 ---
 
@@ -154,30 +158,30 @@ Chemscape/
 ├── README.md
 ├── LICENSE                            # MIT
 ├── requirements.txt
-├── scenes_index.json                  # Master catalog for all released worlds
+├── scenes_index.json                  # Master catalog of all released virtual workshops
 ├── assets/                            # Lightweight preview renders & GIFs
 ├── scripts/
-│   ├── download_scene.py              # Download one or all scenes from Hugging Face
+│   ├── download_scene.py              # Download one or all workshops from Hugging Face
 │   ├── launch_isaac_sim.py            # Multi-scene Isaac Sim launcher + robot spawner
-│   ├── inspect_valves.py              # Inspect SE(3) valve affordances & coordinates
+│   ├── inspect_valves.py              # Inspect SE(3) valve affordances & inspection targets
 │   └── export_isaac_usd.py            # Convert Chemscape plant.glb + meta -> Isaac Sim OpenUSD
 └── scenes/
     └── 001_resin_purification_pilot/
-        ├── README.md                  # Scene specification & OpenUSD stage hierarchy
+        ├── README.md                  # Workshop spec, robot zones & OpenUSD stage hierarchy
         ├── scene_meta.json            # Equipment, pipelines, nozzles, bounding boxes
-        ├── valve_anchors.json         # 30 inline valve/instrument coordinates (Z-up & Y-up)
-        └── rules_report.json          # 22-check engineering & affordance audit
+        ├── valve_anchors.json         # 30 valve/instrument coordinates (Z-up & Y-up)
+        └── rules_report.json          # 22-check engineering & robot-affordance audit
 ```
 
 ---
 
 ## Citation
 
-If you use **Chemscape** in robotics research, Sim2Real benchmarks, or world-model evaluation, please cite:
+If you use **Chemscape** in humanoid robotics, industrial inspection, Sim2Real benchmarks, or world-model research, please cite:
 
 ```bibtex
 @misc{chemscape_2026,
-  title        = {Chemscape: Procedural Chemical Plant Scene Generator and Code-Compliant 3D Worlds for Embodied AI},
+  title        = {Chemscape: Realistic Virtual Chemical Plant Workshops and Procedural Scene Generator for Training Humanoid and Inspection Robots},
   author       = {Dai, Yuqing and Chemscape Contributors},
   year         = {2026},
   howpublished = {\url{https://github.com/daiyuqing98/Chemscape}},
@@ -187,4 +191,4 @@ If you use **Chemscape** in robotics research, Sim2Real benchmarks, or world-mod
 
 ## License
 
-Released under the [MIT License](LICENSE). All released 3D scene assets (`.usd`, `.glb`), structured metadata, and scripts are free for academic and commercial use.
+Released under the [MIT License](LICENSE). All released virtual chemical workshops (`.usd`, `.glb`), structured metadata, and scripts are free for academic and commercial robotics training.
