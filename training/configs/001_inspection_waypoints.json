@@ -1,0 +1,216 @@
+{
+  "scene_id": "001_resin_purification_pilot",
+  "coordinate_system": "Isaac Sim Z-up meters",
+  "robot_defaults": {
+    "go2": {
+      "spawn_zup_m": [
+        10.8,
+        3.3,
+        0.42
+      ],
+      "spawn_yaw_deg": 180.0,
+      "body_radius_m": 0.35
+    },
+    "spot": {
+      "spawn_zup_m": [
+        10.8,
+        3.3,
+        0.65
+      ],
+      "spawn_yaw_deg": 180.0,
+      "body_radius_m": 0.42
+    },
+    "carter": {
+      "spawn_zup_m": [
+        10.8,
+        3.3,
+        0.05
+      ],
+      "spawn_yaw_deg": 180.0,
+      "body_radius_m": 0.45
+    }
+  },
+  "waypoints": [
+    {
+      "id": "WP01_MainAisle_Start",
+      "pos_zup_m": [
+        10.8,
+        3.3,
+        0.0
+      ],
+      "yaw_deg": 180.0,
+      "kind": "patrol",
+      "dwell_s": 0.0,
+      "min_clearance_m": 1.485,
+      "nearest_obstacle": "GNT3",
+      "inspect_targets": [],
+      "description": "Start on main maintenance aisle facing west toward GNT2 pipe bridge"
+    },
+    {
+      "id": "WP02_MainAisle_Mid",
+      "pos_zup_m": [
+        8.2,
+        3.3,
+        0.0
+      ],
+      "yaw_deg": 180.0,
+      "kind": "patrol",
+      "dwell_s": 0.0,
+      "min_clearance_m": 0.68,
+      "nearest_obstacle": "GNT3",
+      "inspect_targets": [
+        "GNT3"
+      ],
+      "description": "Mid main aisle approaching +2.36 m portal pipe bridge GNT2"
+    },
+    {
+      "id": "WP03_Under_PipeBridge_GNT2",
+      "pos_zup_m": [
+        5.75,
+        3.48,
+        0.0
+      ],
+      "yaw_deg": 180.0,
+      "kind": "corridor",
+      "dwell_s": 0.0,
+      "min_clearance_m": 0.49,
+      "nearest_obstacle": "GNT2_leg",
+      "inspect_targets": [
+        "GNT2"
+      ],
+      "description": "Passing directly beneath GNT2 +2.36 m portal pipe bridge"
+    },
+    {
+      "id": "WP04_SolventBay_NorthAisle",
+      "pos_zup_m": [
+        3.2,
+        3.55,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspection",
+      "dwell_s": 2.0,
+      "min_clearance_m": 0.57,
+      "nearest_obstacle": "GNT1",
+      "inspect_targets": [
+        "BUND",
+        "GNT1",
+        "D001",
+        "D005"
+      ],
+      "description": "Inspecting solvent drums (D001-D005), 3-tier gantry GNT1 & spill bund BUND"
+    },
+    {
+      "id": "WP05_WestAisle_Pump_PD001",
+      "pos_zup_m": [
+        1.6,
+        5.2,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "kind": "inspection",
+      "dwell_s": 2.0,
+      "min_clearance_m": 1.19,
+      "nearest_obstacle": "PD001",
+      "inspect_targets": [
+        "PD001",
+        "A005"
+      ],
+      "description": "Inspecting diaphragm pump PD001 & buffer tank A005"
+    },
+    {
+      "id": "WP06_NorthAisle_MeteringPump",
+      "pos_zup_m": [
+        5.8,
+        6.7,
+        0.0
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspection",
+      "dwell_s": 2.0,
+      "min_clearance_m": 0.74,
+      "nearest_obstacle": "STD3",
+      "inspect_targets": [
+        "PM001",
+        "PSV1",
+        "BFA"
+      ],
+      "description": "Inspecting metering pump PM001, PSV1 & bag filter BFA"
+    },
+    {
+      "id": "WP07_Sampling_And_Column",
+      "pos_zup_m": [
+        7.55,
+        6.45,
+        0.0
+      ],
+      "yaw_deg": 15.0,
+      "kind": "inspection",
+      "dwell_s": 2.0,
+      "min_clearance_m": 0.721,
+      "nearest_obstacle": "SAMPLE",
+      "inspect_targets": [
+        "SAMPLE",
+        "A003",
+        "V-MW"
+      ],
+      "description": "Inspecting sampling station SAMPLE & resin column A003 bottom valves"
+    },
+    {
+      "id": "WP08_Column_Rotameters",
+      "pos_zup_m": [
+        10.6,
+        5.85,
+        0.0
+      ],
+      "yaw_deg": 130.0,
+      "kind": "inspection",
+      "dwell_s": 2.0,
+      "min_clearance_m": 1.012,
+      "nearest_obstacle": "C001",
+      "inspect_targets": [
+        "A003",
+        "PLT2",
+        "C001"
+      ],
+      "description": "Visual inspection of rotameters FI-1 / FI-3 & operator platform PLT2"
+    },
+    {
+      "id": "WP09_Downstream_Vessels",
+      "pos_zup_m": [
+        12.7,
+        5.1,
+        0.0
+      ],
+      "yaw_deg": -25.0,
+      "kind": "inspection",
+      "dwell_s": 2.0,
+      "min_clearance_m": 1.286,
+      "nearest_obstacle": "A007",
+      "inspect_targets": [
+        "A006",
+        "A007"
+      ],
+      "description": "Inspecting downstream distillation & washing vessels A006 / A007"
+    },
+    {
+      "id": "WP10_Downstream_Filter_Pump",
+      "pos_zup_m": [
+        13.6,
+        2.25,
+        0.0
+      ],
+      "yaw_deg": 15.0,
+      "kind": "inspection",
+      "dwell_s": 2.0,
+      "min_clearance_m": 1.566,
+      "nearest_obstacle": "A007",
+      "inspect_targets": [
+        "PD003",
+        "BFB",
+        "PROD"
+      ],
+      "description": "Inspecting downstream diaphragm pump PD003, bag filter BFB & outlet PROD"
+    }
+  ]
+}

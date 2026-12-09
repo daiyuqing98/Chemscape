@@ -136,6 +136,15 @@ for prim in root.GetChildren():
 
 ---
 
+## Robot Training Suite (Isaac Lab & Rusty Valve)
+
+Ready-to-run training code and geometrically verified task configs live in [`training/`](training/README.md):
+
+- **Unitree Go2 Inspection Patrol (`training/go2_inspection/`)**: Isaac Lab parallel RL environment (`chemscape_go2_env_cfg.py`) + PPO training & preview script (`train_go2_inspection.py`) using 10 collision-free patrol waypoints (`min clearance ≥ 0.49 m`) and 3D RayCaster LiDAR.
+- **Unitree G1 Humanoid Valve Manipulation (`training/humanoid_valves/`)**: Verified floor-standing poses for all 17 ground-level manual ball valves (`configs/001_humanoid_valve_tasks.json`) + `mount_rusty_valves.py` to mount articulated `PhysicsRevoluteJoint` valves (or your **[Rusty Valve](https://github.com/rusty-valve/rusty-valve)** USD assets) and spawn Unitree G1 facing the target valve.
+
+---
+
 ## Scene Generator Architecture & Open-Source Roadmap
 
 Chemscape turns real chemical engineering specifications into diverse, Sim2Real-ready training workshops:
@@ -165,6 +174,11 @@ Chemscape/
 │   ├── launch_isaac_sim.py            # Multi-scene Isaac Sim launcher + robot spawner
 │   ├── inspect_valves.py              # Inspect SE(3) valve affordances & inspection targets
 │   └── export_isaac_usd.py            # Convert Chemscape plant.glb + meta -> Isaac Sim OpenUSD
+├── training/
+│   ├── README.md                      # Isaac Lab Go2 inspection & G1 humanoid training guide
+│   ├── configs/                       # Collision-free patrol waypoints & humanoid stance poses
+│   ├── go2_inspection/                # Unitree Go2 Isaac Lab RL env + rsl_rl PPO trainer
+│   └── humanoid_valves/               # Articulated valve mounting (Rusty Valve) + Unitree G1 spawn
 └── scenes/
     └── 001_resin_purification_pilot/
         ├── README.md                  # Workshop spec, robot zones & OpenUSD stage hierarchy

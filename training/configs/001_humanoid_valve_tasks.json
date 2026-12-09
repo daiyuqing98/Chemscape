@@ -1,0 +1,395 @@
+{
+  "scene_id": "001_resin_purification_pilot",
+  "coordinate_system": "Isaac Sim Z-up meters",
+  "target_robots": [
+    "Unitree G1",
+    "Unitree H1",
+    "Mobile Bimanual Manipulator"
+  ],
+  "stand_offset_m": 0.55,
+  "total_floor_ball_valves": 17,
+  "tier1_recommended_starters": [
+    "V-T007",
+    "V-M",
+    "V-M1'",
+    "V-H",
+    "V-T1",
+    "V-MW"
+  ],
+  "tasks": [
+    {
+      "valve_tag": "V-T007",
+      "description": "To Washing Vessel A007",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_T007",
+      "pipeline": "PL-D00701",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        13.714,
+        4.2,
+        1.1956
+      ],
+      "ergonomic_height_m": 1.196,
+      "recommended_stand_zup_m": [
+        13.164,
+        4.2,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 0.0,
+      "stand_clearance_m": 0.725,
+      "nearest_obstacle": "A007",
+      "difficulty_tier": "tier1_open"
+    },
+    {
+      "valve_tag": "V-M",
+      "description": "Outlet Header Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M",
+      "pipeline": "PL-A00305",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        9.2,
+        7.15,
+        1.5606
+      ],
+      "ergonomic_height_m": 1.561,
+      "recommended_stand_zup_m": [
+        9.2,
+        6.6,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 90.0,
+      "stand_clearance_m": 0.693,
+      "nearest_obstacle": "PLT2",
+      "difficulty_tier": "tier1_open"
+    },
+    {
+      "valve_tag": "V-M1'",
+      "description": "Methanol Drum A Outlet",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M1_",
+      "pipeline": "PL-D00102",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        2.757,
+        0.62,
+        1.1394
+      ],
+      "ergonomic_height_m": 1.139,
+      "recommended_stand_zup_m": [
+        3.299,
+        0.716,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": -170.0,
+      "stand_clearance_m": 0.659,
+      "nearest_obstacle": "BUND",
+      "difficulty_tier": "tier1_open"
+    },
+    {
+      "valve_tag": "V-H",
+      "description": "Buffer Tank Outlet Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_H",
+      "pipeline": "PL-A00502",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        4.28922,
+        5.3,
+        0.74
+      ],
+      "ergonomic_height_m": 0.74,
+      "recommended_stand_zup_m": [
+        3.936,
+        5.721,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": -50.0,
+      "stand_clearance_m": 0.654,
+      "nearest_obstacle": "STD3",
+      "difficulty_tier": "tier1_open"
+    },
+    {
+      "valve_tag": "V-T1",
+      "description": "Dissolving Tank Outlet Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_T1",
+      "pipeline": "PL-A00101",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        5.0525,
+        8.15,
+        0.76
+      ],
+      "ergonomic_height_m": 0.76,
+      "recommended_stand_zup_m": [
+        5.148,
+        8.692,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": -100.0,
+      "stand_clearance_m": 0.578,
+      "nearest_obstacle": "STD2",
+      "difficulty_tier": "tier1_open"
+    },
+    {
+      "valve_tag": "V-MW",
+      "description": "Sampling Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_MW",
+      "pipeline": "PL-A00306",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        8.9394,
+        7.3701,
+        1.2
+      ],
+      "ergonomic_height_m": 1.2,
+      "recommended_stand_zup_m": [
+        8.939,
+        6.82,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 90.0,
+      "stand_clearance_m": 0.473,
+      "nearest_obstacle": "PLT2",
+      "difficulty_tier": "tier1_open"
+    },
+    {
+      "valve_tag": "V-T",
+      "description": "Dissolving Tank Feed Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_T",
+      "pipeline": "PL-A00503",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        3.05,
+        8.15,
+        1.4406
+      ],
+      "ergonomic_height_m": 1.441,
+      "recommended_stand_zup_m": [
+        2.775,
+        8.626,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": -60.0,
+      "stand_clearance_m": 0.45,
+      "nearest_obstacle": "STD1",
+      "difficulty_tier": "tier2_constrained"
+    },
+    {
+      "valve_tag": "V-PtR",
+      "description": "Process Water Make-up Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_PtR",
+      "pipeline": "DW-U00101",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        2.45028,
+        8.4106,
+        0.76
+      ],
+      "ergonomic_height_m": 0.76,
+      "recommended_stand_zup_m": [
+        2.804,
+        8.832,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": -130.0,
+      "stand_clearance_m": 0.426,
+      "nearest_obstacle": "STD2",
+      "difficulty_tier": "tier2_constrained"
+    },
+    {
+      "valve_tag": "V-RtD",
+      "description": "To Filtrate Receiver C001",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_RtD",
+      "pipeline": "PL-C00101",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        9.45,
+        5.1,
+        1.5694
+      ],
+      "ergonomic_height_m": 1.569,
+      "recommended_stand_zup_m": [
+        10.0,
+        5.1,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 180.0,
+      "stand_clearance_m": 0.401,
+      "nearest_obstacle": "C001",
+      "difficulty_tier": "tier2_constrained"
+    },
+    {
+      "valve_tag": "V-LNB",
+      "description": "Nitrogen Main Isolation Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_LNB",
+      "pipeline": "LN-D00502",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        0.4875,
+        2.71,
+        1.35
+      ],
+      "ergonomic_height_m": 1.35,
+      "recommended_stand_zup_m": [
+        0.392,
+        3.252,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": -80.0,
+      "stand_clearance_m": 0.392,
+      "nearest_obstacle": "wall_W",
+      "difficulty_tier": "tier2_constrained"
+    },
+    {
+      "valve_tag": "V-M3'",
+      "description": "Methanol Drum C Outlet",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M3_",
+      "pipeline": "PL-D00302",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        4.5874,
+        1.592,
+        1.257
+      ],
+      "ergonomic_height_m": 1.257,
+      "recommended_stand_zup_m": [
+        4.587,
+        1.042,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 90.0,
+      "stand_clearance_m": 0.333,
+      "nearest_obstacle": "BUND",
+      "difficulty_tier": "tier2_constrained"
+    },
+    {
+      "valve_tag": "V-M1",
+      "description": "To Methanol Drum A",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M1",
+      "pipeline": "PL-A00305",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        2.55,
+        1.69,
+        1.4694
+      ],
+      "ergonomic_height_m": 1.469,
+      "recommended_stand_zup_m": [
+        2.55,
+        1.14,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 90.0,
+      "stand_clearance_m": 0.235,
+      "nearest_obstacle": "BUND",
+      "difficulty_tier": "tier3_tight"
+    },
+    {
+      "valve_tag": "V-M2",
+      "description": "To Methanol Drum B",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M2",
+      "pipeline": "PL-D00201",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        4.75,
+        1.69,
+        1.4694
+      ],
+      "ergonomic_height_m": 1.469,
+      "recommended_stand_zup_m": [
+        4.75,
+        1.14,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 90.0,
+      "stand_clearance_m": 0.235,
+      "nearest_obstacle": "BUND",
+      "difficulty_tier": "tier3_tight"
+    },
+    {
+      "valve_tag": "V-M3",
+      "description": "To Methanol Drum C",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M3",
+      "pipeline": "PL-D00301",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        5.85,
+        1.69,
+        1.4694
+      ],
+      "ergonomic_height_m": 1.469,
+      "recommended_stand_zup_m": [
+        5.85,
+        1.14,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 90.0,
+      "stand_clearance_m": 0.235,
+      "nearest_obstacle": "BUND",
+      "difficulty_tier": "tier3_tight"
+    },
+    {
+      "valve_tag": "V-M5",
+      "description": "Methanol Feed to Metering Pump",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M5",
+      "pipeline": "PL-D00501",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        3.5,
+        2.62,
+        1.1194
+      ],
+      "ergonomic_height_m": 1.119,
+      "recommended_stand_zup_m": [
+        3.5,
+        3.17,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": -90.0,
+      "stand_clearance_m": 0.19,
+      "nearest_obstacle": "GNT1",
+      "difficulty_tier": "tier3_tight"
+    },
+    {
+      "valve_tag": "V-M2'",
+      "description": "Methanol Drum B Outlet",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M2_",
+      "pipeline": "PL-D00202",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        4.2414,
+        2.208,
+        1.257
+      ],
+      "ergonomic_height_m": 1.257,
+      "recommended_stand_zup_m": [
+        4.791,
+        2.208,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 180.0,
+      "stand_clearance_m": 0.0,
+      "nearest_obstacle": "BUND",
+      "difficulty_tier": "tier3_tight"
+    },
+    {
+      "valve_tag": "V-R0",
+      "description": "Column Bottom Outlet Valve",
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_R0",
+      "pipeline": "PL-A00305",
+      "dn_mm": 25,
+      "valve_pos_zup_m": [
+        9.2,
+        7.8894,
+        0.7
+      ],
+      "ergonomic_height_m": 0.7,
+      "recommended_stand_zup_m": [
+        9.75,
+        7.889,
+        0.0
+      ],
+      "recommended_stand_yaw_deg": 180.0,
+      "stand_clearance_m": 0.0,
+      "nearest_obstacle": "PLT2",
+      "difficulty_tier": "tier3_tight"
+    }
+  ]
+}
