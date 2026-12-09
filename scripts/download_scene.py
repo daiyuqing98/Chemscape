@@ -64,10 +64,10 @@ def main() -> None:
         print(f"\nTip: run `python scripts/download_scene.py --scene {released_ids[0]}`")
         sys.exit(1)
 
-    if "CC199398" in args.repo_id:
+    if not args.repo_id or "/" not in args.repo_id:
         print(
-            "[Error] Placeholder Hugging Face repo ID detected.\n"
-            "Pass `--repo-id <your-hf-username>/Chemscape` or update `scenes_index.json`."
+            "[Error] Invalid Hugging Face repo ID.\n"
+            "Pass `--repo-id <owner>/<repo>` (default: CC199398/Chemscape)."
         )
         sys.exit(1)
 
