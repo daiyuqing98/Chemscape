@@ -39,6 +39,24 @@ Standard generative 3D rooms break down in Embodied AI training—pipes float in
 
 ---
 
+## Verified RL Training Showcase (NVIDIA Isaac Lab · RTX Path Tracing)
+
+To validate that Chemscape's code-compliant virtual workshops work out-of-the-box for real robotics training, we trained an **industrial inspection Unitree Go2** (equipped with a 3D LiDAR + dual-lens optical/thermal PTZ camera head) using a **2.0 Hz periodic diagonal-trot clock** (`training/go2_inspection/trot_env_cfg.py`) across **4,096 parallel environments (41.3M timesteps)**:
+
+- **Diagonal Trot Alternation Match**: **`95.9%`** (`FL+RR` alternating crisply with `FR+RL` at `10.0–10.8 cm` peak swing foot clearance, zero floor skating)
+- **Upright Industrial Posture**: **`0.37–0.39 m`** steady torso height · **`100.0%` episode survival** (`1000 / 1000` steps) · **`0` collisions** passing beneath the `+2.36 m` portal pipe bridge (`GNT2`)
+- **Pretrained Checkpoint & 1080p RTX Videos**: Hosted on [Hugging Face (`checkpoints/001_go2_diagonal_trot/`)](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/001_go2_diagonal_trot)
+
+<p align="center">
+  <img src="assets/001_go2_trot_patrol_rtx.gif" alt="Trained Unitree Go2 Industrial Inspection Patrol in Chemscape (NVIDIA Isaac Sim RTX)" width="88%">
+</p>
+
+<p align="center">
+  <img src="assets/001_go2_trot_4frame.png" alt="4-Frame Alternating Diagonal Trot Gait Verification (FL+RR vs FR+RL 10cm Foot Clearance)" width="88%">
+</p>
+
+---
+
 ## Generated Virtual Chemical Workshops
 
 Large 3D assets (`.usd`, `.glb`) are hosted on [Hugging Face Datasets](https://huggingface.co/datasets/CC199398/Chemscape) to keep this GitHub repository lightweight and fast to clone.
@@ -140,7 +158,7 @@ for prim in root.GetChildren():
 
 Ready-to-run training code and geometrically verified task configs live in [`training/`](training/README.md):
 
-- **Unitree Go2 Inspection Patrol (`training/go2_inspection/`)**: Isaac Lab parallel RL environment (`chemscape_go2_env_cfg.py`) + PPO training & preview script (`train_go2_inspection.py`) using 10 collision-free patrol waypoints (`min clearance ≥ 0.49 m`) and 3D RayCaster LiDAR.
+- **Unitree Go2 Inspection Patrol (`training/go2_inspection/`)**: Periodic 2.0 Hz diagonal-trot Isaac Lab RL environment (`trot_env_cfg.py`, **95.9% alternation match, 100% survival**) + multi-workshop PPO trainer (`train_go2_inspection.py`) + 10 collision-free patrol waypoints (`min clearance ≥ 0.49 m`) and pretrained `model_419.pt` on Hugging Face.
 - **Unitree G1 Humanoid Valve Manipulation (`training/humanoid_valves/`)**: Verified floor-standing poses for all 17 ground-level manual ball valves (`configs/001_humanoid_valve_tasks.json`) + `mount_rusty_valves.py` to mount articulated `PhysicsRevoluteJoint` valves (or your **[Rusty Valve](https://github.com/rusty-valve/rusty-valve)** USD assets) and spawn Unitree G1 facing the target valve.
 
 ---
