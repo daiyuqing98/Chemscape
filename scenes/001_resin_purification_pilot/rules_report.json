@@ -1,0 +1,445 @@
+{
+  "scene_id": "001_resin_purification_pilot",
+  "version": 0.2,
+  "score": 100.0,
+  "hard_passed": 13,
+  "hard_total": 13,
+  "soft_passed": 9,
+  "soft_total": 9,
+  "checks": [
+    {
+      "code": "VLV-01",
+      "title": "Manual valve stems within 0.7–1.6 m ergonomic zone",
+      "level": "soft",
+      "src": "49.2 1.3.2-1",
+      "passed": true,
+      "summary": "23/23 manual valves in 0.7–1.6 m reachable SE(3) workspace",
+      "violations": []
+    },
+    {
+      "code": "VLV-02",
+      "title": "Operational/emergency valve handwheels ≤ 1.8 m (hard reachability)",
+      "level": "hard",
+      "src": "46.2 4.1.5-2",
+      "passed": true,
+      "summary": "23/23 valves pass hard reachability constraint",
+      "violations": []
+    },
+    {
+      "code": "VLV-05",
+      "title": "Platform valves within ≤ 400 mm reach of platform edge",
+      "level": "soft",
+      "src": "49.2 1.3.2-3",
+      "passed": true,
+      "summary": "All platform valves within 400 mm reach envelope",
+      "violations": []
+    },
+    {
+      "code": "VLV-07",
+      "title": "Adjacent valve handle clearance ≥ 100 mm",
+      "level": "soft",
+      "src": "49.2 1.3.2-4",
+      "passed": true,
+      "summary": "All neighboring handles maintain ≥ 100 mm clearance",
+      "violations": []
+    },
+    {
+      "code": "VLV-08",
+      "title": "No downward-pointing valve stems",
+      "level": "hard",
+      "src": "49.2 1.3.2-5; SH12 4.1.5",
+      "passed": true,
+      "summary": "30/30 valve stems oriented upward or horizontally",
+      "violations": []
+    },
+    {
+      "code": "VLV-17",
+      "title": "Lift check valves installed on horizontal pipe runs",
+      "level": "hard",
+      "src": "SH12 4.4",
+      "passed": true,
+      "summary": "All check valves oriented horizontally",
+      "violations": []
+    },
+    {
+      "code": "INS-06",
+      "title": "Rotameters vertical upflow with ≥ max(5D, 300 mm) upstream straight",
+      "level": "hard",
+      "src": "SH12 6.2.2",
+      "passed": true,
+      "summary": "3/3 rotameters satisfy vertical upflow & straight-run rules",
+      "violations": []
+    },
+    {
+      "code": "SMP-02/03",
+      "title": "Sampling nozzle height ~800 mm, drip gap ~150 mm",
+      "level": "soft",
+      "src": "49.5 18.2.4-8",
+      "passed": true,
+      "summary": "Sampling nozzle at +800 mm, funnel gap 150 mm",
+      "violations": []
+    },
+    {
+      "code": "PIPE-02/15",
+      "title": "Orthogonal 3D routing with R = 1.5D long-radius 90° elbows",
+      "level": "hard",
+      "src": "SH12 5.1.1; RV PG-17",
+      "passed": true,
+      "summary": "37 pipelines and 133 elbows 100% orthogonal compliant",
+      "violations": []
+    },
+    {
+      "code": "PIPE-04",
+      "title": "Gas branch lines tap from top/side of horizontal headers",
+      "level": "soft",
+      "src": "49.2 1.2.1-13",
+      "passed": true,
+      "summary": "All vapor/gas branches tap from header top or side",
+      "violations": []
+    },
+    {
+      "code": "PIPE-06",
+      "title": "Parallel bare pipe surface spacing ≥ 50 mm",
+      "level": "soft",
+      "src": "49.2 1.2.2-2",
+      "passed": true,
+      "summary": "Min bare pipe gap 58.8 mm across entire plant",
+      "violations": []
+    },
+    {
+      "code": "PIPE-05",
+      "title": "Flange OD clearance to adjacent pipes ≥ 30 mm",
+      "level": "hard",
+      "src": "49.2 1.2.2-1",
+      "passed": true,
+      "summary": "All bolted flanges clear neighboring pipes by ≥ 30 mm",
+      "violations": []
+    },
+    {
+      "code": "PIPE-07",
+      "title": "Wall/column clearance ≥ 100 mm & zero equipment collision",
+      "level": "hard",
+      "src": "49.2 1.2.2-4",
+      "passed": true,
+      "summary": "All pipes ≥ 100 mm from walls; 0 geometric collisions",
+      "violations": []
+    },
+    {
+      "code": "HDR-01",
+      "title": "Walkway & pipe-bridge headroom ≥ 2.20 m (robot/human nav)",
+      "level": "hard",
+      "src": "46.2 Tbl 3.2.1",
+      "passed": true,
+      "summary": "All walkways, platforms & portal bridges maintain ≥ 2.20 m headroom",
+      "violations": []
+    },
+    {
+      "code": "ACC-05",
+      "title": "Manual charging port ≤ 1.0 m above charging platform",
+      "level": "hard",
+      "src": "46.5 7.2.2-3",
+      "passed": true,
+      "summary": "A001 charging hatch sits 0.94 m above platform",
+      "violations": []
+    },
+    {
+      "code": "PUMP-01/02/08",
+      "title": "Flooded suction (no vapor pockets) & metering pump PSV relief",
+      "level": "hard",
+      "src": "49.5 7.2–7.4",
+      "passed": true,
+      "summary": "All pumps satisfy flooded suction; PM001 PSV relieves vertically",
+      "violations": []
+    },
+    {
+      "code": "SUP-08",
+      "title": "Zero ceiling hangers — floor-mounted gantries & stanchions only",
+      "level": "hard",
+      "src": "RV PG-04/PG-05; Plant Spec",
+      "passed": true,
+      "summary": "0 ceiling rods | 4 floor gantries (13 clamps), 35 floor stanchions, 1 wall bracket",
+      "violations": []
+    },
+    {
+      "code": "RV-PG04",
+      "title": "Shared gantry tier: bottom-of-pipe flush with steel beam top",
+      "level": "soft",
+      "src": "49.2 1.2.1-6; RV PG-04",
+      "passed": true,
+      "summary": "13 gantry support points flush-aligned on shared steel beams",
+      "violations": []
+    },
+    {
+      "code": "PIPE-19",
+      "title": "Liquid lines hug walls/low-tier (0.25–1.15 m) or consolidate on gantries",
+      "level": "soft",
+      "src": "49.2 1.2.1; RV PG-01/PG-10",
+      "passed": true,
+      "summary": "93.2% of horizontal liquid piping on low tiers or steel gantries",
+      "violations": [
+        "PL-A00104 (z=2.10m, L=1.9m)",
+        "PL-A00305 (z=2.38m, L=2.9m)",
+        "PL-A00501 (z=1.95m, L=1.4m)"
+      ]
+    },
+    {
+      "code": "VD-01/05",
+      "title": "Auto DN20 low-point drains on U-pockets (outlet ≥ 100 mm off floor)",
+      "level": "hard",
+      "src": "49.2 1.2.3-1",
+      "passed": true,
+      "summary": "3 U-pockets detected & equipped with DN20 drain valves (≥ 140 mm clearance)",
+      "violations": []
+    },
+    {
+      "code": "RV-PG09",
+      "title": "Manual valves reserve ≥ 1× face-to-face straight spool for removal",
+      "level": "soft",
+      "src": "RV PG-09",
+      "passed": true,
+      "summary": "23/23 manual valves pass maintenance spool clearance",
+      "violations": []
+    },
+    {
+      "code": "ELV-08",
+      "title": "Minimum necessary tank elevation; unplatformed tops ≤ 1.80 m",
+      "level": "hard",
+      "src": "46.2 2.1.1/4.1.5; Ergonomic Spec",
+      "passed": true,
+      "summary": "All tanks/IBCs minimized for NPSH without unnecessary elevation",
+      "violations": []
+    }
+  ],
+  "valve_ergonomics": {
+    "V-R": {
+      "surface": "PLT2",
+      "surface_name": "A003 Platform",
+      "h_rel": 1.191,
+      "d_edge": 0.25,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0024,
+      "operator_aid": null
+    },
+    "V-H": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 0.74,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.115,
+      "operator_aid": null
+    },
+    "V-LNB": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.35,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0375,
+      "operator_aid": null
+    },
+    "V-LNC": {
+      "surface": "PLT2",
+      "surface_name": "A003 Platform",
+      "h_rel": 1.33,
+      "d_edge": 0.085,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0325,
+      "operator_aid": null
+    },
+    "V-C1": {
+      "surface": "PLT2",
+      "surface_name": "A003 Platform",
+      "h_rel": 1.196,
+      "d_edge": 0.32,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0011,
+      "operator_aid": null
+    },
+    "V-VT": {
+      "surface": "PLT2",
+      "surface_name": "A003 Platform",
+      "h_rel": 1.599,
+      "d_edge": 0.3,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0998,
+      "operator_aid": null
+    },
+    "V-LNA": {
+      "surface": "PLT1",
+      "surface_name": "A001 Platform",
+      "h_rel": 1.35,
+      "d_edge": 0.335,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0375,
+      "operator_aid": null
+    },
+    "V-M1'": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.139,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0151,
+      "operator_aid": null
+    },
+    "V-R0": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 0.7,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.125,
+      "operator_aid": null
+    },
+    "V-M": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.561,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0902,
+      "operator_aid": null
+    },
+    "V-M1": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.469,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0674,
+      "operator_aid": null
+    },
+    "V-T": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.441,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0601,
+      "operator_aid": null
+    },
+    "V-RtH": {
+      "surface": "PLT3",
+      "surface_name": "A005 Step",
+      "h_rel": 1.45,
+      "d_edge": 0.398,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0625,
+      "operator_aid": null
+    },
+    "V-RtD": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.569,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0923,
+      "operator_aid": null
+    },
+    "V-MW": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.2,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0,
+      "operator_aid": null
+    },
+    "V-M2": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.469,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0674,
+      "operator_aid": null
+    },
+    "V-M3": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.469,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0674,
+      "operator_aid": null
+    },
+    "V-T1": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 0.76,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.11,
+      "operator_aid": null
+    },
+    "V-M5": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.119,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0202,
+      "operator_aid": null
+    },
+    "V-M2'": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.257,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0142,
+      "operator_aid": null
+    },
+    "V-M3'": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.257,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0142,
+      "operator_aid": null
+    },
+    "V-T007": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 1.196,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.0011,
+      "operator_aid": null
+    },
+    "V-PtR": {
+      "surface": "FLOOR",
+      "surface_name": "Plant Floor",
+      "h_rel": 0.76,
+      "d_edge": 0.0,
+      "ideal_ok": true,
+      "hard_ok": true,
+      "cost": 0.11,
+      "operator_aid": null
+    }
+  }
+}

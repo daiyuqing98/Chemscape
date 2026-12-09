@@ -1,0 +1,20 @@
+# Large 3D assets are hosted on Hugging Face Datasets, never committed to GitHub
+downloads/
+*.usd
+*.usda
+*.usdc
+*.usdz
+*.glb
+*.gltf
+*.bin
+*.stl
+*.obj
+*.fbx
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.log

@@ -1,0 +1,732 @@
+{
+  "scene_id": "001_resin_purification_pilot",
+  "usd_root": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors",
+  "coordinate_system": "Z-up meters (pos_zup_isaac_m) / Y-up meters (pos_yup_glb_m)",
+  "total_inline_assets": 30,
+  "manual_ball_valves": 23,
+  "drain_valves": 3,
+  "check_valves": 1,
+  "rotameters": 3,
+  "anchors": [
+    {
+      "tag": "FI-1",
+      "kind": "rota",
+      "description": "Rotameter 1",
+      "pipeline": "PL-A00301",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_FI_1",
+      "pos_zup_isaac_m": [
+        8.828,
+        8.15,
+        1.6751
+      ],
+      "pos_yup_glb_m": [
+        8.828,
+        1.6751,
+        -8.15
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.675,
+      "edge_reach_m": null,
+      "reachable_se3_ok": null,
+      "rusty_valve_target": false
+    },
+    {
+      "tag": "V-R",
+      "kind": "ball",
+      "description": "Column Feed Valve",
+      "pipeline": "PL-A00301",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_R",
+      "pos_zup_isaac_m": [
+        8.828,
+        8.15,
+        2.9806
+      ],
+      "pos_yup_glb_m": [
+        8.828,
+        2.9806,
+        -8.15
+      ],
+      "ergonomic_surface": "PLT2",
+      "ergonomic_surface_name": "A003 Platform",
+      "ergonomic_height_m": 1.191,
+      "edge_reach_m": 0.25,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-H",
+      "kind": "ball",
+      "description": "Buffer Tank Outlet Valve",
+      "pipeline": "PL-A00502",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_H",
+      "pos_zup_isaac_m": [
+        4.28922,
+        5.3,
+        0.74
+      ],
+      "pos_yup_glb_m": [
+        4.28922,
+        0.74,
+        -5.3
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 0.74,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-LNB",
+      "kind": "ball",
+      "description": "Nitrogen Main Isolation Valve",
+      "pipeline": "LN-D00502",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_LNB",
+      "pos_zup_isaac_m": [
+        0.4875,
+        2.71,
+        1.35
+      ],
+      "pos_yup_glb_m": [
+        0.4875,
+        1.35,
+        -2.71
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.35,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-LNC",
+      "kind": "ball",
+      "description": "Column Off-Gas Vent Valve",
+      "pipeline": "LS-A00302",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_LNC",
+      "pos_zup_isaac_m": [
+        8.9394,
+        8.315,
+        3.12
+      ],
+      "pos_yup_glb_m": [
+        8.9394,
+        3.12,
+        -8.315
+      ],
+      "ergonomic_surface": "PLT2",
+      "ergonomic_surface_name": "A003 Platform",
+      "ergonomic_height_m": 1.33,
+      "edge_reach_m": 0.085,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-C1",
+      "kind": "ball",
+      "description": "High-Pressure N2 Inlet Valve",
+      "pipeline": "LO-A00303",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_C1",
+      "pos_zup_isaac_m": [
+        10.4,
+        9.45,
+        2.9856
+      ],
+      "pos_yup_glb_m": [
+        10.4,
+        2.9856,
+        -9.45
+      ],
+      "ergonomic_surface": "PLT2",
+      "ergonomic_surface_name": "A003 Platform",
+      "ergonomic_height_m": 1.196,
+      "edge_reach_m": 0.32,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "CV-1",
+      "kind": "check",
+      "description": "Nitrogen Check Valve",
+      "pipeline": "LO-A00303",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_CV_1",
+      "pos_zup_isaac_m": [
+        10.1894,
+        9.45,
+        3.3
+      ],
+      "pos_yup_glb_m": [
+        10.1894,
+        3.3,
+        -9.45
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 3.3,
+      "edge_reach_m": null,
+      "reachable_se3_ok": null,
+      "rusty_valve_target": false
+    },
+    {
+      "tag": "V-VT",
+      "kind": "ball",
+      "description": "Emergency Relief Branch Valve",
+      "pipeline": "EV-A00308",
+      "dn_mm": 50,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_VT",
+      "pos_zup_isaac_m": [
+        7.9,
+        8.95,
+        3.389
+      ],
+      "pos_yup_glb_m": [
+        7.9,
+        3.389,
+        -8.95
+      ],
+      "ergonomic_surface": "PLT2",
+      "ergonomic_surface_name": "A003 Platform",
+      "ergonomic_height_m": 1.599,
+      "edge_reach_m": 0.3,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-LNA",
+      "kind": "ball",
+      "description": "Dissolving Tank Vent Valve",
+      "pipeline": "TG-A00103",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_LNA",
+      "pos_zup_isaac_m": [
+        3.6394,
+        7.81,
+        2.35
+      ],
+      "pos_yup_glb_m": [
+        3.6394,
+        2.35,
+        -7.81
+      ],
+      "ergonomic_surface": "PLT1",
+      "ergonomic_surface_name": "A001 Platform",
+      "ergonomic_height_m": 1.35,
+      "edge_reach_m": 0.335,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-M1'",
+      "kind": "ball",
+      "description": "Methanol Drum A Outlet",
+      "pipeline": "PL-D00102",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M1_",
+      "pos_zup_isaac_m": [
+        2.757,
+        0.62,
+        1.1394
+      ],
+      "pos_yup_glb_m": [
+        2.757,
+        1.1394,
+        -0.62
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.139,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-R0",
+      "kind": "ball",
+      "description": "Column Bottom Outlet Valve",
+      "pipeline": "PL-A00305",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_R0",
+      "pos_zup_isaac_m": [
+        9.2,
+        7.8894,
+        0.7
+      ],
+      "pos_yup_glb_m": [
+        9.2,
+        0.7,
+        -7.8894
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 0.7,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "FI-3",
+      "kind": "rota",
+      "description": "Rotameter 3",
+      "pipeline": "PL-A00305",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_FI_3",
+      "pos_zup_isaac_m": [
+        9.2,
+        7.15,
+        1.2051
+      ],
+      "pos_yup_glb_m": [
+        9.2,
+        1.2051,
+        -7.15
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.205,
+      "edge_reach_m": null,
+      "reachable_se3_ok": null,
+      "rusty_valve_target": false
+    },
+    {
+      "tag": "V-M",
+      "kind": "ball",
+      "description": "Outlet Header Valve",
+      "pipeline": "PL-A00305",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M",
+      "pos_zup_isaac_m": [
+        9.2,
+        7.15,
+        1.5606
+      ],
+      "pos_yup_glb_m": [
+        9.2,
+        1.5606,
+        -7.15
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.561,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-M1",
+      "kind": "ball",
+      "description": "To Methanol Drum A",
+      "pipeline": "PL-A00305",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M1",
+      "pos_zup_isaac_m": [
+        2.55,
+        1.69,
+        1.4694
+      ],
+      "pos_yup_glb_m": [
+        2.55,
+        1.4694,
+        -1.69
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.469,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "FI-2",
+      "kind": "rota",
+      "description": "Rotameter 2",
+      "pipeline": "PL-A00503",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_FI_2",
+      "pos_zup_isaac_m": [
+        3.05,
+        8.15,
+        1.0851
+      ],
+      "pos_yup_glb_m": [
+        3.05,
+        1.0851,
+        -8.15
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.085,
+      "edge_reach_m": null,
+      "reachable_se3_ok": null,
+      "rusty_valve_target": false
+    },
+    {
+      "tag": "V-T",
+      "kind": "ball",
+      "description": "Dissolving Tank Feed Valve",
+      "pipeline": "PL-A00503",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_T",
+      "pos_zup_isaac_m": [
+        3.05,
+        8.15,
+        1.4406
+      ],
+      "pos_yup_glb_m": [
+        3.05,
+        1.4406,
+        -8.15
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.441,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-RtH",
+      "kind": "ball",
+      "description": "To Buffer Tank A005",
+      "pipeline": "PL-A00501",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_RtH",
+      "pos_zup_isaac_m": [
+        5.70005,
+        4.6206,
+        1.95
+      ],
+      "pos_yup_glb_m": [
+        5.70005,
+        1.95,
+        -4.6206
+      ],
+      "ergonomic_surface": "PLT3",
+      "ergonomic_surface_name": "A005 Step",
+      "ergonomic_height_m": 1.45,
+      "edge_reach_m": 0.398,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-RtD",
+      "kind": "ball",
+      "description": "To Filtrate Receiver C001",
+      "pipeline": "PL-C00101",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_RtD",
+      "pos_zup_isaac_m": [
+        9.45,
+        5.1,
+        1.5694
+      ],
+      "pos_yup_glb_m": [
+        9.45,
+        1.5694,
+        -5.1
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.569,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-MW",
+      "kind": "ball",
+      "description": "Sampling Valve",
+      "pipeline": "PL-A00306",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_MW",
+      "pos_zup_isaac_m": [
+        8.9394,
+        7.3701,
+        1.2
+      ],
+      "pos_yup_glb_m": [
+        8.9394,
+        1.2,
+        -7.3701
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.2,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-M2",
+      "kind": "ball",
+      "description": "To Methanol Drum B",
+      "pipeline": "PL-D00201",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M2",
+      "pos_zup_isaac_m": [
+        4.75,
+        1.69,
+        1.4694
+      ],
+      "pos_yup_glb_m": [
+        4.75,
+        1.4694,
+        -1.69
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.469,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-M3",
+      "kind": "ball",
+      "description": "To Methanol Drum C",
+      "pipeline": "PL-D00301",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M3",
+      "pos_zup_isaac_m": [
+        5.85,
+        1.69,
+        1.4694
+      ],
+      "pos_yup_glb_m": [
+        5.85,
+        1.4694,
+        -1.69
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.469,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-T1",
+      "kind": "ball",
+      "description": "Dissolving Tank Outlet Valve",
+      "pipeline": "PL-A00101",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_T1",
+      "pos_zup_isaac_m": [
+        5.0525,
+        8.15,
+        0.76
+      ],
+      "pos_yup_glb_m": [
+        5.0525,
+        0.76,
+        -8.15
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 0.76,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-M5",
+      "kind": "ball",
+      "description": "Methanol Feed to Metering Pump",
+      "pipeline": "PL-D00501",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M5",
+      "pos_zup_isaac_m": [
+        3.5,
+        2.62,
+        1.1194
+      ],
+      "pos_yup_glb_m": [
+        3.5,
+        1.1194,
+        -2.62
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.119,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-M2'",
+      "kind": "ball",
+      "description": "Methanol Drum B Outlet",
+      "pipeline": "PL-D00202",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M2_",
+      "pos_zup_isaac_m": [
+        4.2414,
+        2.208,
+        1.257
+      ],
+      "pos_yup_glb_m": [
+        4.2414,
+        1.257,
+        -2.208
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.257,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-M3'",
+      "kind": "ball",
+      "description": "Methanol Drum C Outlet",
+      "pipeline": "PL-D00302",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_M3_",
+      "pos_zup_isaac_m": [
+        4.5874,
+        1.592,
+        1.257
+      ],
+      "pos_yup_glb_m": [
+        4.5874,
+        1.257,
+        -1.592
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.257,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-T007",
+      "kind": "ball",
+      "description": "To Washing Vessel A007",
+      "pipeline": "PL-D00701",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_T007",
+      "pos_zup_isaac_m": [
+        13.714,
+        4.2,
+        1.1956
+      ],
+      "pos_yup_glb_m": [
+        13.714,
+        1.1956,
+        -4.2
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 1.196,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-PtR",
+      "kind": "ball",
+      "description": "Process Water Make-up Valve",
+      "pipeline": "DW-U00101",
+      "dn_mm": 25,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_PtR",
+      "pos_zup_isaac_m": [
+        2.45028,
+        8.4106,
+        0.76
+      ],
+      "pos_yup_glb_m": [
+        2.45028,
+        0.76,
+        -8.4106
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 0.76,
+      "edge_reach_m": 0.0,
+      "reachable_se3_ok": true,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-DRN1",
+      "kind": "drain",
+      "description": "Low-Point Drain Valve (DN20)",
+      "pipeline": "PL-A00305",
+      "dn_mm": 20,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_DRN1",
+      "pos_zup_isaac_m": [
+        9.2,
+        7.65,
+        0.7
+      ],
+      "pos_yup_glb_m": [
+        9.2,
+        0.7,
+        -7.65
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 0.7,
+      "edge_reach_m": null,
+      "reachable_se3_ok": null,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-DRN2",
+      "kind": "drain",
+      "description": "Low-Point Drain Valve (DN20)",
+      "pipeline": "PL-A00503",
+      "dn_mm": 20,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_DRN2",
+      "pos_zup_isaac_m": [
+        3.05,
+        6.21755,
+        0.58
+      ],
+      "pos_yup_glb_m": [
+        3.05,
+        0.58,
+        -6.21755
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 0.58,
+      "edge_reach_m": null,
+      "reachable_se3_ok": null,
+      "rusty_valve_target": true
+    },
+    {
+      "tag": "V-DRN3",
+      "kind": "drain",
+      "description": "Low-Point Drain Valve (DN20)",
+      "pipeline": "PL-D00501",
+      "dn_mm": 20,
+      "usd_prim_path": "/World/ChemScape_PilotPlant/Interactive_Valves_Anchors/Valve_V_DRN3",
+      "pos_zup_isaac_m": [
+        2.05,
+        2.62,
+        0.46
+      ],
+      "pos_yup_glb_m": [
+        2.05,
+        0.46,
+        -2.62
+      ],
+      "ergonomic_surface": "FLOOR",
+      "ergonomic_surface_name": "Plant Floor",
+      "ergonomic_height_m": 0.46,
+      "edge_reach_m": null,
+      "reachable_se3_ok": null,
+      "rusty_valve_target": true
+    }
+  ]
+}

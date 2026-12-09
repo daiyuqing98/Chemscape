@@ -1,0 +1,4 @@
+huggingface_hub>=0.24.0
+# Optional (only needed if running scripts/export_isaac_usd.py):
+# numpy>=1.24.0
+# trimesh>=4.0.0
