@@ -19,7 +19,8 @@ training/
     ├── train_go2_inspection.py            # Scene 001 preview, rsl_rl PPO parallel training, and checkpoint playback
     ├── trot_env_cfg.py                    # Scene 001 2.0 Hz periodic diagonal-trot EnvCfg
     ├── train_go2_stairs.py                # Scene 002 stair-capable Go2 PPO fine-tuning (12-17.5 cm stairs, 4096 envs)
-    └── eval_scene002_stairs.py            # Scene 002 end-to-end 51-waypoint 3-story climb & descent USD verifier
+    ├── eval_scene002_stairs.py            # Scene 002 headless 51-waypoint 3-story climb & descent USD verifier
+    └── render_scene002_rtx.py             # Scene 002 1080p RTX PathTracing + Dual-Cam/LiDAR turret cinematic renderer
 ```
 
 ---

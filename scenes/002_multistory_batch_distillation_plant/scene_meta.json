@@ -8096,7 +8096,7 @@
     "rotameters": 3,
     "elbows": 187,
     "length_m": 593.3,
-    "tris": 568556,
+    "tris": 569276,
     "rules_score": 100.0,
     "operable_valves_direct": 34,
     "operable_valves_chainwheel": 9,
@@ -8325,7 +8325,5 @@
       6.0,
       0.0
     ]
-  },
-  "scene_id": "002_multistory_batch_distillation_plant",
-  "scene_title": "Three-Story Batch Reaction, Vacuum Drying & Dual-Column Distillation Workshop"
+  }
 }

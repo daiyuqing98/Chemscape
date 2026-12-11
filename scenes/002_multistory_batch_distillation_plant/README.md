@@ -69,13 +69,17 @@ Scene `002_multistory_batch_distillation_plant` has been **end-to-end physics-ve
 | **Stair Physics Guarantee** | `28.3° / 15.0 cm` (1F→2F) & `27.1° / 14.3 cm` (2F→3F) × `27.9 cm` closed risers · baked-in `Industrial_AntiSlip_PhysicsMat` (`μ = 1.0`) |
 
 <p align="center">
-  <img src="../../assets/002_go2_multistory_strip.png" alt="Unitree Go2 Isaac Lab 3-Story Patrol and Stair Climb/Descent Verification in Scene 002" width="96%">
+  <img src="../../assets/002_go2_4frame_hero_1080p.png" alt="Unitree Go2 with Dual-Camera and LiDAR Inspection Turret Climbing and Descending Scene 002 Stairs (1080p RTX Path Tracing)" width="96%">
 </p>
 
-### Training Configs
+<p align="center">
+  <img src="../../assets/002_go2_multistory_strip.png" alt="6-Stage Unitree Go2 Isaac Lab 3-Story Patrol and Stair Climb/Descent Verification in Scene 002 (1080p RTX)" width="96%">
+</p>
+
+### Training & Rendering Configs
 
 - [`training/configs/002_inspection_waypoints.json`](../../training/configs/002_inspection_waypoints.json): `24` collision-checked Go2 / Spot / Carter patrol waypoints across 1F → 2F → 3F (min clearance `≥ 0.42 m`, connected through the verified walkable staircase).
-- [`training/go2_inspection/train_go2_stairs.py`](../../training/go2_inspection/train_go2_stairs.py) & [`training/go2_inspection/eval_scene002_stairs.py`](../../training/go2_inspection/eval_scene002_stairs.py): Reproducible Isaac Lab stair-policy training and full 51-waypoint Scene 002 USD verification scripts.
+- [`training/go2_inspection/train_go2_stairs.py`](../../training/go2_inspection/train_go2_stairs.py) & [`training/go2_inspection/render_scene002_rtx.py`](../../training/go2_inspection/render_scene002_rtx.py): Reproducible Isaac Lab stair-policy training and 1080p RTX Path-Traced multi-camera Scene 002 USD verification scripts.
 
 ---
 
