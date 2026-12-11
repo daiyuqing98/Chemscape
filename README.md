@@ -81,9 +81,13 @@ To validate that Chemscape's code-compliant virtual workshops work out-of-the-bo
 
 Using a stair-capable **industrial inspection Unitree Go2** (equipped with ChemScape's dual-lens optical/thermal camera head + 3D LiDAR turret) fine-tuned on `12–17.5 cm` stairs (`training/go2_inspection/train_go2_stairs.py`) directly inside Scene 002's unmodified `956`-collider OpenUSD stage (`plant_isaac.usd`, with `28.3° / 27.1°` closed-riser stairs, safety-yellow anti-slip nosings & baked-in `μ = 1.0` `UsdPhysics.MaterialAPI`):
 
-- **Full Round-Trip 3-Story Mission**: **`51 / 51` waypoints (`100.0%`)** across `1F Patrol → 1F→2F Climb → 2F Rake Dryers (Hoistway Bypass) → 2F→3F Climb → 3F Reactor Deck → 3F→2F→1F Descent` (`175.1 s` sim time)
-- **Stair-Climbing & Descent Reliability**: **`112` consecutive solid stair steps** (`56` ascending + `56` descending, `16.4 m` cumulative elevation `Z = 0.0 → 4.2 → 8.2 → 4.2 → 0.0 m`, peak torso `Z = 8.597 m`) + **`4` × `180°` landing U-turns** · **`0` falls** · **`0.0 N` peak base contact**
+- **Full Round-Trip 3-Story Mission**: **`51 / 51` waypoints (`100.0%`)** across `1F Patrol → 1F→2F Climb → 2F Rake Dryers (Hoistway Bypass) → 2F→3F Climb → 3F Reactor Deck → 3F→2F→1F Descent` (`187.6 s` sim time)
+- **Athletic Stair-Climbing & Descent Posture**: **`112` consecutive solid stair steps** (`56` ascending + `56` descending, `16.4 m` cumulative elevation `Z = 0.0 → 4.2 → 8.2 → 4.2 → 0.0 m`, peak torso `Z = 8.59 m`) + **`4` × `180°` landing U-turns** · **`3.24°`** mean hip abduction on stairs (tucked, zero-splay upright gait) · **`0` falls** · **`0.0 N` peak base contact**
 - **Pretrained Stair Checkpoint & 1080p RTX Path-Traced Videos**: Hosted on [Hugging Face (`checkpoints/002_go2_multistory_stairs/`)](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/002_go2_multistory_stairs) (zero-blank stair highlights + smooth front-3/4 patrol movies)
+
+<p align="center">
+  <img src="assets/002_go2_stairs_rtx.gif" alt="Unitree Go2 Climbing and Descending Scene 002 Dog-Leg Industrial Stairs (1080p RTX Path Tracing)" width="88%">
+</p>
 
 <p align="center">
   <img src="assets/002_go2_4frame_hero_1080p.png" alt="Unitree Go2 with Dual-Camera and LiDAR Inspection Turret Climbing and Descending Scene 002 Stairs (1080p RTX Path Tracing)" width="92%">

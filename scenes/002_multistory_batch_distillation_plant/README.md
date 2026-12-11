@@ -64,9 +64,13 @@ Scene `002_multistory_batch_distillation_plant` has been **end-to-end physics-ve
 | **Complete 3-Story Mission** | `1F Patrol → 1F→2F Climb → 2F Patrol (Hoistway Bypass & Dryers) → 2F→3F Climb → 3F Reactor Deck → 3F→2F→1F Descent` |
 | **Waypoints Reached** | **`51 / 51` (`100.0%`)** |
 | **Stair Steps Traversed** | **`112` consecutive solid steps** (`56` ascending + `56` descending) + **`4` × `180°` landing U-turns** |
-| **Elevation Profile (`Z`)** | `0.00 m (1F) → 4.20 m (2F @ 28.5 s) → 8.20 m (3F @ 87.8 s, peak torso Z = 8.597 m) → 4.20 m (147.6 s) → 0.00 m (175.1 s)` |
-| **Falls / Base Collisions** | **`0` falls · `0.0 N` peak base contact force** |
-| **Stair Physics Guarantee** | `28.3° / 15.0 cm` (1F→2F) & `27.1° / 14.3 cm` (2F→3F) × `27.9 cm` closed risers · baked-in `Industrial_AntiSlip_PhysicsMat` (`μ = 1.0`) |
+| **Elevation Profile (`Z`)** | `0.00 m (1F) → 4.20 m (2F @ 31.0 s) → 8.20 m (3F @ 92.8 s, peak torso Z = 8.59 m) → 4.20 m (158.4 s) → 0.00 m (187.6 s)` |
+| **Posture & Stability** | **`0` falls · `0.0 N` peak base contact · `3.24°` mean stair-climb hip abduction (upright tucked gait)** |
+| **Stair Physics Guarantee** | `28.3° / 15.0 cm` (1F→2F) & `27.1° / 14.3 cm` (2F→3F) × `27.9 cm` closed risers + safety-yellow nosings · baked-in `Industrial_AntiSlip_PhysicsMat` (`μ = 1.0`) |
+
+<p align="center">
+  <img src="../../assets/002_go2_stairs_rtx.gif" alt="Unitree Go2 Climbing and Descending Scene 002 Stairs (1080p RTX Path Tracing)" width="88%">
+</p>
 
 <p align="center">
   <img src="../../assets/002_go2_4frame_hero_1080p.png" alt="Unitree Go2 with Dual-Camera and LiDAR Inspection Turret Climbing and Descending Scene 002 Stairs (1080p RTX Path Tracing)" width="96%">
