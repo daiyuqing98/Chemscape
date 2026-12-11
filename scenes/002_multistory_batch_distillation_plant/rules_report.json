@@ -85,7 +85,7 @@
       "level": "hard",
       "src": "HG/T 20549 / RV PG-17",
       "passed": true,
-      "summary": "117 orthogonal pipelines with 185 compliant R=1.5D long-radius elbows",
+      "summary": "117 orthogonal pipelines with 187 compliant R=1.5D long-radius elbows",
       "violations": []
     },
     {

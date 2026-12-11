@@ -12,10 +12,10 @@
   "tier1_recommended_starters": [
     "V-VP01",
     "V-VP02",
-    "V-VP04",
     "V-DRY2",
     "V-CRU1",
-    "V-SLV2"
+    "V-SLV2",
+    "TV-R304"
   ],
   "by_floor": {
     "1F": 14,
@@ -23,8 +23,8 @@
     "3F": 2
   },
   "by_tier": {
-    "tier1_open": 15,
-    "tier2_confined": 4,
+    "tier1_open": 13,
+    "tier2_confined": 6,
     "tier3_tight": 4
   },
   "chainwheel_valves": [
@@ -403,15 +403,15 @@
       ],
       "ergonomic_height_m": 1.5,
       "recommended_stand_zup_m": [
-        19.882,
-        4.081,
+        19.209,
+        3.692,
         0.0
       ],
-      "recommended_stand_yaw_deg": -105.0,
+      "recommended_stand_yaw_deg": -15.0,
       "stand_offset_m": 0.55,
-      "stand_clearance_m": 0.95,
+      "stand_clearance_m": 0.585,
       "nearest_obstacle": "V-VP04",
-      "difficulty_tier": "tier1_open",
+      "difficulty_tier": "tier2_confined",
       "description": "VP104 Suction Isolation Ball Valve DN50 (1F +1.50 m)"
     },
     {
@@ -428,15 +428,15 @@
       ],
       "ergonomic_height_m": 1.5,
       "recommended_stand_zup_m": [
-        21.264,
-        3.825,
+        21.209,
+        3.692,
         0.0
       ],
-      "recommended_stand_yaw_deg": -30.0,
+      "recommended_stand_yaw_deg": -15.0,
       "stand_offset_m": 0.55,
-      "stand_clearance_m": 0.707,
+      "stand_clearance_m": 0.585,
       "nearest_obstacle": "V-VP05",
-      "difficulty_tier": "tier1_open",
+      "difficulty_tier": "tier2_confined",
       "description": "VP105 Suction Isolation Ball Valve DN50 (1F +1.50 m)"
     },
     {

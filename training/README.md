@@ -14,11 +14,14 @@ training/
 ├── configs/
 │   ├── 001_inspection_waypoints.json      # 10 verified collision-free patrol waypoints (clr >= 0.49 m)
 │   ├── 001_humanoid_valve_tasks.json      # 17 floor-accessible manual ball valves + verified standing poses
-│   ├── 002_inspection_waypoints.json      # 24 multi-floor (1F->2F->3F) patrol waypoints, stair transitions (geometry-verified)
+│   ├── 002_inspection_waypoints.json      # 24 multi-floor (1F->2F->3F) patrol waypoints (Isaac Lab verified)
 │   └── 002_humanoid_valve_tasks.json      # 23 floor-operable ball/gate/control valves + standing poses (geometry-verified)
 ├── go2_inspection/
-│   ├── chemscape_go2_env_cfg.py           # Isaac Lab ManagerBasedRLEnvCfg (Unitree Go2 + RayCaster LiDAR)
-│   └── train_go2_inspection.py            # Preview, rsl_rl PPO parallel training, and checkpoint playback
+│   ├── chemscape_go2_env_cfg.py           # Scene 001 Isaac Lab ManagerBasedRLEnvCfg (Unitree Go2 + RayCaster LiDAR)
+│   ├── train_go2_inspection.py            # Scene 001 preview, rsl_rl PPO parallel training, and checkpoint playback
+│   ├── trot_env_cfg.py                    # Scene 001 2.0 Hz periodic diagonal-trot EnvCfg
+│   ├── train_go2_stairs.py                # Scene 002 stair-capable Go2 PPO fine-tuning (12-17.5 cm stairs, 4096 envs)
+│   └── eval_scene002_stairs.py            # Scene 002 end-to-end 51-waypoint 3-story climb & descent USD verifier
 └── humanoid_valves/
     └── mount_rusty_valves.py              # Mount articulated 90° lever valves (or Rusty Valve USDs) & spawn Unitree G1
 ```
@@ -100,17 +103,26 @@ Once assembled, export the saved stage (`plant_humanoid_VT007.usd`) directly int
 
 ---
 
-## Scene 002 (Three-Story Plant): Geometry-Verified Configs
+## Scene 002 (Three-Story Plant): Isaac Lab Stair-Traversal Verification & Multi-Floor Configs
 
-Scene `002_multistory_batch_distillation_plant` ships two task configs generated from a per-floor occupancy-grid analysis. That analysis covers equipment, pipes, valves, columns, rooms, safety showers and floor openings in the `0–1.9 m` body band above each slab.
+Scene `002_multistory_batch_distillation_plant` has been **physics-verified in NVIDIA Isaac Lab 2.1.0** for full three-story Unitree Go2 patrol and dog-leg staircase ascent/descent (`51 / 51` waypoints, `112` steps across `1F → 2F → 3F → 2F → 1F`, `max Z = 8.597 m`, `0` falls, `0.0 N` base contact):
 
-- `configs/002_inspection_waypoints.json`: `24` patrol waypoints on 1F, 2F and 3F (Z includes the floor elevation), with `stair_transitions` pairs for the dog-leg staircase. Every waypoint has `min_clearance_m` and is connected to the stair arrival point for a `0.35 m` body radius. On 2F/3F the route bypasses the railed central hoistway through the south bay.
-- `configs/002_humanoid_valve_tasks.json`: `23` standing poses (position + yaw facing the valve) for every ball / gate / control valve that can be operated from the floor. Chainwheel valves (`9`) are listed separately. `11` rear-access valves are excluded because no collision-free pose connects to the walkways.
+- `configs/002_inspection_waypoints.json`: `24` patrol waypoints on 1F, 2F and 3F (Z includes the floor elevation), with `stair_transitions` pairs for the OSHA/GB-compliant `28.3° / 27.1°` solid closed-riser dog-leg staircase (`15.0 cm / 14.3 cm` risers × `27.9 cm` treads, `1.20 m` landings, baked-in `μ = 1.0` anti-slip `PhysicsMaterial`).
+- `configs/002_humanoid_valve_tasks.json`: `23` geometry-verified standing poses (position + yaw facing the valve) for every ball / gate / control valve that can be operated from the floor (`9` chainwheel valves listed separately; `11` rear-access valves excluded).
+- **Pretrained Stair Policy & RTX Videos:** Hosted on Hugging Face at [`checkpoints/002_go2_multistory_stairs/`](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/002_go2_multistory_stairs).
 
 ```bash
-# Humanoid valve task in Scene 002 (stand height follows the valve's floor: 1F / 2F / 3F)
+# 1. Fine-tune a stair-capable Unitree Go2 policy (4096 envs, 12-17.5 cm stairs):
+./isaaclab.sh -p /path/to/Chemscape/training/go2_inspection/train_go2_stairs.py \
+    --num_envs 4096 --max_iterations 180 --resume /path/to/official_rough_go2_checkpoint.pt
+
+# 2. Run full 51-waypoint 3-story patrol + climb/descent verification in Scene 002 USD:
+./isaaclab.sh -p /path/to/Chemscape/training/go2_inspection/eval_scene002_stairs.py \
+    --usd downloads/scenes/002_multistory_batch_distillation_plant/plant_isaac.usd \
+    --checkpoint downloads/checkpoints/002_go2_multistory_stairs/policy_actor.pt \
+    --record
+
+# 3. Humanoid valve task in Scene 002 (stand height follows the valve's floor: 1F / 2F / 3F):
 ~/.local/share/ov/pkg/isaac-sim-*/python.sh training/humanoid_valves/mount_rusty_valves.py \
     --scene 002_multistory_batch_distillation_plant --spawn-g1
 ```
-
-> **Status:** Geometry-verified only. The Go2 PPO trainer and pretrained checkpoint currently target Scene 001; multi-floor RL training (including stair traversal) on Scene 002 has not been run yet.

@@ -80,7 +80,7 @@
         "manual_ball_valves": 27,
         "manual_gate_valves": 8,
         "control_valves": 8,
-        "elbows_90deg": 185,
+        "elbows_90deg": 187,
         "total_pipe_length_m": 593.3,
         "physics_colliders": 956,
         "collisions": 0,
@@ -93,12 +93,13 @@
         "main_aisle_width_m": 3.25,
         "bridge_headroom_m": 2.2,
         "default_spawn_zup_m": [
-          18.5,
+          17.2,
           6.0,
           0.42
         ],
         "default_spawn_yaw_deg": 180.0,
-        "note": "1F central walkway continuous; 2F/3F walkway interrupted by railed hoistway (x 12.40-14.80 m), bypass via south bay"
+        "note": "1F central walkway continuous; 2F/3F walkway interrupted by railed hoistway (x 12.40-14.80 m), bypass via south bay",
+        "stair_spec": "28.3 deg (1F->2F, 15.0 cm riser) / 27.1 deg (2F->3F, 14.3 cm riser), 27.9 cm solid closed treads, mu=1.0 anti-slip"
       },
       "cameras": [
         "Hero_Isometric",

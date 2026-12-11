@@ -1,11 +1,11 @@
 {
   "scene_id": "002_multistory_batch_distillation_plant",
   "coordinate_system": "Isaac Sim Z-up meters",
-  "status": "geometry-verified (occupancy-grid clearance + reachability); RL policy not yet trained on this scene",
+  "status": "Isaac Lab physics-verified (Unitree Go2 3-story patrol + 28.3-deg/27.1-deg stair climb & descent, 51/51 waypoints, 0 falls)",
   "robot_defaults": {
     "go2": {
       "spawn_zup_m": [
-        18.5,
+        17.2,
         6.0,
         0.42
       ],
@@ -14,7 +14,7 @@
     },
     "spot": {
       "spawn_zup_m": [
-        18.5,
+        17.2,
         6.0,
         0.65
       ],
@@ -23,7 +23,7 @@
     },
     "carter": {
       "spawn_zup_m": [
-        18.5,
+        17.2,
         6.0,
         0.05
       ],
@@ -50,17 +50,17 @@
       "id": "WP101_Spawn_MainAisle",
       "floor": 1,
       "pos_zup_m": [
-        18.5,
+        17.2,
         6.0,
         0.0
       ],
       "yaw_deg": 180.0,
       "kind": "patrol",
       "dwell_s": 0.0,
-      "min_clearance_m": 1.718,
-      "nearest_obstacle": "COLUMN(18,8)",
+      "min_clearance_m": 1.45,
+      "nearest_obstacle": "STAIR_1F_2F",
       "inspect_targets": [],
-      "description": "Spawn on 1F central walkway facing west"
+      "description": "Spawn on 1F central walkway west of the east staircase facing west"
     },
     {
       "id": "WP102_CrudeFeedPump",
@@ -86,14 +86,14 @@
       "id": "WP103_VacuumStation_East",
       "floor": 1,
       "pos_zup_m": [
-        18.8,
+        17.4,
         4.75,
         0.0
       ],
       "yaw_deg": -90.0,
       "kind": "inspect",
       "dwell_s": 3.0,
-      "min_clearance_m": 0.743,
+      "min_clearance_m": 0.61,
       "nearest_obstacle": "COLUMN(18,4)",
       "inspect_targets": [
         "VP103",
@@ -226,30 +226,30 @@
       "id": "WP110_StairBase",
       "floor": 1,
       "pos_zup_m": [
-        21.3,
+        18.1,
         5.15,
         0.0
       ],
       "yaw_deg": 0.0,
       "kind": "stair",
       "dwell_s": 0.0,
-      "min_clearance_m": 0.45,
+      "min_clearance_m": 0.5,
       "nearest_obstacle": "STAIR_1F_2F",
       "inspect_targets": [],
-      "description": "Stair base: lower flight rises east (south half) to 2F"
+      "description": "Stair base: lower flight rises east (south half, 28.3 deg) to 2F"
     },
     {
       "id": "WP201_StairArrival",
       "floor": 2,
       "pos_zup_m": [
-        21.2,
+        18.1,
         6.85,
         4.2
       ],
       "yaw_deg": 180.0,
       "kind": "stair",
       "dwell_s": 0.0,
-      "min_clearance_m": 0.5,
+      "min_clearance_m": 0.45,
       "nearest_obstacle": "OPENING_STAIR",
       "inspect_targets": [],
       "description": "Arrive on 2F from 1F stair (north half)"
@@ -258,14 +258,14 @@
       "id": "WP202_ProductColumnKettle",
       "floor": 2,
       "pos_zup_m": [
-        19.0,
-        7.0,
+        17.5,
+        7.3,
         4.2
       ],
-      "yaw_deg": 90.0,
+      "yaw_deg": 60.0,
       "kind": "inspect",
       "dwell_s": 3.0,
-      "min_clearance_m": 1.167,
+      "min_clearance_m": 0.583,
       "nearest_obstacle": "COLUMN(18,8)",
       "inspect_targets": [
         "T201",
@@ -351,30 +351,30 @@
       "id": "WP207_StairUp",
       "floor": 2,
       "pos_zup_m": [
-        21.2,
+        18.1,
         5.15,
         4.2
       ],
       "yaw_deg": 0.0,
       "kind": "stair",
       "dwell_s": 0.0,
-      "min_clearance_m": 0.5,
+      "min_clearance_m": 0.45,
       "nearest_obstacle": "OPENING_STAIR",
       "inspect_targets": [],
-      "description": "Stair base: lower flight rises east (south half) to 3F"
+      "description": "Stair base: lower flight rises east (south half, 27.1 deg) to 3F"
     },
     {
       "id": "WP301_StairArrival",
       "floor": 3,
       "pos_zup_m": [
-        21.2,
+        18.1,
         6.85,
         8.2
       ],
       "yaw_deg": 180.0,
       "kind": "stair",
       "dwell_s": 0.0,
-      "min_clearance_m": 0.5,
+      "min_clearance_m": 0.45,
       "nearest_obstacle": "OPENING_STAIR",
       "inspect_targets": [],
       "description": "Arrive on 3F from 2F stair (north half)"
@@ -383,15 +383,15 @@
       "id": "WP302_ColdTrap2",
       "floor": 3,
       "pos_zup_m": [
-        19.6,
-        3.7,
+        17.6,
+        3.3,
         8.2
       ],
-      "yaw_deg": -90.0,
+      "yaw_deg": -45.0,
       "kind": "inspect",
       "dwell_s": 3.0,
-      "min_clearance_m": 0.55,
-      "nearest_obstacle": "PL-VAC-T",
+      "min_clearance_m": 0.585,
+      "nearest_obstacle": "COLUMN(18,4)",
       "inspect_targets": [
         "CT302"
       ],

@@ -46,7 +46,7 @@ Every number below comes from a per-floor occupancy-grid analysis (5 cm cells; e
 
 | Property | Value | Notes |
 | :--- | :--- | :--- |
-| **Walkable floors** | `3` solid slabs + 1 dog-leg staircase (2 flights per storey, `1.58 m` wide) | Lower flight starts at the west stair edge (south half). The upper flight arrives at the west edge (north half), directly on the next floor's central walkway |
+| **Walkable floors** | `3` solid slabs + 1 OSHA/GB walkable dog-leg staircase (`28.3°` 1F→2F / `27.1°` 2F→3F, `1.58 m` clear flight width) | `14` solid closed-riser steps per flight (`15.0 cm` / `14.3 cm` risers × `27.9 cm` treads), `1.20 m` solid intermediate landing, flush slab-to-stair nosing, baked-in anti-slip `UsdPhysics.MaterialAPI` (`μ = 1.0`) |
 | **Central walkway** | `3.25 m` min clear width, `≥ 2.20 m` headroom | **1F: continuous.** **2F / 3F:** the railed equipment hoistway (`x 12.40–14.80 m`) interrupts the walkway; robots bypass it through the south bay |
 | **Static physics colliders** | `956` (`UsdPhysics.CollisionAPI`, triangle mesh) | Contact-accurate locomotion & LiDAR raycasting |
 | **Inline valves & instruments** | `50` total: `27` ball, `8` gate, `8` control, `4` check, `3` rotameters (`21` on 1F, `19` on 2F, `10` on 3F) | Ball / gate / control = `43` operable valves |
@@ -54,16 +54,32 @@ Every number below comes from a per-floor occupancy-grid analysis (5 cm cells; e
 | **Chainwheel-operated** | `9` valves (`+1.86 m` to `+3.68 m` above slab) | Chainwheel drop modelled; suitable for chain-pull manipulation tasks |
 | **Rear-access only** | `11` valves (3F reactor-top solvent & dryer vacuum valves, 2F thermal-oil control valves) | Within reach height, but no collision-free standing pose is connected to the walkways. Flagged `access = rear_access_unverified` |
 | **Inspection-only targets** | `4` check valves + `3` eye-level rotameters (`FI-201`, `FI-CRU1`, `FI-SLV1`), plus pressure / vacuum / level gauges and `BUND1` | Vision-language gauge reading & leak inspection |
-| **Piping integrity** | `117` pipelines (`593.3 m`, `185` R=1.5D elbows), `141/141` closed nozzles | `0` clashes with columns, beams, rooms, stairs, showers or equipment (min pipe-to-pipe outer gap `33 mm` incl. insulation) |
+| **Piping integrity** | `117` pipelines (`593.3 m`, `187` R=1.5D elbows), `141/141` closed nozzles | `0` clashes with columns, beams, rooms, stairs, showers or equipment (min pipe-to-pipe outer gap `33 mm` incl. insulation) |
 
 Each anchor in [`valve_anchors.json`](./valve_anchors.json) carries an `access` field (`direct_floor_verified`, `chainwheel`, `rear_access_unverified`, `inspection_only`) so training pipelines can filter targets directly.
 
-### Training configs (geometry-verified, not yet RL-trained)
+### Isaac Lab Physical Verification (Unitree Go2 · 3-Story Patrol & 112-Step Stair Traversal)
 
-- [`training/configs/002_inspection_waypoints.json`](../../training/configs/002_inspection_waypoints.json): `24` collision-checked Go2 / Spot / Carter patrol waypoints across 1F → 2F → 3F (min clearance `≥ 0.42 m`, all connected through the stair), with stair-transition pairs.
-- [`training/configs/002_humanoid_valve_tasks.json`](../../training/configs/002_humanoid_valve_tasks.json): `23` humanoid standing poses (position + yaw facing the valve) for every floor-operable valve, each with clearance and difficulty tier.
+Scene `002_multistory_batch_distillation_plant` has been **end-to-end physics-verified in NVIDIA Isaac Lab 2.1.0** using a stair-capable Unitree Go2 PPO policy (`checkpoints/002_go2_multistory_stairs/policy_actor.pt` on Hugging Face) directly inside the unmodified `956`-collider `plant_isaac.usd` stage (no runtime physics patches):
 
-> **Status:** These configs have passed geometric verification only. No RL policy has been trained on Scene 002 yet. The pretrained Go2 checkpoint in this repository was trained on Scene 001.
+| Verification Metric | Measured Result (`eval_scene002_results.json`) |
+| :--- | :--- |
+| **Complete 3-Story Mission** | `1F Patrol → 1F→2F Climb → 2F Patrol (Hoistway Bypass & Dryers) → 2F→3F Climb → 3F Reactor Deck → 3F→2F→1F Descent` |
+| **Waypoints Reached** | **`51 / 51` (`100.0%`)** |
+| **Stair Steps Traversed** | **`112` consecutive solid steps** (`56` ascending + `56` descending) + **`4` × `180°` landing U-turns** |
+| **Elevation Profile (`Z`)** | `0.00 m (1F) → 4.20 m (2F @ 28.5 s) → 8.20 m (3F @ 87.8 s, peak torso Z = 8.597 m) → 4.20 m (147.6 s) → 0.00 m (175.1 s)` |
+| **Falls / Base Collisions** | **`0` falls · `0.0 N` peak base contact force** |
+| **Stair Physics Guarantee** | `28.3° / 15.0 cm` (1F→2F) & `27.1° / 14.3 cm` (2F→3F) × `27.9 cm` closed risers · baked-in `Industrial_AntiSlip_PhysicsMat` (`μ = 1.0`) |
+
+<p align="center">
+  <img src="../../assets/002_go2_multistory_strip.png" alt="Unitree Go2 Isaac Lab 3-Story Patrol and Stair Climb/Descent Verification in Scene 002" width="96%">
+</p>
+
+### Training Configs
+
+- [`training/configs/002_inspection_waypoints.json`](../../training/configs/002_inspection_waypoints.json): `24` collision-checked Go2 / Spot / Carter patrol waypoints across 1F → 2F → 3F (min clearance `≥ 0.42 m`, connected through the verified walkable staircase).
+- [`training/configs/002_humanoid_valve_tasks.json`](../../training/configs/002_humanoid_valve_tasks.json): `23` geometry-verified humanoid standing poses (position + yaw facing the valve) for every floor-operable valve, each with clearance and difficulty tier.
+- [`training/go2_inspection/train_go2_stairs.py`](../../training/go2_inspection/train_go2_stairs.py) & [`training/go2_inspection/eval_scene002_stairs.py`](../../training/go2_inspection/eval_scene002_stairs.py): Reproducible Isaac Lab stair-policy training and full 51-waypoint Scene 002 USD verification scripts.
 
 ---
 
@@ -81,11 +97,11 @@ Each anchor in [`valve_anchors.json`](./valve_anchors.json) carries an `access` 
 │   ├── Floor3_BatchReactors_ColdTraps
 │   └── Quadruped_EyeLevel_Walkway
 └── ChemScape_PilotPlant
-    ├── Looks                                       # Linear UsdPreviewSurface PBR materials
-    ├── Building_Envelope                           # 1F/2F/3F slabs, concrete frame, staircase, walls, MCC & control room
+    ├── Looks                                       # Linear UsdPreviewSurface PBR + Industrial_AntiSlip_PhysicsMat (mu=1.0)
+    ├── Building_Envelope                           # 1F/2F/3F slabs, concrete frame, 28.3° walkable stairs, walls, MCC & control room
     ├── Gantries_And_Supports                       # Floor penetration sleeves, beam trapezes, wall brackets, BUND1
     ├── Equipment                                   # 42 vessels, reactors, dryers, distillation units, condensers & pumps
-    ├── Pipelines                                   # 117 orthogonal pipelines (185 × 90° elbows, 593.3 m)
+    ├── Pipelines                                   # 117 orthogonal pipelines (187 × 90° elbows, 593.3 m)
     └── Interactive_Valves_Anchors                  # 50 Z-up Xform anchors (chemscape:floor, ergoHeightM, operatorAid)
 ```
 

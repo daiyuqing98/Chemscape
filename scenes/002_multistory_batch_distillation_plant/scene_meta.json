@@ -3716,6 +3716,16 @@
         [
           21.38,
           3.25,
+          -8.1
+        ],
+        [
+          18.25,
+          3.25,
+          -8.1
+        ],
+        [
+          18.25,
+          3.25,
           -3.25
         ],
         [
@@ -3743,8 +3753,8 @@
         "top_in"
       ],
       "tap": null,
-      "elbows": 4,
-      "note": "Gravity flow of purified product from 3F T201 condenser down to 1F product buffer tank V203"
+      "elbows": 6,
+      "note": "Gravity flow of purified product from 3F T201 condenser routed clear of east staircase down to 1F product buffer tank V203"
     },
     "PL-PRD02": {
       "svc": "prod",
@@ -8001,7 +8011,7 @@
         "level": "hard",
         "src": "HG/T 20549 / RV PG-17",
         "passed": true,
-        "summary": "117 orthogonal pipelines with 185 compliant R=1.5D long-radius elbows",
+        "summary": "117 orthogonal pipelines with 187 compliant R=1.5D long-radius elbows",
         "violations": []
       },
       {
@@ -8084,9 +8094,9 @@
     "lines": 117,
     "valves": 47,
     "rotameters": 3,
-    "elbows": 185,
+    "elbows": 187,
     "length_m": 593.3,
-    "tris": 565640,
+    "tris": 568556,
     "rules_score": 100.0,
     "operable_valves_direct": 34,
     "operable_valves_chainwheel": 9,
@@ -8146,7 +8156,7 @@
         "floor": 2,
         "kind": "stair",
         "rect_xy_m": [
-          21.7,
+          18.61,
           4.25,
           23.75,
           7.75
@@ -8266,7 +8276,7 @@
         "floor": 3,
         "kind": "stair",
         "rect_xy_m": [
-          21.7,
+          18.61,
           4.25,
           23.75,
           7.75
@@ -8277,41 +8287,41 @@
     ],
     "staircase": {
       "footprint_xy_m": [
-        21.75,
+        18.6,
         4.3,
         23.7,
         7.7
       ],
-      "type": "dog-leg, 2 flights per storey",
-      "flight_width_m": 1.58,
+      "type": "dog-leg, 2 flights per storey (28.3 deg 1F->2F, 27.1 deg 2F->3F, 14 closed risers/flight, 15.0/14.3 cm riser, 27.9 cm tread, 1.20 m landing)",
+      "flight_width_m": 1.62,
       "entry_points": {
         "1F": {
           "up": [
-            21.3,
+            18.1,
             5.15
           ]
         },
         "2F": {
           "arrive": [
-            21.3,
+            18.1,
             6.85
           ],
           "up": [
-            21.3,
+            18.1,
             5.15
           ]
         },
         "3F": {
           "arrive": [
-            21.3,
+            18.1,
             6.85
           ]
         }
       },
-      "note": "Lower flight starts at the west edge (south half) and rises east to a landing; upper flight rises west and arrives at the west edge (north half) on the next floor's central walkway."
+      "note": "Lower flight starts at the west edge (south half) and rises east to a 1.20 m deep solid landing; upper flight rises west and arrives flush at the west edge (north half) on the next floor's central walkway."
     },
     "default_spawn_zup_m": [
-      18.5,
+      17.2,
       6.0,
       0.0
     ]

@@ -67,7 +67,7 @@ Piping,PIPE-DN100,Overhead Vapor Lines (DN100 Insulated),DN100 SS304 + 60 mm Alu
 Piping,PIPE-DN100,Vacuum Off-Gas Exhaust (DN40-DN100),DN100 SS304 (ASME B36.10M),10.17,m,Multi-Story Rack,Cumulative centerline length
 Piping,PIPE-DN150,High-Vacuum Manifold & Headers (DN50-DN150),DN150 SS304 (ASME B36.10M),10.45,m,Multi-Story Rack,Cumulative centerline length
 Fittings,ELB90-DN25,90-deg Long-Radius Butt-Weld Elbow,DN25 SS304 R=1.5D,17,pcs,Plant-Wide,ASME B16.9 standard
-Fittings,ELB90-DN40,90-deg Long-Radius Butt-Weld Elbow,DN40 SS304 R=1.5D,97,pcs,Plant-Wide,ASME B16.9 standard
+Fittings,ELB90-DN40,90-deg Long-Radius Butt-Weld Elbow,DN40 SS304 R=1.5D,99,pcs,Plant-Wide,ASME B16.9 standard
 Fittings,ELB90-DN50,90-deg Long-Radius Butt-Weld Elbow,DN50 SS304 R=1.5D,43,pcs,Plant-Wide,ASME B16.9 standard
 Fittings,ELB90-DN80,90-deg Long-Radius Butt-Weld Elbow,DN80 SS304 R=1.5D,12,pcs,Plant-Wide,ASME B16.9 standard
 Fittings,ELB90-DN100,90-deg Long-Radius Butt-Weld Elbow,DN100 SS304 R=1.5D,14,pcs,Plant-Wide,ASME B16.9 standard

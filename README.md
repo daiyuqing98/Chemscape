@@ -32,7 +32,7 @@ Standard generative 3D rooms break down in Embodied AI training—pipes float in
 Chemscape currently ships **2 complete, code-audited virtual chemical plant scenes** spanning two distinct industrial scales:
 
 1. **Scene 001 (`001_resin_purification_pilot`)** — *Single-Story Fine-Chemical Resin Purification Pilot Workshop* (`17.0 × 10.0 × 4.4 m`): Compact pilot-scale skid with elevated steel platforms (`PLT1`–`PLT3`), 3-tier solvent drum gantry, `+2.36 m` portal pipe bridges, `30` valve/instrument anchors, and a pretrained Unitree Go2 inspection patrol checkpoint.
-2. **Scene 002 (`002_multistory_batch_distillation_plant`)** — *Three-Story Batch Reaction, Vacuum Drying & Dual-Column Distillation Workshop* (`24.0 × 12.0 × 12.6 m`): Full-scale 3-level reinforced-concrete frame (`1F/2F/3F` solid slabs + staircases) with floor-penetrating jacketed batch reactors, gravity-fed horizontal vacuum rake dryers, dual cross-floor `5000 L` vacuum distillation columns, 10-pump oil-free vacuum station, `50` multi-floor valve/instrument anchors (`23` with verified humanoid standing poses, `9` chainwheel-operated), `24` geometry-verified patrol waypoints, and `956` static `UsdPhysics` colliders.
+2. **Scene 002 (`002_multistory_batch_distillation_plant`)** — *Three-Story Batch Reaction, Vacuum Drying & Dual-Column Distillation Workshop* (`24.0 × 12.0 × 12.6 m`): Full-scale 3-level reinforced-concrete frame (`1F/2F/3F` solid slabs + OSHA/GB `28.3° / 27.1°` solid closed-riser dog-leg staircases with baked-in `μ = 1.0` anti-slip physics) with floor-penetrating jacketed batch reactors, gravity-fed horizontal vacuum rake dryers, dual cross-floor `5000 L` vacuum distillation columns, 10-pump oil-free vacuum station, `50` multi-floor valve/instrument anchors (`23` with verified humanoid standing poses, `9` chainwheel-operated), `956` static `UsdPhysics` colliders, and a **physics-verified Unitree Go2 3-story patrol & stair-traversal policy**.
 
 ---
 
@@ -72,9 +72,25 @@ Large 3D assets (`.usd`, `.glb`) are hosted on [Hugging Face Datasets (`CC199398
 
 ---
 
-## Verified RL Training Showcase (NVIDIA Isaac Lab · RTX Path Tracing)
+## Verified RL Training Showcases (NVIDIA Isaac Lab · RTX Rendering)
 
-To validate that Chemscape's code-compliant virtual workshops work out-of-the-box for real robotics training, we trained an **industrial inspection Unitree Go2** (equipped with a 3D LiDAR + dual-lens optical/thermal PTZ camera head) in Scene 001 using a **2.0 Hz periodic diagonal-trot clock** (`training/go2_inspection/trot_env_cfg.py`) across **4,096 parallel environments (41.3M timesteps)**:
+To validate that Chemscape's code-compliant virtual workshops work out-of-the-box for real robotics training, we verified Unitree Go2 policies in **both Scene 001 (single-story pilot)** and **Scene 002 (three-story production plant with dog-leg staircases)**:
+
+### 1. Scene 002 — Three-Story Patrol & 112-Step Dog-Leg Stair Traversal (Isaac Lab 2.1.0)
+
+Using a stair-capable Unitree Go2 PPO policy fine-tuned on `12–17.5 cm` stairs (`training/go2_inspection/train_go2_stairs.py`) directly inside Scene 002's unmodified `956`-collider OpenUSD stage (`plant_isaac.usd`, with `28.3° / 27.1°` closed-riser stairs & baked-in `μ = 1.0` anti-slip `UsdPhysics.MaterialAPI`):
+
+- **Full Round-Trip 3-Story Mission**: **`51 / 51` waypoints (`100.0%`)** across `1F Patrol → 1F→2F Climb → 2F Rake Dryers (Hoistway Bypass) → 2F→3F Climb → 3F Reactor Deck → 3F→2F→1F Descent` (`175.1 s` sim time)
+- **Stair-Climbing & Descent Reliability**: **`112` consecutive solid stair steps** (`56` ascending + `56` descending, `16.4 m` cumulative elevation `Z = 0.0 → 4.2 → 8.2 → 4.2 → 0.0 m`, peak torso `Z = 8.597 m`) + **`4` × `180°` landing U-turns** · **`0` falls** · **`0.0 N` peak base contact**
+- **Pretrained Stair Checkpoint & 720p RTX Videos**: Hosted on [Hugging Face (`checkpoints/002_go2_multistory_stairs/`)](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/002_go2_multistory_stairs)
+
+<p align="center">
+  <img src="assets/002_go2_multistory_strip.png" alt="Unitree Go2 Isaac Lab 3-Story Patrol and 112-Step Stair Climb/Descent Verification in Scene 002" width="92%">
+</p>
+
+### 2. Scene 001 — Periodic Diagonal-Trot Inspection Patrol (4,096 Envs · 41.3M Steps)
+
+Trained an **industrial inspection Unitree Go2** (3D LiDAR + dual-lens optical/thermal PTZ head) in Scene 001 using a **2.0 Hz periodic diagonal-trot clock** (`training/go2_inspection/trot_env_cfg.py`) across **4,096 parallel environments (41.3M timesteps)**:
 
 - **Diagonal Trot Alternation Match**: **`95.9%`** (`FL+RR` alternating crisply with `FR+RL` at `10.0–10.8 cm` peak swing foot clearance, zero floor skating)
 - **Upright Industrial Posture**: **`0.37–0.39 m`** steady torso height · **`100.0%` episode survival** (`1000 / 1000` steps) · **`0` collisions** passing beneath the `+2.36 m` portal pipe bridge (`GNT2`)
