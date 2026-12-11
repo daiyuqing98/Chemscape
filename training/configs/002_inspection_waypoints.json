@@ -1,0 +1,495 @@
+{
+  "scene_id": "002_multistory_batch_distillation_plant",
+  "coordinate_system": "Isaac Sim Z-up meters",
+  "status": "geometry-verified (occupancy-grid clearance + reachability); RL policy not yet trained on this scene",
+  "robot_defaults": {
+    "go2": {
+      "spawn_zup_m": [
+        18.5,
+        6.0,
+        0.42
+      ],
+      "spawn_yaw_deg": 180.0,
+      "body_radius_m": 0.35
+    },
+    "spot": {
+      "spawn_zup_m": [
+        18.5,
+        6.0,
+        0.65
+      ],
+      "spawn_yaw_deg": 180.0,
+      "body_radius_m": 0.42
+    },
+    "carter": {
+      "spawn_zup_m": [
+        18.5,
+        6.0,
+        0.05
+      ],
+      "spawn_yaw_deg": 180.0,
+      "body_radius_m": 0.45
+    }
+  },
+  "stair_transitions": [
+    {
+      "from_floor": 1,
+      "to_floor": 2,
+      "depart": "WP110_StairBase",
+      "arrive": "WP201_StairArrival"
+    },
+    {
+      "from_floor": 2,
+      "to_floor": 3,
+      "depart": "WP207_StairUp",
+      "arrive": "WP301_StairArrival"
+    }
+  ],
+  "waypoints": [
+    {
+      "id": "WP101_Spawn_MainAisle",
+      "floor": 1,
+      "pos_zup_m": [
+        18.5,
+        6.0,
+        0.0
+      ],
+      "yaw_deg": 180.0,
+      "kind": "patrol",
+      "dwell_s": 0.0,
+      "min_clearance_m": 1.718,
+      "nearest_obstacle": "COLUMN(18,8)",
+      "inspect_targets": [],
+      "description": "Spawn on 1F central walkway facing west"
+    },
+    {
+      "id": "WP102_CrudeFeedPump",
+      "floor": 1,
+      "pos_zup_m": [
+        16.4,
+        7.0,
+        0.0
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.3,
+      "nearest_obstacle": "P201",
+      "inspect_targets": [
+        "P201",
+        "FI-CRU1",
+        "V107"
+      ],
+      "description": "Inspect crude distillate pump P201, rotameter FI-CRU1 and receiver V107"
+    },
+    {
+      "id": "WP103_VacuumStation_East",
+      "floor": 1,
+      "pos_zup_m": [
+        18.8,
+        4.75,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 0.743,
+      "nearest_obstacle": "COLUMN(18,4)",
+      "inspect_targets": [
+        "VP103",
+        "VP104",
+        "VP105",
+        "VP108",
+        "VP109",
+        "VP110"
+      ],
+      "description": "Inspect east half of the 10-pump oil-free vacuum station"
+    },
+    {
+      "id": "WP104_VacuumStation_West",
+      "floor": 1,
+      "pos_zup_m": [
+        14.8,
+        4.75,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.351,
+      "nearest_obstacle": "V-VP02",
+      "inspect_targets": [
+        "VP101",
+        "VP102",
+        "VP106",
+        "VP107",
+        "PL-VAC-MAN"
+      ],
+      "description": "Inspect west half of vacuum station and DN150 manifold"
+    },
+    {
+      "id": "WP105_SurgeBuffer",
+      "floor": 1,
+      "pos_zup_m": [
+        11.85,
+        4.75,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 0.5,
+      "nearest_obstacle": "COLUMN(12,4)",
+      "inspect_targets": [
+        "V403"
+      ],
+      "description": "Read vacuum gauge on surge buffer V403"
+    },
+    {
+      "id": "WP106_BundedTanks",
+      "floor": 1,
+      "pos_zup_m": [
+        9.0,
+        4.75,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.32,
+      "nearest_obstacle": "SAMPLE",
+      "inspect_targets": [
+        "BUND1",
+        "T101",
+        "V203",
+        "SAMPLE",
+        "FI-SLV1",
+        "PSV1"
+      ],
+      "description": "Inspect spill bund, day tanks, sampling station, rotameter FI-SLV1 and PSV1"
+    },
+    {
+      "id": "WP107_CakeStation2",
+      "floor": 1,
+      "pos_zup_m": [
+        9.1,
+        7.2,
+        0.0
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.4,
+      "nearest_obstacle": "SD102",
+      "inspect_targets": [
+        "SD102"
+      ],
+      "description": "Inspect solid cake discharge station SD102"
+    },
+    {
+      "id": "WP108_SafetyShower",
+      "floor": 1,
+      "pos_zup_m": [
+        6.2,
+        5.4,
+        0.0
+      ],
+      "yaw_deg": 180.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.026,
+      "nearest_obstacle": "SAFETY_SHOWER_1F",
+      "inspect_targets": [
+        "SAFETY_SHOWER_1F"
+      ],
+      "description": "Verify emergency eyewash / safety shower"
+    },
+    {
+      "id": "WP109_CakeStation1",
+      "floor": 1,
+      "pos_zup_m": [
+        3.3,
+        7.2,
+        0.0
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.4,
+      "nearest_obstacle": "SD101",
+      "inspect_targets": [
+        "SD101"
+      ],
+      "description": "Inspect solid cake discharge station SD101"
+    },
+    {
+      "id": "WP110_StairBase",
+      "floor": 1,
+      "pos_zup_m": [
+        21.3,
+        5.15,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "kind": "stair",
+      "dwell_s": 0.0,
+      "min_clearance_m": 0.45,
+      "nearest_obstacle": "STAIR_1F_2F",
+      "inspect_targets": [],
+      "description": "Stair base: lower flight rises east (south half) to 2F"
+    },
+    {
+      "id": "WP201_StairArrival",
+      "floor": 2,
+      "pos_zup_m": [
+        21.2,
+        6.85,
+        4.2
+      ],
+      "yaw_deg": 180.0,
+      "kind": "stair",
+      "dwell_s": 0.0,
+      "min_clearance_m": 0.5,
+      "nearest_obstacle": "OPENING_STAIR",
+      "inspect_targets": [],
+      "description": "Arrive on 2F from 1F stair (north half)"
+    },
+    {
+      "id": "WP202_ProductColumnKettle",
+      "floor": 2,
+      "pos_zup_m": [
+        19.0,
+        7.0,
+        4.2
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.167,
+      "nearest_obstacle": "COLUMN(18,8)",
+      "inspect_targets": [
+        "T201",
+        "TV-T201"
+      ],
+      "description": "Inspect product distillation kettle T201 level gauge"
+    },
+    {
+      "id": "WP203_SouthBay_East",
+      "floor": 2,
+      "pos_zup_m": [
+        16.0,
+        2.6,
+        4.2
+      ],
+      "yaw_deg": 180.0,
+      "kind": "patrol",
+      "dwell_s": 0.0,
+      "min_clearance_m": 1.238,
+      "nearest_obstacle": "PL-VAC-CT301",
+      "inspect_targets": [],
+      "description": "Bypass the railed central hoistway through the 2F south bay"
+    },
+    {
+      "id": "WP204_SouthBay_West",
+      "floor": 2,
+      "pos_zup_m": [
+        11.0,
+        2.6,
+        4.2
+      ],
+      "yaw_deg": 90.0,
+      "kind": "patrol",
+      "dwell_s": 0.0,
+      "min_clearance_m": 1.442,
+      "nearest_obstacle": "COLUMN(12,4)",
+      "inspect_targets": [],
+      "description": "South bay west of hoistway"
+    },
+    {
+      "id": "WP205_RakeDryer2",
+      "floor": 2,
+      "pos_zup_m": [
+        9.1,
+        6.6,
+        4.2
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 2.0,
+      "nearest_obstacle": "D202",
+      "inspect_targets": [
+        "D202",
+        "V-SLR03",
+        "V-SLR04",
+        "V-DRY2"
+      ],
+      "description": "Inspect rake dryer D202 and gravity slurry chute valves"
+    },
+    {
+      "id": "WP206_RakeDryer1",
+      "floor": 2,
+      "pos_zup_m": [
+        3.6,
+        6.6,
+        4.2
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 2.0,
+      "nearest_obstacle": "D201",
+      "inspect_targets": [
+        "D201",
+        "V-SLR01",
+        "V-SLR02",
+        "V-DRY1"
+      ],
+      "description": "Inspect rake dryer D201 and gravity slurry chute valves"
+    },
+    {
+      "id": "WP207_StairUp",
+      "floor": 2,
+      "pos_zup_m": [
+        21.2,
+        5.15,
+        4.2
+      ],
+      "yaw_deg": 0.0,
+      "kind": "stair",
+      "dwell_s": 0.0,
+      "min_clearance_m": 0.5,
+      "nearest_obstacle": "OPENING_STAIR",
+      "inspect_targets": [],
+      "description": "Stair base: lower flight rises east (south half) to 3F"
+    },
+    {
+      "id": "WP301_StairArrival",
+      "floor": 3,
+      "pos_zup_m": [
+        21.2,
+        6.85,
+        8.2
+      ],
+      "yaw_deg": 180.0,
+      "kind": "stair",
+      "dwell_s": 0.0,
+      "min_clearance_m": 0.5,
+      "nearest_obstacle": "OPENING_STAIR",
+      "inspect_targets": [],
+      "description": "Arrive on 3F from 2F stair (north half)"
+    },
+    {
+      "id": "WP302_ColdTrap2",
+      "floor": 3,
+      "pos_zup_m": [
+        19.6,
+        3.7,
+        8.2
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 0.55,
+      "nearest_obstacle": "PL-VAC-T",
+      "inspect_targets": [
+        "CT302"
+      ],
+      "description": "Read vacuum gauge on cold trap CT302"
+    },
+    {
+      "id": "WP303_ColdTrap1",
+      "floor": 3,
+      "pos_zup_m": [
+        16.0,
+        3.0,
+        8.2
+      ],
+      "yaw_deg": 180.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.006,
+      "nearest_obstacle": "PL-VAC-CT301",
+      "inspect_targets": [
+        "CT301"
+      ],
+      "description": "Inspect cold trap CT301; bypass hoistway on south side"
+    },
+    {
+      "id": "WP304_HeadTankB",
+      "floor": 3,
+      "pos_zup_m": [
+        10.0,
+        3.6,
+        8.2
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.526,
+      "nearest_obstacle": "V311B",
+      "inspect_targets": [
+        "V311B"
+      ],
+      "description": "Inspect elevated gravity head tank V311B level gauge"
+    },
+    {
+      "id": "WP305_Reactors34",
+      "floor": 3,
+      "pos_zup_m": [
+        10.0,
+        6.4,
+        8.2
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.32,
+      "nearest_obstacle": "SF302",
+      "inspect_targets": [
+        "R303",
+        "R304",
+        "SF302"
+      ],
+      "description": "Inspect reactors R303/R304 and solid feeder SF302"
+    },
+    {
+      "id": "WP306_Reactors12",
+      "floor": 3,
+      "pos_zup_m": [
+        5.0,
+        6.4,
+        8.2
+      ],
+      "yaw_deg": 90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 1.5,
+      "nearest_obstacle": "CONTROL_ROOM",
+      "inspect_targets": [
+        "R301",
+        "R302",
+        "SF301"
+      ],
+      "description": "Inspect reactors R301/R302 and solid feeder SF301"
+    },
+    {
+      "id": "WP307_HeadTankA",
+      "floor": 3,
+      "pos_zup_m": [
+        5.5,
+        3.5,
+        8.2
+      ],
+      "yaw_deg": -90.0,
+      "kind": "inspect",
+      "dwell_s": 3.0,
+      "min_clearance_m": 0.424,
+      "nearest_obstacle": "COLUMN(6,4)",
+      "inspect_targets": [
+        "V311A"
+      ],
+      "description": "Inspect elevated gravity head tank V311A"
+    }
+  ]
+}

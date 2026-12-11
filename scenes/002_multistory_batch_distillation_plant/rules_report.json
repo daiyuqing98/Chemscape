@@ -1,0 +1,146 @@
+{
+  "scene_id": "002_multistory_batch_distillation_plant",
+  "version": "0.3.1-3Story",
+  "score": 100.0,
+  "hard_passed": 14,
+  "hard_total": 14,
+  "soft_passed": 1,
+  "soft_total": 1,
+  "checks": [
+    {
+      "code": "PHYS-01",
+      "title": "Gravity-Only Solid-Bearing Slurry Discharge (>= DN80, Zero Uphill)",
+      "level": "hard",
+      "src": "Process Physics",
+      "passed": true,
+      "summary": "4/4 insulated DN80 3F reactor -> 2F vacuum rake dryer slurry chutes drop purely by gravity",
+      "violations": []
+    },
+    {
+      "code": "PHYS-01b",
+      "title": "Elevated Solvent Head Tanks Pure Gravity Feed to Reactors",
+      "level": "hard",
+      "src": "Process Physics",
+      "passed": true,
+      "summary": "Elevated 3F head tanks V311A/B gravity-feed R301-R304 strictly downward with zero uphill legs",
+      "violations": []
+    },
+    {
+      "code": "PHYS-02",
+      "title": "Close-Coupled Reactor Vapor -> Condenser -> Gravity Receiver Units",
+      "level": "hard",
+      "src": "Process Layout",
+      "passed": true,
+      "summary": "4/4 reactor-condenser-receiver sub-trains connected via short DN100 insulated vapor goosenecks",
+      "violations": []
+    },
+    {
+      "code": "PHYS-03",
+      "title": "High-Vacuum System (DN80-DN150 Mains, Dual Cold Traps, Buffer & 10 Pumps)",
+      "level": "hard",
+      "src": "Vacuum Engineering",
+      "passed": true,
+      "summary": "Dual cold traps CT301/CT302 + surge buffer V403 + 10/10 oil-free vacuum pumps connected in staggered parallel",
+      "violations": []
+    },
+    {
+      "code": "PHYS-04",
+      "title": "210 C Thermal Cladding, Thermal Oil & Cooling Water Closed Loops",
+      "level": "hard",
+      "src": "HG/T 20546 / Thermal Spec",
+      "passed": true,
+      "summary": "8/8 heated vessels insulated with dual HTO loops + 8/8 condensers & cold traps connected to CW loops",
+      "violations": []
+    },
+    {
+      "code": "PORT-01",
+      "title": "Zero Open Unconnected Equipment Flanges",
+      "level": "hard",
+      "src": "Piping Integrity",
+      "passed": true,
+      "summary": "All 141/141 equipment flanged nozzles closed (0 open flanges)",
+      "violations": []
+    },
+    {
+      "code": "PIPE-07",
+      "title": "Zero 3D Collisions (Piping vs Columns, Beams, Rooms, Stairs & Equipment)",
+      "level": "hard",
+      "src": "HG/T 20549 PIPE-07",
+      "passed": true,
+      "summary": "0 clashes with columns, floor beams, MCC/control rooms, staircases, safety showers or equipment across all 3 floors",
+      "violations": []
+    },
+    {
+      "code": "PIPE-06",
+      "title": "Pipe-to-Pipe Outer Clearance >= 25 mm (Including Cladding)",
+      "level": "hard",
+      "src": "HG/T 20549 / RV PG-14",
+      "passed": true,
+      "summary": "All 117 pipelines collision-free (min outer surface clearance 33 mm)",
+      "violations": []
+    },
+    {
+      "code": "PIPE-02/15",
+      "title": "Orthogonal Multi-Story Piping & ASME R=1.5D 90-deg Elbows",
+      "level": "hard",
+      "src": "HG/T 20549 / RV PG-17",
+      "passed": true,
+      "summary": "117 orthogonal pipelines with 185 compliant R=1.5D long-radius elbows",
+      "violations": []
+    },
+    {
+      "code": "VLV-01/02",
+      "title": "Ergonomic Valve Reach (0.65-1.85 m Above Floor or Chainwheel)",
+      "level": "hard",
+      "src": "HG/T 20549 VLV-01/02",
+      "passed": true,
+      "summary": "All 50 inline valves & instruments within reachable height or equipped with chainwheels",
+      "violations": []
+    },
+    {
+      "code": "INS-06",
+      "title": "Vertical Upflow Rotameters at Eye Level (1.1-1.7 m, >=300 mm Straight)",
+      "level": "hard",
+      "src": "HG/T 20549 INS-06",
+      "passed": true,
+      "summary": "3/3 vertical upflow rotameters at eye level with >= 300 mm upstream straight run",
+      "violations": []
+    },
+    {
+      "code": "HDR-01",
+      "title": "Central 4.0 m Walkway Headroom >= 2.20 m on All 3 Floors",
+      "level": "hard",
+      "src": "HG/T 20546 HDR-01",
+      "passed": true,
+      "summary": "Clear >= 2.20 m overhead headroom verified across 1F, 2F, and 3F central aisles",
+      "violations": []
+    },
+    {
+      "code": "ACC-05",
+      "title": "3F Reactor Manways & Solid Feeder Hoppers <= 1.0 m Above Deck",
+      "level": "hard",
+      "src": "HG/T 20546.5 ACC-05",
+      "passed": true,
+      "summary": "6/6 charging points on 3F solid slab verified at <= 0.89 m ergonomic height",
+      "violations": []
+    },
+    {
+      "code": "VLV-08/17",
+      "title": "No Downward Valve Stems & Horizontal Check Valve Orientation",
+      "level": "hard",
+      "src": "HG/T 20549 / SH12",
+      "passed": true,
+      "summary": "50/50 valve stems and check-valve orientations compliant",
+      "violations": []
+    },
+    {
+      "code": "SUP-V3",
+      "title": "Floor Penetration Sleeves (100 mm Curb), Beam Trapezes & Wall Brackets",
+      "level": "soft",
+      "src": "Multi-Story Pipe Support",
+      "passed": true,
+      "summary": "17 sealed floor penetration sleeves, 17 shared beam trapeze hangers, and 18 wall cantilever brackets",
+      "violations": []
+    }
+  ]
+}

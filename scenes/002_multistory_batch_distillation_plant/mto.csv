@@ -1,0 +1,124 @@
+Category,Tag / Code,Description,Specification & Insulation,Quantity,Unit,Floor / Line,Notes
+Process Equipment,R301,1600L Jacketed Batch Reactor #1,"Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 1600 L, 210 C Thermal Oil Heating, Aluminum Cladding",1,unit,3F,1600 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer
+Process Equipment,R302,1600L Jacketed Batch Reactor #2,"Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 1600 L, 210 C Thermal Oil Heating, Aluminum Cladding",1,unit,3F,1600 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer
+Process Equipment,R303,3000L Jacketed Batch Reactor #3,"Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 3000 L, 210 C Thermal Oil Heating, Aluminum Cladding",1,unit,3F,3000 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer
+Process Equipment,R304,3000L Jacketed Batch Reactor #4,"Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 3000 L, 210 C Thermal Oil Heating, Aluminum Cladding",1,unit,3F,3000 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer
+Process Equipment,SF301,Enclosed Solid Feeder #1 (Reagent A / Catalyst),"Enclosed Screw Solid Feeder Hopper (SS304, Ergonomic Charging Height 0.89 m)",1,unit,3F,Floor-mounted enclosed solid charging feeder on 3F adjacent to reactor manways; hopper rim at +0.89 m (<= 1.0 m ergonomic spec)
+Process Equipment,SF302,Enclosed Solid Feeder #2 (Solid Feedstock B),"Enclosed Screw Solid Feeder Hopper (SS304, Ergonomic Charging Height 0.89 m)",1,unit,3F,Floor-mounted enclosed solid charging feeder on 3F adjacent to reactor manways; hopper rim at +0.89 m (<= 1.0 m ergonomic spec)
+Process Equipment,E301,Overhead Shell-and-Tube Condenser E301 (10 m2),"Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",1,unit,3F,"One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain"
+Process Equipment,V301,Overhead Condensate Receiver V301 (250L),SS304 Overhead Condensate Receiver 250 L (Paired w/ E301),1,unit,3F,
+Process Equipment,E302,Overhead Shell-and-Tube Condenser E302 (10 m2),"Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",1,unit,3F,"One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain"
+Process Equipment,V302,Overhead Condensate Receiver V302 (250L),SS304 Overhead Condensate Receiver 250 L (Paired w/ E302),1,unit,3F,
+Process Equipment,E303,Overhead Shell-and-Tube Condenser E303 (10 m2),"Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",1,unit,3F,"One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain"
+Process Equipment,V303,Overhead Condensate Receiver V303 (250L),SS304 Overhead Condensate Receiver 250 L (Paired w/ E303),1,unit,3F,
+Process Equipment,E304,Overhead Shell-and-Tube Condenser E304 (10 m2),"Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",1,unit,3F,"One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain"
+Process Equipment,V304,Overhead Condensate Receiver V304 (250L),SS304 Overhead Condensate Receiver 250 L (Paired w/ E304),1,unit,3F,
+Process Equipment,V311A,Elevated Solvent Gravity Head Tank A (1000L),"SS304 Elevated Gravity Metering Tank 1000 L (+1.85 m Frame, Pure Gravity Feed to R301/R302)",1,unit,3F,Elevated solvent gravity metering vessel on +1.85 m steel stand; fed by 1F pump P101 and gravity-discharges strictly downward into 3F batch reactors
+Process Equipment,V311B,Elevated Solvent Gravity Head Tank B (1000L),"SS304 Elevated Gravity Metering Tank 1000 L (+1.85 m Frame, Pure Gravity Feed to R303/R304)",1,unit,3F,Elevated solvent gravity metering vessel on +1.85 m steel stand; fed by 1F pump P101 and gravity-discharges strictly downward into 3F batch reactors
+Process Equipment,CT301,Cryogenic Vacuum Cold Trap #1 (Reaction & Drying),"Cryogenic Vacuum Cold Trap & Knock-Out Vessel OD 840 mm (Cooling Jacket, Vacuum Gauge & Bottom Condensate Drain Valve)",1,unit,3F,"3F vacuum cold trap with cooling water supply/return, local vacuum pressure gauge, capped bottom condensate drain valve, and DN100 drop riser to 1F vacuum manifold"
+Process Equipment,CT302,Cryogenic Vacuum Cold Trap #2 (Dual-Column Distillation),"Cryogenic Vacuum Cold Trap & Knock-Out Vessel OD 840 mm (Cooling Jacket, Vacuum Gauge & Bottom Condensate Drain Valve)",1,unit,3F,"3F vacuum cold trap with cooling water supply/return, local vacuum pressure gauge, capped bottom condensate drain valve, and DN100 drop riser to 1F vacuum manifold"
+Process Equipment,D201,3000L Horizontal Vacuum Rake Dryer #1,"Aluminum-Clad Horizontal Vacuum Rake Dryer 3000 L, Thermal Oil Jacketed, Dual Top Gravity Slurry Inlets & Bottom Cake Chute",1,unit,2F,3000 L horizontal vacuum rake dryer positioned directly below two 3F reactors for vertical gravity slurry charging; discharges dried solid cake through 2F floor chute to 1F
+Process Equipment,D202,3000L Horizontal Vacuum Rake Dryer #2,"Aluminum-Clad Horizontal Vacuum Rake Dryer 3000 L, Thermal Oil Jacketed, Dual Top Gravity Slurry Inlets & Bottom Cake Chute",1,unit,2F,3000 L horizontal vacuum rake dryer positioned directly below two 3F reactors for vertical gravity slurry charging; discharges dried solid cake through 2F floor chute to 1F
+Process Equipment,V201,Condensate Surge Receiver (800L),SS304 2F Condensate Surge Tank 800 L (Collects V301-V304 Gravity Condensate to T202),1,unit,2F,
+Process Equipment,T202,5000L Solvent Recovery Vacuum Distillation Unit,5000 L Cross-Floor Solvent Recovery Vacuum Distillation Unit (2F Kettle + 3F Packed Column & Condenser),1,unit,2F,5000 L cross-floor vacuum distillation assembly: 2F aluminum-clad reboiler kettle with magnetic level gauge and bottom heavy-residue drain valve + 3F packed column and overhead shell-and-tube condenser
+Process Equipment,T201,5000L Product Vacuum Distillation Unit,5000 L Cross-Floor Product Purification Vacuum Distillation Unit (2F Kettle + 3F Packed Column & Condenser),1,unit,2F,5000 L cross-floor vacuum distillation assembly: 2F aluminum-clad reboiler kettle with magnetic level gauge and bottom heavy-residue drain valve + 3F packed column and overhead shell-and-tube condenser
+Process Equipment,SD101,Enclosed Solid Cake Discharge Station #1 (Under D201),Enclosed Solid Cake FIBC Discharge Frame & Receiving Chute (Beneath 2F Vacuum Rake Dryer),1,unit,1F,1F enclosed FIBC bulk-bag discharge station directly beneath 2F horizontal vacuum rake dryer bottom chute
+Process Equipment,SD102,Enclosed Solid Cake Discharge Station #2 (Under D202),Enclosed Solid Cake FIBC Discharge Frame & Receiving Chute (Beneath 2F Vacuum Rake Dryer),1,unit,1F,1F enclosed FIBC bulk-bag discharge station directly beneath 2F horizontal vacuum rake dryer bottom chute
+Process Equipment,V107,Crude Distillate Receiver Tank (1200L),SS304 Crude Distillate Receiver 1200 L (Gravity Collection from 2F Vacuum Rake Dryers D201/D202),1,unit,1F,
+Process Equipment,P201,Crude Distillate Feed Pump (to 2F T201),"SS304 Explosion-Proof Centrifugal Pump DN40 (Suction Y-Strainer, Feeds 2F T201)",1,unit,1F,
+Process Equipment,BUND1,Spill Containment Bund (Day Buffer Tanks),Spill Containment Bund Pallet 4.2 x 2.2 m (Steel Grating & Static Grounding Bus),1,unit,1F,
+Process Equipment,T101,Solvent Day Buffer Tank (1500L),SS304 Solvent Day Buffer Tank 1500 L (Fresh Solvent Makeup + T202 Recovered Solvent Recycle),1,unit,1F,
+Process Equipment,V203,Product Buffer Tank (1500L),SS304 Purified Product Buffer Tank 1500 L (Gravity Feed from 3F T201 Overhead Condenser),1,unit,1F,
+Process Equipment,P101,Solvent Transfer Pump (to 3F Head Tanks),SS304 Explosion-Proof Centrifugal Pump DN40 (Suction Y-Strainer & PSV1 Relief Return to T101),1,unit,1F,
+Process Equipment,SAMPLE,Product Vertical Sampling Station,"Enclosed Vertical Liquid Sampling Station DN25 (Spout +800 mm, Funnel Gap 150 mm)",1,unit,1F,"Compliant with HG/T 20549.5: liquid sampling spout elevation 800 mm, 150 mm above stainless-steel drip funnel"
+Process Equipment,V403,Horizontal Vacuum Surge Buffer Vessel,Horizontal Vacuum Surge Buffer Vessel OD 720 x 1450 mm (Vacuum Gauge & Bottom Condensate Drain Valve),1,unit,1F,1F horizontal vacuum surge buffer vessel dampening pressure pulsations across the DN150 manifold serving 10 parallel oil-free vacuum pumps
+Process Equipment,VP101,Oil-Free Reciprocating Vacuum Pump VP101,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP106,Oil-Free Reciprocating Vacuum Pump VP106,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP102,Oil-Free Reciprocating Vacuum Pump VP102,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP107,Oil-Free Reciprocating Vacuum Pump VP107,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP103,Oil-Free Reciprocating Vacuum Pump VP103,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP108,Oil-Free Reciprocating Vacuum Pump VP108,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP104,Oil-Free Reciprocating Vacuum Pump VP104,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP109,Oil-Free Reciprocating Vacuum Pump VP109,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP105,Oil-Free Reciprocating Vacuum Pump VP105,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,VP110,Oil-Free Reciprocating Vacuum Pump VP110,"Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",1,unit,1F,Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header
+Process Equipment,PSV1,P101 Discharge Safety Relief Valve,Spring-Loaded Safety Relief Valve DN25 x DN25 (Relieves Back to T101),1,unit,1F,"Overpressure relief protection on P101 solvent transfer pump discharge (API 520 vertical inlet, closed relief return to T101)"
+Piping,PIPE-DN25,High-Boiling Solvent Feed & Recovery (DN40),DN25 SS304 (ASME B36.10M),2.42,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN25,Nitrogen Blanketing (DN25-DN40),DN25 SS304 (ASME B36.10M),58.57,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN25,Purified Product Lines (DN40),DN25 SS304 (ASME B36.10M),0.75,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN40,Cooling Water Return (DN40-DN80),DN40 SS304 (ASME B36.10M),28.19,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN40,Cooling Water Supply (DN40-DN80),DN40 SS304 (ASME B36.10M),36.24,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN40,High-Boiling Solvent Feed & Recovery (DN40),DN40 SS304 (ASME B36.10M),70.68,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN40,Nitrogen Blanketing (DN25-DN40),DN40 SS304 (ASME B36.10M),20.19,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN40,Process Condensate & Crude Distillate (DN40),DN40 SS304 (ASME B36.10M),47.5,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN40,Purified Product Lines (DN40),DN40 SS304 (ASME B36.10M),31.51,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN40,Vacuum Off-Gas Exhaust (DN40-DN100),DN40 SS304 (ASME B36.10M),27.95,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN50,High-Vacuum Manifold & Headers (DN50-DN150),DN50 SS304 (ASME B36.10M),32.08,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN50,"Thermal Oil Return (210 C, DN50-DN80 Insulated)",DN50 SS304 + 60 mm Aluminum Cladding,17.3,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN50,"Thermal Oil Supply (210 C, DN50-DN80 Insulated)",DN50 SS304 + 60 mm Aluminum Cladding,27.22,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN80,Cooling Water Return (DN40-DN80),DN80 SS304 (ASME B36.10M),21.58,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN80,Cooling Water Supply (DN40-DN80),DN80 SS304 (ASME B36.10M),21.58,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN80,High-Vacuum Manifold & Headers (DN50-DN150),DN80 SS304 (ASME B36.10M),47.66,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN80,Solid-Bearing Process Slurry (DN80 Gravity Insulated),DN80 SS304 + 60 mm Aluminum Cladding,1.32,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN80,"Thermal Oil Return (210 C, DN50-DN80 Insulated)",DN80 SS304 + 60 mm Aluminum Cladding,20.78,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN80,"Thermal Oil Supply (210 C, DN50-DN80 Insulated)",DN80 SS304 + 60 mm Aluminum Cladding,20.78,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN100,High-Vacuum Manifold & Headers (DN50-DN150),DN100 SS304 (ASME B36.10M),22.04,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN100,Overhead Vapor Lines (DN100 Insulated),DN100 SS304 + 60 mm Aluminum Cladding,16.36,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN100,Vacuum Off-Gas Exhaust (DN40-DN100),DN100 SS304 (ASME B36.10M),10.17,m,Multi-Story Rack,Cumulative centerline length
+Piping,PIPE-DN150,High-Vacuum Manifold & Headers (DN50-DN150),DN150 SS304 (ASME B36.10M),10.45,m,Multi-Story Rack,Cumulative centerline length
+Fittings,ELB90-DN25,90-deg Long-Radius Butt-Weld Elbow,DN25 SS304 R=1.5D,17,pcs,Plant-Wide,ASME B16.9 standard
+Fittings,ELB90-DN40,90-deg Long-Radius Butt-Weld Elbow,DN40 SS304 R=1.5D,97,pcs,Plant-Wide,ASME B16.9 standard
+Fittings,ELB90-DN50,90-deg Long-Radius Butt-Weld Elbow,DN50 SS304 R=1.5D,43,pcs,Plant-Wide,ASME B16.9 standard
+Fittings,ELB90-DN80,90-deg Long-Radius Butt-Weld Elbow,DN80 SS304 R=1.5D,12,pcs,Plant-Wide,ASME B16.9 standard
+Fittings,ELB90-DN100,90-deg Long-Radius Butt-Weld Elbow,DN100 SS304 R=1.5D,14,pcs,Plant-Wide,ASME B16.9 standard
+Fittings,ELB90-DN150,90-deg Long-Radius Butt-Weld Elbow,DN150 SS304 R=1.5D,2,pcs,Plant-Wide,ASME B16.9 standard
+Valves & Instruments,V-SLR01,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,2F / PL-SLR01,"R301 Bottom Gravity Slurry Discharge Gate Valve -> D201 (2F +1.86 m, Chainwheel-Operated)"
+Valves & Instruments,V-SLR02,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,2F / PL-SLR02,"R302 Bottom Gravity Slurry Discharge Gate Valve -> D201 (2F +1.86 m, Chainwheel-Operated)"
+Valves & Instruments,V-SLR03,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,2F / PL-SLR03,"R303 Bottom Gravity Slurry Discharge Gate Valve -> D202 (2F +1.86 m, Chainwheel-Operated)"
+Valves & Instruments,V-SLR04,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,2F / PL-SLR04,"R304 Bottom Gravity Slurry Discharge Gate Valve -> D202 (2F +1.86 m, Chainwheel-Operated)"
+Valves & Instruments,V-CND1,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,2F / PL-CND-HDR,Overhead Condensate Header Isolation Ball Valve to V201 (2F +1.85 m)
+Valves & Instruments,FI-201,Vertical Glass/Metal-Tube Rotameter,DN40 Class 150,1,unit,2F / PL-T202-FD,Solvent Recovery Feed Rotameter to T202 (2F Eye-Level +1.19 m)
+Valves & Instruments,V-T202F,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,2F / PL-T202-FD,T202 Solvent Recovery Column Feed Isolation Ball Valve (2F +1.40 m)
+Valves & Instruments,V-DRY1,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,2F / PL-DRY-HDR,D201 Vacuum Dryer Distillate Isolation Ball Valve (2F +0.70 m)
+Valves & Instruments,V-DRY2,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,2F / PL-DRY202,D202 Vacuum Dryer Distillate Isolation Ball Valve (2F +0.70 m)
+Valves & Instruments,FI-CRU1,Vertical Glass/Metal-Tube Rotameter,DN40 Class 150,1,unit,1F / PL-CRU02,Crude Distillate Feed Rotameter to T201 (1F Eye-Level +1.35 m)
+Valves & Instruments,CV-CRU1,Flanged Lift Check Valve,DN40 Class 150,1,unit,2F / PL-CRU02,P201 Discharge Lift Check Valve
+Valves & Instruments,V-CRU1,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,2F / PL-CRU02,T201 Product Distillation Feed Isolation Ball Valve (2F +1.40 m)
+Valves & Instruments,V-SLV0,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,1F / PL-SLV00,Fresh Solvent Makeup Isolation Ball Valve (1F +1.35 m)
+Valves & Instruments,CV-SLV1,Flanged Lift Check Valve,DN40 Class 150,1,unit,1F / PL-SLV02,P101 Solvent Pump Discharge Lift Check Valve
+Valves & Instruments,FI-SLV1,Vertical Glass/Metal-Tube Rotameter,DN40 Class 150,1,unit,1F / PL-SLV02,Solvent Transfer Rotameter (1F Eye-Level +1.62 m)
+Valves & Instruments,V-SLV2,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,3F / PL-SLV02,3F Elevated Head Tanks V311A/B Feed Header Isolation Valve (3F +1.40 m)
+Valves & Instruments,V-SLV-01,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,3F / PL-SLV-R301,R301 Gravity Solvent Charging Ball Valve (3F +1.45 m)
+Valves & Instruments,V-SLV-02,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,3F / PL-SLV-R302,R302 Gravity Solvent Charging Ball Valve (3F +1.45 m)
+Valves & Instruments,V-SLV-03,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,3F / PL-SLV-R303,R303 Gravity Solvent Charging Ball Valve (3F +1.45 m)
+Valves & Instruments,V-SLV-04,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,3F / PL-SLV-R304,R304 Gravity Solvent Charging Ball Valve (3F +1.45 m)
+Valves & Instruments,CV-REC,Flanged Lift Check Valve,DN40 Class 150,1,unit,1F / PL-SLV-REC,T202 Recovered Solvent Recycle Check Valve
+Valves & Instruments,V-REC,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,1F / PL-SLV-REC,Recovered Solvent Recycle Isolation Ball Valve (1F +1.55 m)
+Valves & Instruments,V-PRD1,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,1F / PL-PRD01,"Purified Product Inlet Isolation Valve to V203 (1F +2.35 m, Chainwheel-Operated)"
+Valves & Instruments,V-PRD2,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,1F / PL-PRD02,Purified Product Export Isolation Ball Valve (1F +1.18 m)
+Valves & Instruments,V-SMP1,Flanged PTFE-Lined Ball Valve,DN25 Class 150,1,unit,1F / PL-SMP01,Product Vertical Sampling Station Isolation Valve (1F +1.18 m)
+Valves & Instruments,V-VAC-R,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,3F / PL-VAC-R,"Reaction & Drying High-Vacuum Main Gate Valve DN80 (3F +2.30 m, Chainwheel-Operated)"
+Valves & Instruments,V-VAC-D201,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,3F / PL-VAC-D201,D201 Vacuum Rake Dryer Isolation Gate Valve DN80 (3F +1.45 m)
+Valves & Instruments,V-VAC-D202,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,3F / PL-VAC-D202,D202 Vacuum Rake Dryer Isolation Gate Valve DN80 (3F +1.45 m)
+Valves & Instruments,V-VAC-T,Flanged Handwheel Gate Valve,DN80 Class 150,1,unit,3F / PL-VAC-T,"Dual-Column Distillation High-Vacuum Main Gate Valve DN80 (3F +2.30 m, Chainwheel-Operated)"
+Valves & Instruments,CV-TG1,Flanged Lift Check Valve,DN100 Class 150,1,unit,1F / PL-TG-MAN,Vacuum Off-Gas Exhaust Header Non-Return Check Valve DN100
+Valves & Instruments,V-VP01,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS01,VP101 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP02,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS02,VP102 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP03,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS03,VP103 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP04,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS04,VP104 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP05,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS05,VP105 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP06,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS06,VP106 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP07,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS07,VP107 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP08,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS08,VP108 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP09,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS09,VP109 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,V-VP10,Flanged PTFE-Lined Ball Valve,DN50 Class 150,1,unit,1F / PL-VPS10,VP110 Suction Isolation Ball Valve DN50 (1F +1.50 m)
+Valves & Instruments,TV-R301,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-R301,R301 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)
+Valves & Instruments,TV-R302,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-R302,R302 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)
+Valves & Instruments,TV-R303,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-R303,R303 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)
+Valves & Instruments,TV-R304,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-R304,R304 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)
+Valves & Instruments,TV-D201,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-D201,D201 Jacket Thermal Oil Pneumatic Control Valve (2F +0.70 m)
+Valves & Instruments,TV-D202,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-D202,D202 Jacket Thermal Oil Pneumatic Control Valve (2F +0.70 m)
+Valves & Instruments,TV-T202,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-T202,T202 Jacket Thermal Oil Pneumatic Control Valve (2F +1.15 m)
+Valves & Instruments,TV-T201,Pneumatic Diaphragm Control Valve,DN50 Class 150,1,unit,2F / PL-HS-T201,T201 Jacket Thermal Oil Pneumatic Control Valve (2F +1.15 m)
+Valves & Instruments,V-N2M,Flanged PTFE-Lined Ball Valve,DN40 Class 150,1,unit,3F / PL-N2-MAIN,"Nitrogen Blanketing Main Isolation Ball Valve DN40 (3F +3.68 m, Chainwheel-Operated)"
+Valves & Instruments,V-N2-1F,Flanged PTFE-Lined Ball Valve,DN25 Class 150,1,unit,1F / PL-N2-1F,"1F Buffer Tanks Nitrogen Blanketing Header Valve (1F +2.84 m, Chainwheel-Operated)"

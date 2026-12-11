@@ -9,7 +9,7 @@
   "scenes": [
     {
       "id": "001_resin_purification_pilot",
-      "title": "Fine-Chemical Resin Purification Pilot Plant",
+      "title": "Fine-Chemical Resin Purification Pilot Workshop",
       "short_title": "001 · Resin Purification Pilot",
       "process_type": "Fine-Chemical Purification / Adsorption & Solvent Elution",
       "status": "released",
@@ -28,7 +28,8 @@
         "total_pipe_length_m": 162.8,
         "physics_colliders": 361,
         "collisions": 0,
-        "code_audit_score": 100.0
+        "code_audit_score": 100.0,
+        "operable_valves": 23
       },
       "robot_navigation": {
         "main_aisle_width_m": 1.25,
@@ -55,6 +56,72 @@
         "rules_report": "scenes/001_resin_purification_pilot/rules_report.json",
         "preview_gif": "scenes/001_resin_purification_pilot/preview_isaac.gif",
         "preview_png": "scenes/001_resin_purification_pilot/preview_overview.png"
+      },
+      "floors": 1
+    },
+    {
+      "id": "002_multistory_batch_distillation_plant",
+      "title": "Three-Story Batch Reaction, Vacuum Drying & Dual-Column Distillation Workshop",
+      "short_title": "002 · Three-Story Batch & Distillation Plant",
+      "process_type": "Multi-Story Batch Reaction, Vacuum Rake Drying & Dual-Column Vacuum Distillation",
+      "status": "released",
+      "floors": 3,
+      "footprint_m": [
+        24.0,
+        12.0,
+        12.6
+      ],
+      "stats": {
+        "equipment": 42,
+        "gantries": 0,
+        "pipelines": 117,
+        "valves_and_instruments": 50,
+        "operable_valves": 43,
+        "manual_ball_valves": 27,
+        "manual_gate_valves": 8,
+        "control_valves": 8,
+        "elbows_90deg": 185,
+        "total_pipe_length_m": 593.3,
+        "physics_colliders": 956,
+        "collisions": 0,
+        "code_audit_score": 100.0,
+        "humanoid_verified_valves": 23,
+        "chainwheel_valves": 9,
+        "rear_access_valves": 11
+      },
+      "robot_navigation": {
+        "main_aisle_width_m": 3.25,
+        "bridge_headroom_m": 2.2,
+        "default_spawn_zup_m": [
+          18.5,
+          6.0,
+          0.42
+        ],
+        "default_spawn_yaw_deg": 180.0,
+        "note": "1F central walkway continuous; 2F/3F walkway interrupted by railed hoistway (x 12.40-14.80 m), bypass via south bay"
+      },
+      "cameras": [
+        "Hero_Isometric",
+        "MainAisle_PipeBridge",
+        "Floor1_VacuumPumpStation",
+        "Floor2_Dryers_Distillation",
+        "Floor3_BatchReactors_ColdTraps",
+        "Quadruped_EyeLevel_Walkway"
+      ],
+      "assets": {
+        "isaac_usd": "scenes/002_multistory_batch_distillation_plant/plant_isaac.usd",
+        "glb": "scenes/002_multistory_batch_distillation_plant/plant.glb",
+        "meta": "scenes/002_multistory_batch_distillation_plant/scene_meta.json",
+        "valve_anchors": "scenes/002_multistory_batch_distillation_plant/valve_anchors.json",
+        "rules_report": "scenes/002_multistory_batch_distillation_plant/rules_report.json",
+        "mto": "scenes/002_multistory_batch_distillation_plant/mto.csv",
+        "preview_png": "scenes/002_multistory_batch_distillation_plant/preview_overview.png",
+        "preview_f2_png": "scenes/002_multistory_batch_distillation_plant/preview_f2_dryers.png",
+        "preview_f1_png": "scenes/002_multistory_batch_distillation_plant/preview_f1_vacuum.png"
+      },
+      "training_configs": {
+        "inspection_waypoints": "training/configs/002_inspection_waypoints.json",
+        "humanoid_valve_tasks": "training/configs/002_humanoid_valve_tasks.json"
       }
     }
   ]

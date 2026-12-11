@@ -1,0 +1,8321 @@
+{
+  "equipment": {
+    "R301": {
+      "name": "1600L Jacketed Batch Reactor #1",
+      "kind": "reactor",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        2,
+        3
+      ],
+      "spec": "Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 1600 L, 210 C Thermal Oil Heating, Aluminum Cladding",
+      "note": "1600 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer",
+      "insulated": true,
+      "bbox": [
+        [
+          1.2450000047683716,
+          6.300000190734863,
+          -8.404999732971191
+        ],
+        [
+          2.878999948501587,
+          9.887200355529785,
+          -10.074999809265137
+        ]
+      ],
+      "ports": {
+        "vap_out": {
+          "pos": [
+            2.2,
+            8.968319999999999,
+            -9.5284
+          ],
+          "dn": 100
+        },
+        "solv_in": {
+          "pos": [
+            1.9216000000000002,
+            8.948319999999999,
+            -9.366
+          ],
+          "dn": 40
+        },
+        "n2_in": {
+          "pos": [
+            2.4784,
+            8.948319999999999,
+            -9.3892
+          ],
+          "dn": 25
+        },
+        "hto_in": {
+          "pos": [
+            1.9600000000000002,
+            6.877199999999999,
+            -10.075
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            2.4400000000000004,
+            7.319999999999999,
+            -10.075
+          ],
+          "dn": 50
+        },
+        "bot_out": {
+          "pos": [
+            2.2,
+            6.299999999999999,
+            -9.25
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "R302": {
+      "name": "1600L Jacketed Batch Reactor #2",
+      "kind": "reactor",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        2,
+        3
+      ],
+      "spec": "Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 1600 L, 210 C Thermal Oil Heating, Aluminum Cladding",
+      "note": "1600 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer",
+      "insulated": true,
+      "bbox": [
+        [
+          3.444999933242798,
+          6.300000190734863,
+          -8.404999732971191
+        ],
+        [
+          5.078999996185303,
+          9.887200355529785,
+          -10.074999809265137
+        ]
+      ],
+      "ports": {
+        "vap_out": {
+          "pos": [
+            4.4,
+            8.968319999999999,
+            -9.5284
+          ],
+          "dn": 100
+        },
+        "solv_in": {
+          "pos": [
+            4.121600000000001,
+            8.948319999999999,
+            -9.366
+          ],
+          "dn": 40
+        },
+        "n2_in": {
+          "pos": [
+            4.6784,
+            8.948319999999999,
+            -9.3892
+          ],
+          "dn": 25
+        },
+        "hto_in": {
+          "pos": [
+            4.16,
+            6.877199999999999,
+            -10.075
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            4.640000000000001,
+            7.319999999999999,
+            -10.075
+          ],
+          "dn": 50
+        },
+        "bot_out": {
+          "pos": [
+            4.4,
+            6.299999999999999,
+            -9.25
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "R303": {
+      "name": "3000L Jacketed Batch Reactor #3",
+      "kind": "reactor",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        2,
+        3
+      ],
+      "spec": "Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 3000 L, 210 C Thermal Oil Heating, Aluminum Cladding",
+      "note": "3000 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer",
+      "insulated": true,
+      "bbox": [
+        [
+          6.904999732971191,
+          6.300000190734863,
+          -8.265000343322754
+        ],
+        [
+          8.819000244140625,
+          9.934800148010254,
+          -10.21500015258789
+        ]
+      ],
+      "ports": {
+        "vap_out": {
+          "pos": [
+            8.0,
+            8.996879999999999,
+            -9.5956
+          ],
+          "dn": 100
+        },
+        "solv_in": {
+          "pos": [
+            7.6544,
+            8.97688,
+            -9.394
+          ],
+          "dn": 40
+        },
+        "n2_in": {
+          "pos": [
+            8.3456,
+            8.97688,
+            -9.4228
+          ],
+          "dn": 25
+        },
+        "hto_in": {
+          "pos": [
+            7.76,
+            6.924799999999999,
+            -10.215
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            8.24,
+            7.319999999999999,
+            -10.215
+          ],
+          "dn": 50
+        },
+        "bot_out": {
+          "pos": [
+            8.0,
+            6.3,
+            -9.25
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "R304": {
+      "name": "3000L Jacketed Batch Reactor #4",
+      "kind": "reactor",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        2,
+        3
+      ],
+      "spec": "Lug-Mounted Floor-Penetrating Jacketed Batch Reactor 3000 L, 210 C Thermal Oil Heating, Aluminum Cladding",
+      "note": "3000 L jacketed batch reactor penetrating 3F concrete slab with sealed steel collar and 100 mm spill curb; gravity-discharges hot slurry to 2F vacuum rake dryer",
+      "insulated": true,
+      "bbox": [
+        [
+          9.104999542236328,
+          6.300000190734863,
+          -8.265000343322754
+        ],
+        [
+          11.019000053405762,
+          9.934800148010254,
+          -10.21500015258789
+        ]
+      ],
+      "ports": {
+        "vap_out": {
+          "pos": [
+            10.2,
+            8.996879999999999,
+            -9.5956
+          ],
+          "dn": 100
+        },
+        "solv_in": {
+          "pos": [
+            9.8544,
+            8.97688,
+            -9.394
+          ],
+          "dn": 40
+        },
+        "n2_in": {
+          "pos": [
+            10.545599999999999,
+            8.97688,
+            -9.4228
+          ],
+          "dn": 25
+        },
+        "hto_in": {
+          "pos": [
+            9.959999999999999,
+            6.924799999999999,
+            -10.215
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            10.44,
+            7.319999999999999,
+            -10.215
+          ],
+          "dn": 50
+        },
+        "bot_out": {
+          "pos": [
+            10.2,
+            6.3,
+            -9.25
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "SF301": {
+      "name": "Enclosed Solid Feeder #1 (Reagent A / Catalyst)",
+      "kind": "solid_feeder",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Enclosed Screw Solid Feeder Hopper (SS304, Ergonomic Charging Height 0.89 m)",
+      "note": "Floor-mounted enclosed solid charging feeder on 3F adjacent to reactor manways; hopper rim at +0.89 m (<= 1.0 m ergonomic spec)",
+      "insulated": false,
+      "bbox": [
+        [
+          2.9549999237060547,
+          8.199999809265137,
+          -7.670000076293945
+        ],
+        [
+          3.6449999809265137,
+          9.105999946594238,
+          -8.869999885559082
+        ]
+      ],
+      "ports": {}
+    },
+    "SF302": {
+      "name": "Enclosed Solid Feeder #2 (Solid Feedstock B)",
+      "kind": "solid_feeder",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Enclosed Screw Solid Feeder Hopper (SS304, Ergonomic Charging Height 0.89 m)",
+      "note": "Floor-mounted enclosed solid charging feeder on 3F adjacent to reactor manways; hopper rim at +0.89 m (<= 1.0 m ergonomic spec)",
+      "insulated": false,
+      "bbox": [
+        [
+          8.755000114440918,
+          8.199999809265137,
+          -7.670000076293945
+        ],
+        [
+          9.444999694824219,
+          9.105999946594238,
+          -8.869999885559082
+        ]
+      ],
+      "ports": {}
+    },
+    "E301": {
+      "name": "Overhead Shell-and-Tube Condenser E301 (10 m2)",
+      "kind": "condenser",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",
+      "note": "One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain",
+      "insulated": false,
+      "bbox": [
+        [
+          1.850000023841858,
+          8.199999809265137,
+          -10.5
+        ],
+        [
+          2.549999952316284,
+          11.390000343322754,
+          -11.260000228881836
+        ]
+      ],
+      "ports": {
+        "vap_in": {
+          "pos": [
+            2.2,
+            11.389999999999999,
+            -10.88
+          ],
+          "dn": 100
+        },
+        "cond_out": {
+          "pos": [
+            2.2,
+            9.25,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "vac_out": {
+          "pos": [
+            2.2,
+            9.7,
+            -10.5
+          ],
+          "dn": 50
+        },
+        "cw_in": {
+          "pos": [
+            2.2,
+            9.739999999999998,
+            -11.260000000000002
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            2.2,
+            10.899999999999999,
+            -11.260000000000002
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "V301": {
+      "name": "Overhead Condensate Receiver V301 (250L)",
+      "kind": "tank",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "SS304 Overhead Condensate Receiver 250 L (Paired w/ E301)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          2.5480000972747803,
+          8.199999809265137,
+          -10.569999694824219
+        ],
+        [
+          3.3299999237060547,
+          9.20044994354248,
+          -11.1899995803833
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            3.1378,
+            9.20045,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "out_bot": {
+          "pos": [
+            3.02,
+            8.247,
+            -10.88
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "E302": {
+      "name": "Overhead Shell-and-Tube Condenser E302 (10 m2)",
+      "kind": "condenser",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",
+      "note": "One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain",
+      "insulated": false,
+      "bbox": [
+        [
+          4.050000190734863,
+          8.199999809265137,
+          -10.5
+        ],
+        [
+          4.75,
+          11.390000343322754,
+          -11.260000228881836
+        ]
+      ],
+      "ports": {
+        "vap_in": {
+          "pos": [
+            4.4,
+            11.389999999999999,
+            -10.88
+          ],
+          "dn": 100
+        },
+        "cond_out": {
+          "pos": [
+            4.4,
+            9.25,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "vac_out": {
+          "pos": [
+            4.4,
+            9.7,
+            -10.5
+          ],
+          "dn": 50
+        },
+        "cw_in": {
+          "pos": [
+            4.4,
+            9.739999999999998,
+            -11.260000000000002
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            4.4,
+            10.899999999999999,
+            -11.260000000000002
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "V302": {
+      "name": "Overhead Condensate Receiver V302 (250L)",
+      "kind": "tank",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "SS304 Overhead Condensate Receiver 250 L (Paired w/ E302)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          4.748000144958496,
+          8.199999809265137,
+          -10.569999694824219
+        ],
+        [
+          5.53000020980835,
+          9.20044994354248,
+          -11.1899995803833
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            5.3378000000000005,
+            9.20045,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "out_bot": {
+          "pos": [
+            5.220000000000001,
+            8.247,
+            -10.88
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "E303": {
+      "name": "Overhead Shell-and-Tube Condenser E303 (10 m2)",
+      "kind": "condenser",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",
+      "note": "One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain",
+      "insulated": false,
+      "bbox": [
+        [
+          7.650000095367432,
+          8.199999809265137,
+          -10.5
+        ],
+        [
+          8.350000381469727,
+          11.390000343322754,
+          -11.260000228881836
+        ]
+      ],
+      "ports": {
+        "vap_in": {
+          "pos": [
+            8.0,
+            11.389999999999999,
+            -10.88
+          ],
+          "dn": 100
+        },
+        "cond_out": {
+          "pos": [
+            8.0,
+            9.25,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "vac_out": {
+          "pos": [
+            8.0,
+            9.7,
+            -10.5
+          ],
+          "dn": 50
+        },
+        "cw_in": {
+          "pos": [
+            8.0,
+            9.739999999999998,
+            -11.260000000000002
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            8.0,
+            10.899999999999999,
+            -11.260000000000002
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "V303": {
+      "name": "Overhead Condensate Receiver V303 (250L)",
+      "kind": "tank",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "SS304 Overhead Condensate Receiver 250 L (Paired w/ E303)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          8.347999572753906,
+          8.199999809265137,
+          -10.569999694824219
+        ],
+        [
+          9.130000114440918,
+          9.20044994354248,
+          -11.1899995803833
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            8.937800000000001,
+            9.20045,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "out_bot": {
+          "pos": [
+            8.82,
+            8.247,
+            -10.88
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "E304": {
+      "name": "Overhead Shell-and-Tube Condenser E304 (10 m2)",
+      "kind": "condenser",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Vertical Shell-and-Tube Condenser 10 m2, SS304/CS (Close-Coupled Overhead Vapor Condensation)",
+      "note": "One-to-one close-coupled overhead condenser behind each batch reactor; counter-current cooling water (bottom-in, top-out) with gravity condensate drain",
+      "insulated": false,
+      "bbox": [
+        [
+          9.850000381469727,
+          8.199999809265137,
+          -10.5
+        ],
+        [
+          10.550000190734863,
+          11.390000343322754,
+          -11.260000228881836
+        ]
+      ],
+      "ports": {
+        "vap_in": {
+          "pos": [
+            10.2,
+            11.389999999999999,
+            -10.88
+          ],
+          "dn": 100
+        },
+        "cond_out": {
+          "pos": [
+            10.2,
+            9.25,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "vac_out": {
+          "pos": [
+            10.2,
+            9.7,
+            -10.5
+          ],
+          "dn": 50
+        },
+        "cw_in": {
+          "pos": [
+            10.2,
+            9.739999999999998,
+            -11.260000000000002
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            10.2,
+            10.899999999999999,
+            -11.260000000000002
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "V304": {
+      "name": "Overhead Condensate Receiver V304 (250L)",
+      "kind": "tank",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "SS304 Overhead Condensate Receiver 250 L (Paired w/ E304)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          10.54800033569336,
+          8.199999809265137,
+          -10.569999694824219
+        ],
+        [
+          11.329999923706055,
+          9.20044994354248,
+          -11.1899995803833
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            11.1378,
+            9.20045,
+            -10.88
+          ],
+          "dn": 40
+        },
+        "out_bot": {
+          "pos": [
+            11.02,
+            8.247,
+            -10.88
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "V311A": {
+      "name": "Elevated Solvent Gravity Head Tank A (1000L)",
+      "kind": "tank",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "SS304 Elevated Gravity Metering Tank 1000 L (+1.85 m Frame, Pure Gravity Feed to R301/R302)",
+      "note": "Elevated solvent gravity metering vessel on +1.85 m steel stand; fed by 1F pump P101 and gravity-discharges strictly downward into 3F batch reactors",
+      "insulated": false,
+      "bbox": [
+        [
+          3.740000009536743,
+          8.199999809265137,
+          -1.5399999618530273
+        ],
+        [
+          5.061999797821045,
+          11.467499732971191,
+          -2.8600001335144043
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            4.220000000000001,
+            11.4675,
+            -2.2
+          ],
+          "dn": 40
+        },
+        "top_gas": {
+          "pos": [
+            4.58,
+            11.4675,
+            -2.2
+          ],
+          "dn": 25
+        },
+        "out_side": {
+          "pos": [
+            4.4,
+            10.469999999999999,
+            -2.83
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "V311B": {
+      "name": "Elevated Solvent Gravity Head Tank B (1000L)",
+      "kind": "tank",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "SS304 Elevated Gravity Metering Tank 1000 L (+1.85 m Frame, Pure Gravity Feed to R303/R304)",
+      "note": "Elevated solvent gravity metering vessel on +1.85 m steel stand; fed by 1F pump P101 and gravity-discharges strictly downward into 3F batch reactors",
+      "insulated": false,
+      "bbox": [
+        [
+          7.340000152587891,
+          8.199999809265137,
+          -1.5399999618530273
+        ],
+        [
+          8.661999702453613,
+          11.467499732971191,
+          -2.8600001335144043
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            7.82,
+            11.4675,
+            -2.2
+          ],
+          "dn": 40
+        },
+        "top_gas": {
+          "pos": [
+            8.18,
+            11.4675,
+            -2.2
+          ],
+          "dn": 25
+        },
+        "out_side": {
+          "pos": [
+            8.0,
+            10.469999999999999,
+            -2.83
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "CT301": {
+      "name": "Cryogenic Vacuum Cold Trap #1 (Reaction & Drying)",
+      "kind": "cold_trap",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Cryogenic Vacuum Cold Trap & Knock-Out Vessel OD 840 mm (Cooling Jacket, Vacuum Gauge & Bottom Condensate Drain Valve)",
+      "note": "3F vacuum cold trap with cooling water supply/return, local vacuum pressure gauge, capped bottom condensate drain valve, and DN100 drop riser to 1F vacuum manifold",
+      "insulated": false,
+      "bbox": [
+        [
+          13.619999885559082,
+          8.199999809265137,
+          -1.6265000104904175
+        ],
+        [
+          14.626999855041504,
+          10.59000015258789,
+          -2.799999952316284
+        ]
+      ],
+      "ports": {
+        "vac_in": {
+          "pos": [
+            14.2,
+            10.0,
+            -2.8000000000000003
+          ],
+          "dn": 80
+        },
+        "vac_out": {
+          "pos": [
+            14.2,
+            10.59,
+            -2.2
+          ],
+          "dn": 100
+        },
+        "cw_in": {
+          "pos": [
+            13.62,
+            9.17,
+            -2.2
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            13.62,
+            10.0,
+            -2.2
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "CT302": {
+      "name": "Cryogenic Vacuum Cold Trap #2 (Dual-Column Distillation)",
+      "kind": "cold_trap",
+      "zone": "floor_3f",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Cryogenic Vacuum Cold Trap & Knock-Out Vessel OD 840 mm (Cooling Jacket, Vacuum Gauge & Bottom Condensate Drain Valve)",
+      "note": "3F vacuum cold trap with cooling water supply/return, local vacuum pressure gauge, capped bottom condensate drain valve, and DN100 drop riser to 1F vacuum manifold",
+      "insulated": false,
+      "bbox": [
+        [
+          19.020000457763672,
+          8.199999809265137,
+          -1.6265000104904175
+        ],
+        [
+          20.027000427246094,
+          10.59000015258789,
+          -2.799999952316284
+        ]
+      ],
+      "ports": {
+        "vac_in": {
+          "pos": [
+            19.6,
+            10.0,
+            -2.8000000000000003
+          ],
+          "dn": 80
+        },
+        "vac_out": {
+          "pos": [
+            19.6,
+            10.59,
+            -2.2
+          ],
+          "dn": 100
+        },
+        "cw_in": {
+          "pos": [
+            19.020000000000003,
+            9.17,
+            -2.2
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            19.020000000000003,
+            10.0,
+            -2.2
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "D201": {
+      "name": "3000L Horizontal Vacuum Rake Dryer #1",
+      "kind": "rake_dryer",
+      "zone": "floor_2f",
+      "floor": 2,
+      "floors": [
+        2
+      ],
+      "spec": "Aluminum-Clad Horizontal Vacuum Rake Dryer 3000 L, Thermal Oil Jacketed, Dual Top Gravity Slurry Inlets & Bottom Cake Chute",
+      "note": "3000 L horizontal vacuum rake dryer positioned directly below two 3F reactors for vertical gravity slurry charging; discharges dried solid cake through 2F floor chute to 1F",
+      "insulated": true,
+      "bbox": [
+        [
+          0.5377998948097229,
+          3.825000047683716,
+          -8.300000190734863
+        ],
+        [
+          4.997399806976318,
+          6.1519999504089355,
+          -10.0600004196167
+        ]
+      ],
+      "ports": {
+        "feed_in_1": {
+          "pos": [
+            2.1999999999999997,
+            5.83,
+            -9.25
+          ],
+          "dn": 80
+        },
+        "feed_in_2": {
+          "pos": [
+            4.4,
+            5.83,
+            -9.25
+          ],
+          "dn": 80
+        },
+        "vac_out": {
+          "pos": [
+            3.3,
+            5.95,
+            -9.6
+          ],
+          "dn": 80
+        },
+        "dist_out": {
+          "pos": [
+            4.9974,
+            4.9,
+            -9.25
+          ],
+          "dn": 40
+        },
+        "hto_in": {
+          "pos": [
+            2.75,
+            4.9,
+            -10.06
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            3.8499999999999996,
+            5.300000000000001,
+            -10.06
+          ],
+          "dn": 50
+        }
+      }
+    },
+    "D202": {
+      "name": "3000L Horizontal Vacuum Rake Dryer #2",
+      "kind": "rake_dryer",
+      "zone": "floor_2f",
+      "floor": 2,
+      "floors": [
+        2
+      ],
+      "spec": "Aluminum-Clad Horizontal Vacuum Rake Dryer 3000 L, Thermal Oil Jacketed, Dual Top Gravity Slurry Inlets & Bottom Cake Chute",
+      "note": "3000 L horizontal vacuum rake dryer positioned directly below two 3F reactors for vertical gravity slurry charging; discharges dried solid cake through 2F floor chute to 1F",
+      "insulated": true,
+      "bbox": [
+        [
+          6.337800025939941,
+          3.825000047683716,
+          -8.300000190734863
+        ],
+        [
+          10.797399520874023,
+          6.1519999504089355,
+          -10.0600004196167
+        ]
+      ],
+      "ports": {
+        "feed_in_1": {
+          "pos": [
+            8.0,
+            5.83,
+            -9.25
+          ],
+          "dn": 80
+        },
+        "feed_in_2": {
+          "pos": [
+            10.2,
+            5.83,
+            -9.25
+          ],
+          "dn": 80
+        },
+        "vac_out": {
+          "pos": [
+            9.1,
+            5.95,
+            -9.6
+          ],
+          "dn": 80
+        },
+        "dist_out": {
+          "pos": [
+            10.7974,
+            4.9,
+            -9.25
+          ],
+          "dn": 40
+        },
+        "hto_in": {
+          "pos": [
+            8.549999999999999,
+            4.9,
+            -10.06
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            9.65,
+            5.300000000000001,
+            -10.06
+          ],
+          "dn": 50
+        }
+      }
+    },
+    "V201": {
+      "name": "Condensate Surge Receiver (800L)",
+      "kind": "tank",
+      "zone": "floor_2f",
+      "floor": 2,
+      "floors": [
+        2
+      ],
+      "spec": "SS304 2F Condensate Surge Tank 800 L (Collects V301-V304 Gravity Condensate to T202)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          12.11299991607666,
+          4.199999809265137,
+          -9.944999694824219
+        ],
+        [
+          13.324999809265137,
+          5.842374801635742,
+          -11.125
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            12.999500000000001,
+            5.8423750000000005,
+            -10.6
+          ],
+          "dn": 40
+        },
+        "out_side": {
+          "pos": [
+            12.8,
+            4.8100000000000005,
+            -9.945
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "T202": {
+      "name": "5000L Solvent Recovery Vacuum Distillation Unit",
+      "kind": "distillation",
+      "zone": "floor_2f",
+      "floor": 2,
+      "floors": [
+        2,
+        3
+      ],
+      "spec": "5000 L Cross-Floor Solvent Recovery Vacuum Distillation Unit (2F Kettle + 3F Packed Column & Condenser)",
+      "note": "5000 L cross-floor vacuum distillation assembly: 2F aluminum-clad reboiler kettle with magnetic level gauge and bottom heavy-residue drain valve + 3F packed column and overhead shell-and-tube condenser",
+      "insulated": true,
+      "bbox": [
+        [
+          13.675000190734863,
+          4.199999809265137,
+          -8.26300048828125
+        ],
+        [
+          16.290000915527344,
+          11.819999694824219,
+          -10.524999618530273
+        ]
+      ],
+      "ports": {
+        "feed_in": {
+          "pos": [
+            13.675,
+            5.6,
+            -9.4
+          ],
+          "dn": 40
+        },
+        "hto_in": {
+          "pos": [
+            14.540000000000001,
+            5.35,
+            -10.525
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            15.06,
+            6.15,
+            -10.525
+          ],
+          "dn": 50
+        },
+        "vac_out": {
+          "pos": [
+            15.98,
+            11.82,
+            -9.4
+          ],
+          "dn": 80
+        },
+        "dist_out": {
+          "pos": [
+            15.98,
+            8.98,
+            -9.4
+          ],
+          "dn": 40
+        },
+        "cw_in": {
+          "pos": [
+            15.98,
+            9.45,
+            -9.780000000000001
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            15.98,
+            10.75,
+            -9.780000000000001
+          ],
+          "dn": 40
+        },
+        "n2_in": {
+          "pos": [
+            14.350000000000001,
+            9.15,
+            -9.4
+          ],
+          "dn": 25
+        }
+      }
+    },
+    "T201": {
+      "name": "5000L Product Vacuum Distillation Unit",
+      "kind": "distillation",
+      "zone": "floor_2f",
+      "floor": 2,
+      "floors": [
+        2,
+        3
+      ],
+      "spec": "5000 L Cross-Floor Product Purification Vacuum Distillation Unit (2F Kettle + 3F Packed Column & Condenser)",
+      "note": "5000 L cross-floor vacuum distillation assembly: 2F aluminum-clad reboiler kettle with magnetic level gauge and bottom heavy-residue drain valve + 3F packed column and overhead shell-and-tube condenser",
+      "insulated": true,
+      "bbox": [
+        [
+          19.075000762939453,
+          4.199999809265137,
+          -8.26300048828125
+        ],
+        [
+          21.690000534057617,
+          11.819999694824219,
+          -10.524999618530273
+        ]
+      ],
+      "ports": {
+        "feed_in": {
+          "pos": [
+            19.075,
+            5.6,
+            -9.4
+          ],
+          "dn": 40
+        },
+        "hto_in": {
+          "pos": [
+            19.939999999999998,
+            5.35,
+            -10.525
+          ],
+          "dn": 50
+        },
+        "hto_out": {
+          "pos": [
+            20.46,
+            6.15,
+            -10.525
+          ],
+          "dn": 50
+        },
+        "vac_out": {
+          "pos": [
+            21.38,
+            11.82,
+            -9.4
+          ],
+          "dn": 80
+        },
+        "dist_out": {
+          "pos": [
+            21.38,
+            8.98,
+            -9.4
+          ],
+          "dn": 40
+        },
+        "cw_in": {
+          "pos": [
+            21.38,
+            9.45,
+            -9.780000000000001
+          ],
+          "dn": 40
+        },
+        "cw_out": {
+          "pos": [
+            21.38,
+            10.75,
+            -9.780000000000001
+          ],
+          "dn": 40
+        },
+        "n2_in": {
+          "pos": [
+            19.75,
+            9.15,
+            -9.4
+          ],
+          "dn": 25
+        }
+      }
+    },
+    "SD101": {
+      "name": "Enclosed Solid Cake Discharge Station #1 (Under D201)",
+      "kind": "cake_station",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Enclosed Solid Cake FIBC Discharge Frame & Receiving Chute (Beneath 2F Vacuum Rake Dryer)",
+      "note": "1F enclosed FIBC bulk-bag discharge station directly beneath 2F horizontal vacuum rake dryer bottom chute",
+      "insulated": false,
+      "bbox": [
+        [
+          2.6600000858306885,
+          0.0,
+          -8.609999656677246
+        ],
+        [
+          3.940000057220459,
+          3.8499999046325684,
+          -9.890000343322754
+        ]
+      ],
+      "ports": {}
+    },
+    "SD102": {
+      "name": "Enclosed Solid Cake Discharge Station #2 (Under D202)",
+      "kind": "cake_station",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Enclosed Solid Cake FIBC Discharge Frame & Receiving Chute (Beneath 2F Vacuum Rake Dryer)",
+      "note": "1F enclosed FIBC bulk-bag discharge station directly beneath 2F horizontal vacuum rake dryer bottom chute",
+      "insulated": false,
+      "bbox": [
+        [
+          8.460000038146973,
+          0.0,
+          -8.609999656677246
+        ],
+        [
+          9.739999771118164,
+          3.8499999046325684,
+          -9.890000343322754
+        ]
+      ],
+      "ports": {}
+    },
+    "V107": {
+      "name": "Crude Distillate Receiver Tank (1200L)",
+      "kind": "tank",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "SS304 Crude Distillate Receiver 1200 L (Gravity Collection from 2F Vacuum Rake Dryers D201/D202)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          12.824999809265137,
+          0.0,
+          -7.86299991607666
+        ],
+        [
+          14.104999542236328,
+          1.7021249532699585,
+          -9.175000190734863
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            13.4,
+            1.702125,
+            -8.8185
+          ],
+          "dn": 40
+        },
+        "out_side": {
+          "pos": [
+            14.105,
+            0.61,
+            -8.6
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "P201": {
+      "name": "Crude Distillate Feed Pump (to 2F T201)",
+      "kind": "pump_chem",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "SS304 Explosion-Proof Centrifugal Pump DN40 (Suction Y-Strainer, Feeds 2F T201)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          16.190000534057617,
+          0.0,
+          -8.369999885559082
+        ],
+        [
+          17.079999923706055,
+          0.6299999952316284,
+          -8.829999923706055
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            16.189999999999998,
+            0.35,
+            -8.6
+          ],
+          "dn": 40
+        },
+        "discharge": {
+          "pos": [
+            16.509999999999998,
+            0.63,
+            -8.6
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "BUND1": {
+      "name": "Spill Containment Bund (Day Buffer Tanks)",
+      "kind": "bund",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Spill Containment Bund Pallet 4.2 x 2.2 m (Steel Grating & Static Grounding Bus)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          6.5,
+          0.0,
+          -0.7999999523162842
+        ],
+        [
+          10.699999809265137,
+          0.22599999606609344,
+          -3.0
+        ]
+      ],
+      "ports": {}
+    },
+    "T101": {
+      "name": "Solvent Day Buffer Tank (1500L)",
+      "kind": "tank",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "SS304 Solvent Day Buffer Tank 1500 L (Fresh Solvent Makeup + T202 Recovered Solvent Recycle)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          7.0,
+          0.2199999988079071,
+          -1.2999999523162842
+        ],
+        [
+          8.362000465393066,
+          1.847000002861023,
+          -2.630000114440918
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            7.372,
+            1.8470000000000002,
+            -1.9
+          ],
+          "dn": 40
+        },
+        "top_gas": {
+          "pos": [
+            7.6,
+            1.8470000000000002,
+            -2.128
+          ],
+          "dn": 25
+        },
+        "ret_top": {
+          "pos": [
+            7.827999999999999,
+            1.8470000000000002,
+            -1.9
+          ],
+          "dn": 25
+        },
+        "out_side": {
+          "pos": [
+            7.6,
+            0.73,
+            -2.63
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "V203": {
+      "name": "Product Buffer Tank (1500L)",
+      "kind": "tank",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "SS304 Purified Product Buffer Tank 1500 L (Gravity Feed from 3F T201 Overhead Condenser)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          9.0,
+          0.2199999988079071,
+          -1.2999999523162842
+        ],
+        [
+          10.362000465393066,
+          1.847000002861023,
+          -2.630000114440918
+        ]
+      ],
+      "ports": {
+        "top_in": {
+          "pos": [
+            9.372,
+            1.8470000000000002,
+            -1.9
+          ],
+          "dn": 40
+        },
+        "top_gas": {
+          "pos": [
+            9.6,
+            1.8470000000000002,
+            -2.128
+          ],
+          "dn": 25
+        },
+        "out_side": {
+          "pos": [
+            9.6,
+            0.73,
+            -2.63
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "P101": {
+      "name": "Solvent Transfer Pump (to 3F Head Tanks)",
+      "kind": "pump_chem",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "SS304 Explosion-Proof Centrifugal Pump DN40 (Suction Y-Strainer & PSV1 Relief Return to T101)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          7.369999885559082,
+          0.0,
+          -3.190000057220459
+        ],
+        [
+          7.829999923706055,
+          0.6299999952316284,
+          -4.079999923706055
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            7.6,
+            0.35,
+            -3.19
+          ],
+          "dn": 40
+        },
+        "discharge": {
+          "pos": [
+            7.6,
+            0.63,
+            -3.51
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "SAMPLE": {
+      "name": "Product Vertical Sampling Station",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Enclosed Vertical Liquid Sampling Station DN25 (Spout +800 mm, Funnel Gap 150 mm)",
+      "note": "Compliant with HG/T 20549.5: liquid sampling spout elevation 800 mm, 150 mm above stainless-steel drip funnel",
+      "insulated": false,
+      "bbox": [
+        [
+          10.069999694824219,
+          0.0,
+          -3.640000104904175
+        ],
+        [
+          10.329999923706055,
+          1.0199999809265137,
+          -3.9549999237060547
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            10.2,
+            1.02,
+            -3.85
+          ],
+          "dn": 25
+        }
+      }
+    },
+    "V403": {
+      "name": "Horizontal Vacuum Surge Buffer Vessel",
+      "kind": "vac_buffer",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Horizontal Vacuum Surge Buffer Vessel OD 720 x 1450 mm (Vacuum Gauge & Bottom Condensate Drain Valve)",
+      "note": "1F horizontal vacuum surge buffer vessel dampening pressure pulsations across the DN150 manifold serving 10 parallel oil-free vacuum pumps",
+      "insulated": false,
+      "bbox": [
+        [
+          11.002599716186523,
+          0.0,
+          -3.0364999771118164
+        ],
+        [
+          12.857399940490723,
+          1.6100000143051147,
+          -3.9100000858306885
+        ]
+      ],
+      "ports": {
+        "vac_out": {
+          "pos": [
+            12.8574,
+            1.25,
+            -3.55
+          ],
+          "dn": 150
+        }
+      }
+    },
+    "VP101": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP101",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          13.460000038146973,
+          0.0,
+          -2.5799999237060547
+        ],
+        [
+          14.149999618530273,
+          1.2999999523162842,
+          -3.180000066757202
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            13.74,
+            1.04,
+            -3.18
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            13.74,
+            1.2999999999999998,
+            -2.85
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP106": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP106",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          13.460000038146973,
+          0.0,
+          -0.9300000071525574
+        ],
+        [
+          14.149999618530273,
+          1.2999999523162842,
+          -1.5299999713897705
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            13.74,
+            1.04,
+            -1.5299999999999998
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            13.74,
+            1.2999999999999998,
+            -1.2
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP102": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP102",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          15.460000038146973,
+          0.0,
+          -2.5799999237060547
+        ],
+        [
+          16.149999618530273,
+          1.2999999523162842,
+          -3.180000066757202
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            15.74,
+            1.04,
+            -3.18
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            15.74,
+            1.2999999999999998,
+            -2.85
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP107": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP107",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          15.460000038146973,
+          0.0,
+          -0.9300000071525574
+        ],
+        [
+          16.149999618530273,
+          1.2999999523162842,
+          -1.5299999713897705
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            15.74,
+            1.04,
+            -1.5299999999999998
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            15.74,
+            1.2999999999999998,
+            -1.2
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP103": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP103",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          17.459999084472656,
+          0.0,
+          -2.5799999237060547
+        ],
+        [
+          18.149999618530273,
+          1.2999999523162842,
+          -3.180000066757202
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            17.740000000000002,
+            1.04,
+            -3.18
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            17.740000000000002,
+            1.2999999999999998,
+            -2.85
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP108": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP108",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          17.459999084472656,
+          0.0,
+          -0.9300000071525574
+        ],
+        [
+          18.149999618530273,
+          1.2999999523162842,
+          -1.5299999713897705
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            17.740000000000002,
+            1.04,
+            -1.5299999999999998
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            17.740000000000002,
+            1.2999999999999998,
+            -1.2
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP104": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP104",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          19.459999084472656,
+          0.0,
+          -2.5799999237060547
+        ],
+        [
+          20.149999618530273,
+          1.2999999523162842,
+          -3.180000066757202
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            19.740000000000002,
+            1.04,
+            -3.18
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            19.740000000000002,
+            1.2999999999999998,
+            -2.85
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP109": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP109",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          19.459999084472656,
+          0.0,
+          -0.9300000071525574
+        ],
+        [
+          20.149999618530273,
+          1.2999999523162842,
+          -1.5299999713897705
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            19.740000000000002,
+            1.04,
+            -1.5299999999999998
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            19.740000000000002,
+            1.2999999999999998,
+            -1.2
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP105": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP105",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          21.459999084472656,
+          0.0,
+          -2.5799999237060547
+        ],
+        [
+          22.149999618530273,
+          1.2999999523162842,
+          -3.180000066757202
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            21.740000000000002,
+            1.04,
+            -3.18
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            21.740000000000002,
+            1.2999999999999998,
+            -2.85
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "VP110": {
+      "name": "Oil-Free Reciprocating Vacuum Pump VP110",
+      "kind": "vacuum_pump",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Oil-Free Vertical Reciprocating Vacuum Pump, 100 L/s",
+      "note": "Oil-free vertical reciprocating vacuum pump (100 L/s) connected in staggered parallel array to DN150 vacuum manifold and DN100 off-gas exhaust header",
+      "insulated": false,
+      "bbox": [
+        [
+          21.459999084472656,
+          0.0,
+          -0.9300000071525574
+        ],
+        [
+          22.149999618530273,
+          1.2999999523162842,
+          -1.5299999713897705
+        ]
+      ],
+      "ports": {
+        "suction": {
+          "pos": [
+            21.740000000000002,
+            1.04,
+            -1.5299999999999998
+          ],
+          "dn": 50
+        },
+        "discharge": {
+          "pos": [
+            21.740000000000002,
+            1.2999999999999998,
+            -1.2
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "SOLV-IN": {
+      "name": "Fresh Solvent Supply Tie-In",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN40 (SOLV-IN)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          4.908559799194336,
+          1.2585599422454834,
+          -0.049999989569187164
+        ],
+        [
+          5.091440200805664,
+          1.4414399862289429,
+          -0.3499999940395355
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            5.0,
+            1.35,
+            -0.35
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "PROD": {
+      "name": "Purified Product Export Tie-In",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN40 (PROD-OUT)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          10.758560180664062,
+          1.0885599851608276,
+          -0.049999989569187164
+        ],
+        [
+          10.941439628601074,
+          1.271440029144287,
+          -0.3499999940395355
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            10.85,
+            1.18,
+            -0.35
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "HTO-S": {
+      "name": "Thermal Oil Supply Main (210 C)",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 2,
+      "floors": [
+        2
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN80 (HTO-S)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          0.049999989569187164,
+          6.812839984893799,
+          -11.21284008026123
+        ],
+        [
+          0.3499999940395355,
+          7.087160110473633,
+          -11.487159729003906
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            0.35,
+            6.95,
+            -11.35
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "HTO-R": {
+      "name": "Thermal Oil Return Main (210 C)",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 2,
+      "floors": [
+        2
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN80 (HTO-R)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          0.049999989569187164,
+          7.182839870452881,
+          -11.512840270996094
+        ],
+        [
+          0.3499999940395355,
+          7.457159996032715,
+          -11.78715991973877
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            0.35,
+            7.32,
+            -11.65
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "CW-S": {
+      "name": "Cooling Water Supply Main",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN80 (CW-S)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          0.049999989569187164,
+          11.312840461730957,
+          -11.322839736938477
+        ],
+        [
+          0.3499999940395355,
+          11.587160110473633,
+          -11.597160339355469
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            0.35,
+            11.45,
+            -11.46
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "CW-R": {
+      "name": "Cooling Water Return Main",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN80 (CW-R)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          0.049999989569187164,
+          11.312840461730957,
+          -11.542840003967285
+        ],
+        [
+          0.3499999940395355,
+          11.587160110473633,
+          -11.817159652709961
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            0.35,
+            11.45,
+            -11.68
+          ],
+          "dn": 80
+        }
+      }
+    },
+    "N2-IN": {
+      "name": "Nitrogen Blanketing Supply Main",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 3,
+      "floors": [
+        3
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN40 (N2-IN)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          0.049999989569187164,
+          11.788559913635254,
+          -11.4585599899292
+        ],
+        [
+          0.3499999940395355,
+          11.971440315246582,
+          -11.641440391540527
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            0.35,
+            11.88,
+            -11.55
+          ],
+          "dn": 40
+        }
+      }
+    },
+    "TG-OUT": {
+      "name": "Vacuum Off-Gas Exhaust Header",
+      "kind": "tiein",
+      "zone": "boundary",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Battery-Limit Pipe Rack Tie-In DN100 (TG-OUT)",
+      "note": "",
+      "insulated": false,
+      "bbox": [
+        [
+          23.649999618530273,
+          2.985408067703247,
+          -1.8854080438613892
+        ],
+        [
+          23.950000762939453,
+          3.314591884613037,
+          -2.2145919799804688
+        ]
+      ],
+      "ports": {
+        "f": {
+          "pos": [
+            23.65,
+            3.15,
+            -2.05
+          ],
+          "dn": 100
+        }
+      }
+    },
+    "PSV1": {
+      "name": "P101 Discharge Safety Relief Valve",
+      "kind": "psv",
+      "zone": "floor_1f",
+      "floor": 1,
+      "floors": [
+        1
+      ],
+      "spec": "Spring-Loaded Safety Relief Valve DN25 x DN25 (Relieves Back to T101)",
+      "note": "Overpressure relief protection on P101 solvent transfer pump discharge (API 520 vertical inlet, closed relief return to T101)",
+      "insulated": false,
+      "bbox": [
+        [
+          7.546050071716309,
+          1.6150000095367432,
+          -2.944999933242798
+        ],
+        [
+          7.71999979019165,
+          2.138000011444092,
+          -3.103950023651123
+        ]
+      ],
+      "ports": {
+        "inlet": {
+          "pos": [
+            7.6,
+            1.615,
+            -3.05
+          ],
+          "dn": 25
+        },
+        "outlet": {
+          "pos": [
+            7.6,
+            1.72,
+            -2.945
+          ],
+          "dn": 25
+        }
+      }
+    }
+  },
+  "lines": {
+    "PL-SLR01": {
+      "svc": "slurry",
+      "dn": 80,
+      "insulated": true,
+      "floor": 2,
+      "length": 0.33,
+      "pts": [
+        [
+          2.2,
+          6.228999999999999,
+          -9.25
+        ],
+        [
+          2.1999999999999997,
+          5.901,
+          -9.25
+        ]
+      ],
+      "a": [
+        "R301",
+        "bot_out"
+      ],
+      "b": [
+        "D201",
+        "feed_in_1"
+      ],
+      "tap": null,
+      "elbows": 0,
+      "note": "210 C solid-bearing slurry vertical gravity drop chute (aluminum-clad DN80, zero uphill, handwheel at 2F +1.78 m)"
+    },
+    "PL-SLR02": {
+      "svc": "slurry",
+      "dn": 80,
+      "insulated": true,
+      "floor": 2,
+      "length": 0.33,
+      "pts": [
+        [
+          4.4,
+          6.228999999999999,
+          -9.25
+        ],
+        [
+          4.4,
+          5.901,
+          -9.25
+        ]
+      ],
+      "a": [
+        "R302",
+        "bot_out"
+      ],
+      "b": [
+        "D201",
+        "feed_in_2"
+      ],
+      "tap": null,
+      "elbows": 0,
+      "note": "210 C solid-bearing slurry vertical gravity drop chute (aluminum-clad DN80, zero uphill, handwheel at 2F +1.78 m)"
+    },
+    "PL-SLR03": {
+      "svc": "slurry",
+      "dn": 80,
+      "insulated": true,
+      "floor": 2,
+      "length": 0.33,
+      "pts": [
+        [
+          8.0,
+          6.229,
+          -9.25
+        ],
+        [
+          8.0,
+          5.901,
+          -9.25
+        ]
+      ],
+      "a": [
+        "R303",
+        "bot_out"
+      ],
+      "b": [
+        "D202",
+        "feed_in_1"
+      ],
+      "tap": null,
+      "elbows": 0,
+      "note": "210 C solid-bearing slurry vertical gravity drop chute (aluminum-clad DN80, zero uphill, handwheel at 2F +1.78 m)"
+    },
+    "PL-SLR04": {
+      "svc": "slurry",
+      "dn": 80,
+      "insulated": true,
+      "floor": 2,
+      "length": 0.33,
+      "pts": [
+        [
+          10.2,
+          6.229,
+          -9.25
+        ],
+        [
+          10.2,
+          5.901,
+          -9.25
+        ]
+      ],
+      "a": [
+        "R304",
+        "bot_out"
+      ],
+      "b": [
+        "D202",
+        "feed_in_2"
+      ],
+      "tap": null,
+      "elbows": 0,
+      "note": "210 C solid-bearing slurry vertical gravity drop chute (aluminum-clad DN80, zero uphill, handwheel at 2F +1.78 m)"
+    },
+    "PL-VAP301": {
+      "svc": "vapor",
+      "dn": 100,
+      "insulated": true,
+      "floor": 3,
+      "length": 4.14,
+      "pts": [
+        [
+          2.2,
+          9.04732,
+          -9.5284
+        ],
+        [
+          2.2,
+          11.649999999999999,
+          -9.5284
+        ],
+        [
+          2.2,
+          11.649999999999999,
+          -10.88
+        ],
+        [
+          2.2,
+          11.469,
+          -10.88
+        ]
+      ],
+      "a": [
+        "R301",
+        "vap_out"
+      ],
+      "b": [
+        "E301",
+        "vap_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CND301": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.29,
+      "pts": [
+        [
+          2.2,
+          9.187,
+          -10.88
+        ],
+        [
+          2.2,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          3.1378,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          3.1378,
+          9.26345,
+          -10.88
+        ]
+      ],
+      "a": [
+        "E301",
+        "cond_out"
+      ],
+      "b": [
+        "V301",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-VAP302": {
+      "svc": "vapor",
+      "dn": 100,
+      "insulated": true,
+      "floor": 3,
+      "length": 4.14,
+      "pts": [
+        [
+          4.4,
+          9.04732,
+          -9.5284
+        ],
+        [
+          4.4,
+          11.649999999999999,
+          -9.5284
+        ],
+        [
+          4.4,
+          11.649999999999999,
+          -10.88
+        ],
+        [
+          4.4,
+          11.469,
+          -10.88
+        ]
+      ],
+      "a": [
+        "R302",
+        "vap_out"
+      ],
+      "b": [
+        "E302",
+        "vap_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CND302": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.29,
+      "pts": [
+        [
+          4.4,
+          9.187,
+          -10.88
+        ],
+        [
+          4.4,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          5.3378000000000005,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          5.3378000000000005,
+          9.26345,
+          -10.88
+        ]
+      ],
+      "a": [
+        "E302",
+        "cond_out"
+      ],
+      "b": [
+        "V302",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-VAP303": {
+      "svc": "vapor",
+      "dn": 100,
+      "insulated": true,
+      "floor": 3,
+      "length": 4.04,
+      "pts": [
+        [
+          8.0,
+          9.07588,
+          -9.5956
+        ],
+        [
+          8.0,
+          11.649999999999999,
+          -9.5956
+        ],
+        [
+          8.0,
+          11.649999999999999,
+          -10.88
+        ],
+        [
+          8.0,
+          11.469,
+          -10.88
+        ]
+      ],
+      "a": [
+        "R303",
+        "vap_out"
+      ],
+      "b": [
+        "E303",
+        "vap_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CND303": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.29,
+      "pts": [
+        [
+          8.0,
+          9.187,
+          -10.88
+        ],
+        [
+          8.0,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          8.937800000000001,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          8.937800000000001,
+          9.26345,
+          -10.88
+        ]
+      ],
+      "a": [
+        "E303",
+        "cond_out"
+      ],
+      "b": [
+        "V303",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-VAP304": {
+      "svc": "vapor",
+      "dn": 100,
+      "insulated": true,
+      "floor": 3,
+      "length": 4.04,
+      "pts": [
+        [
+          10.2,
+          9.07588,
+          -9.5956
+        ],
+        [
+          10.2,
+          11.649999999999999,
+          -9.5956
+        ],
+        [
+          10.2,
+          11.649999999999999,
+          -10.88
+        ],
+        [
+          10.2,
+          11.469,
+          -10.88
+        ]
+      ],
+      "a": [
+        "R304",
+        "vap_out"
+      ],
+      "b": [
+        "E304",
+        "vap_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CND304": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.29,
+      "pts": [
+        [
+          10.2,
+          9.187,
+          -10.88
+        ],
+        [
+          10.2,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          11.1378,
+          9.403450000000001,
+          -10.88
+        ],
+        [
+          11.1378,
+          9.26345,
+          -10.88
+        ]
+      ],
+      "a": [
+        "E304",
+        "cond_out"
+      ],
+      "b": [
+        "V304",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CND-HDR": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 2,
+      "length": 12.54,
+      "pts": [
+        [
+          3.02,
+          8.184,
+          -10.88
+        ],
+        [
+          3.02,
+          7.48,
+          -10.88
+        ],
+        [
+          12.999500000000001,
+          7.48,
+          -10.88
+        ],
+        [
+          12.999500000000001,
+          7.48,
+          -10.6
+        ],
+        [
+          12.999500000000001,
+          5.905375,
+          -10.6
+        ]
+      ],
+      "a": [
+        "V301",
+        "out_bot"
+      ],
+      "b": [
+        "V201",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 3,
+      "note": "Gravity collection header routing 3F condensate receivers V301-V304 into 2F surge tank V201"
+    },
+    "PL-CNDH302": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 2,
+      "length": 0.7,
+      "pts": [
+        [
+          5.220000000000001,
+          8.184,
+          -10.88
+        ],
+        [
+          5.220000000000001,
+          7.48,
+          -10.88
+        ]
+      ],
+      "a": [
+        "V302",
+        "out_bot"
+      ],
+      "b": null,
+      "tap": "PL-CND-HDR",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-CNDH303": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 2,
+      "length": 0.7,
+      "pts": [
+        [
+          8.82,
+          8.184,
+          -10.88
+        ],
+        [
+          8.82,
+          7.48,
+          -10.88
+        ]
+      ],
+      "a": [
+        "V303",
+        "out_bot"
+      ],
+      "b": null,
+      "tap": "PL-CND-HDR",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-CNDH304": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 2,
+      "length": 0.7,
+      "pts": [
+        [
+          11.02,
+          8.184,
+          -10.88
+        ],
+        [
+          11.02,
+          7.48,
+          -10.88
+        ]
+      ],
+      "a": [
+        "V304",
+        "out_bot"
+      ],
+      "b": null,
+      "tap": "PL-CND-HDR",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-T202-FD": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 2,
+      "length": 2.08,
+      "pts": [
+        [
+          12.8,
+          4.8100000000000005,
+          -9.882
+        ],
+        [
+          12.8,
+          4.8100000000000005,
+          -9.4
+        ],
+        [
+          12.8,
+          5.6,
+          -9.4
+        ],
+        [
+          13.612,
+          5.6,
+          -9.4
+        ]
+      ],
+      "a": [
+        "V201",
+        "out_side"
+      ],
+      "b": [
+        "T202",
+        "feed_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-DRY-HDR": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 12.74,
+      "pts": [
+        [
+          5.0604,
+          4.9,
+          -9.25
+        ],
+        [
+          5.3104,
+          4.9,
+          -9.25
+        ],
+        [
+          5.3104,
+          4.9,
+          -8.4
+        ],
+        [
+          5.3104,
+          3.55,
+          -8.4
+        ],
+        [
+          13.4,
+          3.55,
+          -8.4
+        ],
+        [
+          13.4,
+          3.55,
+          -8.8185
+        ],
+        [
+          13.4,
+          1.765125,
+          -8.8185
+        ]
+      ],
+      "a": [
+        "D201",
+        "dist_out"
+      ],
+      "b": [
+        "V107",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 5,
+      "note": "Gravity distillate collection from 2F vacuum rake dryers D201/D202 into 1F receiver V107"
+    },
+    "PL-DRY202": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 2.45,
+      "pts": [
+        [
+          10.8604,
+          4.9,
+          -9.25
+        ],
+        [
+          11.1104,
+          4.9,
+          -9.25
+        ],
+        [
+          11.1104,
+          4.9,
+          -8.4
+        ],
+        [
+          11.1104,
+          3.55,
+          -8.4
+        ]
+      ],
+      "a": [
+        "D202",
+        "dist_out"
+      ],
+      "b": null,
+      "tap": "PL-DRY-HDR",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CRU01": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 2.22,
+      "pts": [
+        [
+          14.168000000000001,
+          0.61,
+          -8.6
+        ],
+        [
+          14.468000000000002,
+          0.61,
+          -8.6
+        ],
+        [
+          14.468000000000002,
+          0.35,
+          -8.6
+        ],
+        [
+          16.127,
+          0.35,
+          -8.6
+        ]
+      ],
+      "a": [
+        "V107",
+        "out_side"
+      ],
+      "b": [
+        "P201",
+        "suction"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CRU02": {
+      "svc": "proc",
+      "dn": 40,
+      "insulated": false,
+      "floor": 2,
+      "length": 8.21,
+      "pts": [
+        [
+          16.509999999999998,
+          0.6930000000000001,
+          -8.6
+        ],
+        [
+          16.509999999999998,
+          5.6,
+          -8.6
+        ],
+        [
+          16.509999999999998,
+          5.6,
+          -9.4
+        ],
+        [
+          19.012,
+          5.6,
+          -9.4
+        ]
+      ],
+      "a": [
+        "P201",
+        "discharge"
+      ],
+      "b": [
+        "T201",
+        "feed_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": "Pumped crude distillate transfer from 1F P201 up to 2F 5000 L product distillation kettle T201"
+    },
+    "PL-SLV00": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 4.98,
+      "pts": [
+        [
+          5.0,
+          1.35,
+          -0.413
+        ],
+        [
+          6.522,
+          1.35,
+          -0.413
+        ],
+        [
+          6.522,
+          2.1900000000000004,
+          -0.413
+        ],
+        [
+          6.522,
+          2.1900000000000004,
+          -1.9
+        ],
+        [
+          7.372,
+          2.1900000000000004,
+          -1.9
+        ],
+        [
+          7.372,
+          1.9100000000000001,
+          -1.9
+        ]
+      ],
+      "a": [
+        "SOLV-IN",
+        "f"
+      ],
+      "b": [
+        "T101",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 4,
+      "note": "Fresh solvent enters from the south battery-limit rack (routed clear of the MCC room) to day tank T101"
+    },
+    "PL-SLV01": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 0.81,
+      "pts": [
+        [
+          7.6,
+          0.73,
+          -2.693
+        ],
+        [
+          7.6,
+          0.73,
+          -2.853
+        ],
+        [
+          7.6,
+          0.35,
+          -2.853
+        ],
+        [
+          7.6,
+          0.35,
+          -3.127
+        ]
+      ],
+      "a": [
+        "T101",
+        "out_side"
+      ],
+      "b": [
+        "P101",
+        "suction"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-SLV02": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 16.03,
+      "pts": [
+        [
+          7.6,
+          0.6930000000000001,
+          -3.51
+        ],
+        [
+          7.6,
+          1.02,
+          -3.51
+        ],
+        [
+          7.6,
+          1.02,
+          -3.05
+        ],
+        [
+          7.6,
+          11.7805,
+          -3.05
+        ],
+        [
+          4.220000000000001,
+          11.7805,
+          -3.05
+        ],
+        [
+          4.220000000000001,
+          11.7805,
+          -2.2
+        ],
+        [
+          4.220000000000001,
+          11.5305,
+          -2.2
+        ]
+      ],
+      "a": [
+        "P101",
+        "discharge"
+      ],
+      "b": [
+        "V311A",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 5,
+      "note": "Solvent transfer riser from 1F P101 to 3F elevated gravity head tanks V311A/B"
+    },
+    "PL-SLV02B": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.1,
+      "pts": [
+        [
+          7.82,
+          11.7805,
+          -3.05
+        ],
+        [
+          7.82,
+          11.7805,
+          -2.2
+        ],
+        [
+          7.82,
+          11.5305,
+          -2.2
+        ]
+      ],
+      "a": null,
+      "b": [
+        "V311B",
+        "top_in"
+      ],
+      "tap": "PL-SLV02",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-PSV01": {
+      "svc": "solv",
+      "dn": 25,
+      "insulated": false,
+      "floor": 1,
+      "length": 0.54,
+      "pts": [
+        [
+          7.6,
+          1.02,
+          -3.05
+        ],
+        [
+          7.6,
+          1.558,
+          -3.05
+        ]
+      ],
+      "a": null,
+      "b": [
+        "PSV1",
+        "inlet"
+      ],
+      "tap": "PL-SLV02",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-PSV02": {
+      "svc": "solv",
+      "dn": 25,
+      "insulated": false,
+      "floor": 1,
+      "length": 1.88,
+      "pts": [
+        [
+          7.6,
+          1.72,
+          -2.888
+        ],
+        [
+          7.6,
+          1.72,
+          -2.6479999999999997
+        ],
+        [
+          7.6,
+          2.144,
+          -2.6479999999999997
+        ],
+        [
+          7.827999999999999,
+          2.144,
+          -2.6479999999999997
+        ],
+        [
+          7.827999999999999,
+          2.144,
+          -1.9
+        ],
+        [
+          7.827999999999999,
+          1.9040000000000001,
+          -1.9
+        ]
+      ],
+      "a": [
+        "PSV1",
+        "outlet"
+      ],
+      "b": [
+        "T101",
+        "ret_top"
+      ],
+      "tap": null,
+      "elbows": 4,
+      "note": ""
+    },
+    "PL-SLV-R301": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 10.41,
+      "pts": [
+        [
+          4.4,
+          10.469999999999999,
+          -2.8930000000000002
+        ],
+        [
+          4.4,
+          10.469999999999999,
+          -9.366
+        ],
+        [
+          1.9216000000000002,
+          10.469999999999999,
+          -9.366
+        ],
+        [
+          1.9216000000000002,
+          9.01132,
+          -9.366
+        ]
+      ],
+      "a": [
+        "V311A",
+        "out_side"
+      ],
+      "b": [
+        "R301",
+        "solv_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": "Pure gravity solvent charging header from elevated tank V311A to R301/R302 (zero uphill)"
+    },
+    "PL-SLV-R302": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.46,
+      "pts": [
+        [
+          4.121600000000001,
+          10.469999999999999,
+          -9.366
+        ],
+        [
+          4.121600000000001,
+          9.01132,
+          -9.366
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R302",
+        "solv_in"
+      ],
+      "tap": "PL-SLV-R301",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-SLV-R303": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 8.28,
+      "pts": [
+        [
+          8.0,
+          10.469999999999999,
+          -2.8930000000000002
+        ],
+        [
+          8.0,
+          10.469999999999999,
+          -9.394
+        ],
+        [
+          7.6544,
+          10.469999999999999,
+          -9.394
+        ],
+        [
+          7.6544,
+          9.03988,
+          -9.394
+        ]
+      ],
+      "a": [
+        "V311B",
+        "out_side"
+      ],
+      "b": [
+        "R303",
+        "solv_in"
+      ],
+      "tap": null,
+      "elbows": 2,
+      "note": "Pure gravity solvent charging header from elevated tank V311B to R303/R304 (zero uphill)"
+    },
+    "PL-SLV-R304": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.43,
+      "pts": [
+        [
+          9.8544,
+          10.469999999999999,
+          -9.394
+        ],
+        [
+          9.8544,
+          9.03988,
+          -9.394
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R304",
+        "solv_in"
+      ],
+      "tap": "PL-SLV-R303",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-SLV-REC": {
+      "svc": "solv",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 26.18,
+      "pts": [
+        [
+          15.98,
+          8.917,
+          -9.4
+        ],
+        [
+          15.98,
+          3.55,
+          -9.4
+        ],
+        [
+          15.98,
+          3.55,
+          -3.02
+        ],
+        [
+          6.35,
+          3.55,
+          -3.02
+        ],
+        [
+          6.35,
+          3.55,
+          -0.413
+        ],
+        [
+          6.35,
+          1.35,
+          -0.413
+        ]
+      ],
+      "a": [
+        "T202",
+        "dist_out"
+      ],
+      "b": null,
+      "tap": "PL-SLV00",
+      "elbows": 4,
+      "note": "Gravity solvent recycle return from 3F T202 overhead condenser back to 1F day buffer tank T101"
+    },
+    "PL-PRD01": {
+      "svc": "prod",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 26.52,
+      "pts": [
+        [
+          21.38,
+          8.917,
+          -9.4
+        ],
+        [
+          21.38,
+          3.25,
+          -9.4
+        ],
+        [
+          21.38,
+          3.25,
+          -3.25
+        ],
+        [
+          9.372,
+          3.25,
+          -3.25
+        ],
+        [
+          9.372,
+          3.25,
+          -1.9
+        ],
+        [
+          9.372,
+          1.9100000000000001,
+          -1.9
+        ]
+      ],
+      "a": [
+        "T201",
+        "dist_out"
+      ],
+      "b": [
+        "V203",
+        "top_in"
+      ],
+      "tap": null,
+      "elbows": 4,
+      "note": "Gravity flow of purified product from 3F T201 condenser down to 1F product buffer tank V203"
+    },
+    "PL-PRD02": {
+      "svc": "prod",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 4.99,
+      "pts": [
+        [
+          9.6,
+          0.73,
+          -2.693
+        ],
+        [
+          9.6,
+          0.73,
+          -3.2
+        ],
+        [
+          9.6,
+          1.18,
+          -3.2
+        ],
+        [
+          10.85,
+          1.18,
+          -3.2
+        ],
+        [
+          10.85,
+          1.18,
+          -0.413
+        ]
+      ],
+      "a": [
+        "V203",
+        "out_side"
+      ],
+      "b": [
+        "PROD",
+        "f"
+      ],
+      "tap": null,
+      "elbows": 3,
+      "note": "Purified product export to the south battery-limit rack (routed clear of the MCC room)"
+    },
+    "PL-SMP01": {
+      "svc": "prod",
+      "dn": 25,
+      "insulated": false,
+      "floor": 1,
+      "length": 0.75,
+      "pts": [
+        [
+          10.2,
+          1.18,
+          -3.2
+        ],
+        [
+          10.2,
+          1.18,
+          -3.85
+        ],
+        [
+          10.2,
+          1.077,
+          -3.85
+        ]
+      ],
+      "a": null,
+      "b": [
+        "SAMPLE",
+        "f"
+      ],
+      "tap": "PL-PRD02",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VAC-R": {
+      "svc": "vac",
+      "dn": 80,
+      "insulated": false,
+      "floor": 3,
+      "length": 21.84,
+      "pts": [
+        [
+          2.2,
+          9.7,
+          -10.30929
+        ],
+        [
+          2.2,
+          9.7,
+          -10.14929
+        ],
+        [
+          2.2,
+          11.049999999999999,
+          -10.14929
+        ],
+        [
+          14.2,
+          11.049999999999999,
+          -10.14929
+        ],
+        [
+          14.2,
+          11.049999999999999,
+          -3.1210000000000004
+        ],
+        [
+          14.2,
+          10.0,
+          -3.1210000000000004
+        ],
+        [
+          14.2,
+          10.0,
+          -2.8710000000000004
+        ]
+      ],
+      "a": [
+        "E301",
+        "vac_out"
+      ],
+      "b": [
+        "CT301",
+        "vac_in"
+      ],
+      "tap": null,
+      "elbows": 5,
+      "note": "Overhead condenser vacuum header routing E301-E304 into cryogenic cold trap CT301"
+    },
+    "PL-VAC-E302": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.64,
+      "pts": [
+        [
+          4.4,
+          9.7,
+          -10.435
+        ],
+        [
+          4.4,
+          9.7,
+          -10.14929
+        ],
+        [
+          4.4,
+          11.049999999999999,
+          -10.14929
+        ]
+      ],
+      "a": [
+        "E302",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VAC-E303": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.64,
+      "pts": [
+        [
+          8.0,
+          9.7,
+          -10.435
+        ],
+        [
+          8.0,
+          9.7,
+          -10.14929
+        ],
+        [
+          8.0,
+          11.049999999999999,
+          -10.14929
+        ]
+      ],
+      "a": [
+        "E303",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VAC-E304": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 3,
+      "length": 1.64,
+      "pts": [
+        [
+          10.2,
+          9.7,
+          -10.435
+        ],
+        [
+          10.2,
+          9.7,
+          -10.14929
+        ],
+        [
+          10.2,
+          11.049999999999999,
+          -10.14929
+        ]
+      ],
+      "a": [
+        "E304",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VAC-D201": {
+      "svc": "vac",
+      "dn": 80,
+      "insulated": false,
+      "floor": 2,
+      "length": 5.58,
+      "pts": [
+        [
+          3.3,
+          5.95,
+          -9.671
+        ],
+        [
+          3.3,
+          5.95,
+          -10.14929
+        ],
+        [
+          3.3,
+          11.049999999999999,
+          -10.14929
+        ]
+      ],
+      "a": [
+        "D201",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-R",
+      "elbows": 1,
+      "note": "D201 DN80 high-vacuum riser routed up north utility shaft behind reactors into CT301 header"
+    },
+    "PL-VAC-D202": {
+      "svc": "vac",
+      "dn": 80,
+      "insulated": false,
+      "floor": 2,
+      "length": 5.58,
+      "pts": [
+        [
+          9.1,
+          5.95,
+          -9.671
+        ],
+        [
+          9.1,
+          5.95,
+          -10.14929
+        ],
+        [
+          9.1,
+          11.049999999999999,
+          -10.14929
+        ]
+      ],
+      "a": [
+        "D202",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-R",
+      "elbows": 1,
+      "note": "D202 DN80 high-vacuum riser routed up north utility shaft behind reactors into CT301 header"
+    },
+    "PL-VAC-T": {
+      "svc": "vac",
+      "dn": 80,
+      "insulated": false,
+      "floor": 3,
+      "length": 12.6,
+      "pts": [
+        [
+          15.98,
+          11.891,
+          -9.4
+        ],
+        [
+          15.98,
+          12.171,
+          -9.4
+        ],
+        [
+          19.6,
+          12.171,
+          -9.4
+        ],
+        [
+          19.6,
+          12.171,
+          -3.1210000000000004
+        ],
+        [
+          19.6,
+          10.0,
+          -3.1210000000000004
+        ],
+        [
+          19.6,
+          10.0,
+          -2.8710000000000004
+        ]
+      ],
+      "a": [
+        "T202",
+        "vac_out"
+      ],
+      "b": [
+        "CT302",
+        "vac_in"
+      ],
+      "tap": null,
+      "elbows": 4,
+      "note": ""
+    },
+    "PL-VAC-T201": {
+      "svc": "vac",
+      "dn": 80,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.06,
+      "pts": [
+        [
+          21.38,
+          11.891,
+          -9.4
+        ],
+        [
+          21.38,
+          12.171,
+          -9.4
+        ],
+        [
+          19.6,
+          12.171,
+          -9.4
+        ]
+      ],
+      "a": [
+        "T201",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-T",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VAC-MAN": {
+      "svc": "vac",
+      "dn": 150,
+      "insulated": false,
+      "floor": 1,
+      "length": 10.45,
+      "pts": [
+        [
+          12.9494,
+          1.25,
+          -3.55
+        ],
+        [
+          13.2994,
+          1.25,
+          -3.55
+        ],
+        [
+          13.2994,
+          2.45,
+          -3.55
+        ],
+        [
+          22.2,
+          2.45,
+          -3.55
+        ]
+      ],
+      "a": [
+        "V403",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": null,
+      "elbows": 2,
+      "note": "1F DN150 common vacuum manifold fed by surge vessel V403 and serving 10 parallel oil-free vacuum pumps"
+    },
+    "PL-VAC-CT301": {
+      "svc": "vac",
+      "dn": 100,
+      "insulated": false,
+      "floor": 2,
+      "length": 11.02,
+      "pts": [
+        [
+          14.2,
+          10.669,
+          -2.2
+        ],
+        [
+          14.2,
+          10.969000000000001,
+          -2.2
+        ],
+        [
+          15.049999999999999,
+          10.969000000000001,
+          -2.2
+        ],
+        [
+          15.049999999999999,
+          10.969000000000001,
+          -3.55
+        ],
+        [
+          15.049999999999999,
+          2.45,
+          -3.55
+        ]
+      ],
+      "a": [
+        "CT301",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VAC-CT302": {
+      "svc": "vac",
+      "dn": 100,
+      "insulated": false,
+      "floor": 2,
+      "length": 11.02,
+      "pts": [
+        [
+          19.6,
+          10.669,
+          -2.2
+        ],
+        [
+          19.6,
+          10.969000000000001,
+          -2.2
+        ],
+        [
+          20.450000000000003,
+          10.969000000000001,
+          -2.2
+        ],
+        [
+          20.450000000000003,
+          10.969000000000001,
+          -3.55
+        ],
+        [
+          20.450000000000003,
+          2.45,
+          -3.55
+        ]
+      ],
+      "a": [
+        "CT302",
+        "vac_out"
+      ],
+      "b": null,
+      "tap": "PL-VAC-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-TG-MAN": {
+      "svc": "tg",
+      "dn": 100,
+      "insulated": false,
+      "floor": 1,
+      "length": 10.17,
+      "pts": [
+        [
+          13.4,
+          3.15,
+          -2.05
+        ],
+        [
+          23.570999999999998,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": null,
+      "b": [
+        "TG-OUT",
+        "f"
+      ],
+      "tap": null,
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-VPS01": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 1.71,
+      "pts": [
+        [
+          13.74,
+          2.45,
+          -3.55
+        ],
+        [
+          13.74,
+          1.04,
+          -3.55
+        ],
+        [
+          13.74,
+          1.04,
+          -3.245
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP101",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPD01": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 2.59,
+      "pts": [
+        [
+          13.74,
+          1.3629999999999998,
+          -2.85
+        ],
+        [
+          13.74,
+          3.15,
+          -2.85
+        ],
+        [
+          13.74,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP101",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPS02": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 1.71,
+      "pts": [
+        [
+          15.74,
+          2.45,
+          -3.55
+        ],
+        [
+          15.74,
+          1.04,
+          -3.55
+        ],
+        [
+          15.74,
+          1.04,
+          -3.245
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP102",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPD02": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 2.59,
+      "pts": [
+        [
+          15.74,
+          1.3629999999999998,
+          -2.85
+        ],
+        [
+          15.74,
+          3.15,
+          -2.85
+        ],
+        [
+          15.74,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP102",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPS03": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 1.71,
+      "pts": [
+        [
+          17.740000000000002,
+          2.45,
+          -3.55
+        ],
+        [
+          17.740000000000002,
+          1.04,
+          -3.55
+        ],
+        [
+          17.740000000000002,
+          1.04,
+          -3.245
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP103",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPD03": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 2.59,
+      "pts": [
+        [
+          17.740000000000002,
+          1.3629999999999998,
+          -2.85
+        ],
+        [
+          17.740000000000002,
+          3.15,
+          -2.85
+        ],
+        [
+          17.740000000000002,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP103",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPS04": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 1.71,
+      "pts": [
+        [
+          19.740000000000002,
+          2.45,
+          -3.55
+        ],
+        [
+          19.740000000000002,
+          1.04,
+          -3.55
+        ],
+        [
+          19.740000000000002,
+          1.04,
+          -3.245
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP104",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPD04": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 2.59,
+      "pts": [
+        [
+          19.740000000000002,
+          1.3629999999999998,
+          -2.85
+        ],
+        [
+          19.740000000000002,
+          3.15,
+          -2.85
+        ],
+        [
+          19.740000000000002,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP104",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPS05": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 1.71,
+      "pts": [
+        [
+          21.740000000000002,
+          2.45,
+          -3.55
+        ],
+        [
+          21.740000000000002,
+          1.04,
+          -3.55
+        ],
+        [
+          21.740000000000002,
+          1.04,
+          -3.245
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP105",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPD05": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 2.59,
+      "pts": [
+        [
+          21.740000000000002,
+          1.3629999999999998,
+          -2.85
+        ],
+        [
+          21.740000000000002,
+          3.15,
+          -2.85
+        ],
+        [
+          21.740000000000002,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP105",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-VPS06": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.72,
+      "pts": [
+        [
+          14.1,
+          2.45,
+          -3.55
+        ],
+        [
+          14.1,
+          2.45,
+          -1.8149999999999997
+        ],
+        [
+          14.1,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          13.74,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          13.74,
+          1.04,
+          -1.5949999999999998
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP106",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPD06": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.0,
+      "pts": [
+        [
+          13.74,
+          1.3629999999999998,
+          -1.2
+        ],
+        [
+          13.74,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          14.1,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          14.1,
+          3.15,
+          -1.2
+        ],
+        [
+          14.1,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP106",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPS07": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.73,
+      "pts": [
+        [
+          16.1,
+          2.45,
+          -3.55
+        ],
+        [
+          16.1,
+          2.45,
+          -1.8149999999999997
+        ],
+        [
+          16.1,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          15.74,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          15.74,
+          1.04,
+          -1.5949999999999998
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP107",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPD07": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.0,
+      "pts": [
+        [
+          15.74,
+          1.3629999999999998,
+          -1.2
+        ],
+        [
+          15.74,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          16.1,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          16.1,
+          3.15,
+          -1.2
+        ],
+        [
+          16.1,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP107",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPS08": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.72,
+      "pts": [
+        [
+          18.1,
+          2.45,
+          -3.55
+        ],
+        [
+          18.1,
+          2.45,
+          -1.8149999999999997
+        ],
+        [
+          18.1,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          17.740000000000002,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          17.740000000000002,
+          1.04,
+          -1.5949999999999998
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP108",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPD08": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.0,
+      "pts": [
+        [
+          17.740000000000002,
+          1.3629999999999998,
+          -1.2
+        ],
+        [
+          17.740000000000002,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          18.1,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          18.1,
+          3.15,
+          -1.2
+        ],
+        [
+          18.1,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP108",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPS09": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.72,
+      "pts": [
+        [
+          20.1,
+          2.45,
+          -3.55
+        ],
+        [
+          20.1,
+          2.45,
+          -1.8149999999999997
+        ],
+        [
+          20.1,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          19.740000000000002,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          19.740000000000002,
+          1.04,
+          -1.5949999999999998
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP109",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPD09": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.0,
+      "pts": [
+        [
+          19.740000000000002,
+          1.3629999999999998,
+          -1.2
+        ],
+        [
+          19.740000000000002,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          20.1,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          20.1,
+          3.15,
+          -1.2
+        ],
+        [
+          20.1,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP109",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPS10": {
+      "svc": "vac",
+      "dn": 50,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.72,
+      "pts": [
+        [
+          22.1,
+          2.45,
+          -3.55
+        ],
+        [
+          22.1,
+          2.45,
+          -1.8149999999999997
+        ],
+        [
+          22.1,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          21.740000000000002,
+          1.04,
+          -1.8149999999999997
+        ],
+        [
+          21.740000000000002,
+          1.04,
+          -1.5949999999999998
+        ]
+      ],
+      "a": null,
+      "b": [
+        "VP110",
+        "suction"
+      ],
+      "tap": "PL-VAC-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-VPD10": {
+      "svc": "tg",
+      "dn": 40,
+      "insulated": false,
+      "floor": 1,
+      "length": 3.0,
+      "pts": [
+        [
+          21.740000000000002,
+          1.3629999999999998,
+          -1.2
+        ],
+        [
+          21.740000000000002,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          22.1,
+          1.5829999999999997,
+          -1.2
+        ],
+        [
+          22.1,
+          3.15,
+          -1.2
+        ],
+        [
+          22.1,
+          3.15,
+          -2.05
+        ]
+      ],
+      "a": [
+        "VP110",
+        "discharge"
+      ],
+      "b": null,
+      "tap": "PL-TG-MAN",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-HTO-S": {
+      "svc": "hto_s",
+      "dn": 80,
+      "insulated": true,
+      "floor": 2,
+      "length": 20.78,
+      "pts": [
+        [
+          0.421,
+          6.95,
+          -11.35
+        ],
+        [
+          21.2,
+          6.95,
+          -11.35
+        ]
+      ],
+      "a": [
+        "HTO-S",
+        "f"
+      ],
+      "b": null,
+      "tap": null,
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-HTO-R": {
+      "svc": "hto_r",
+      "dn": 80,
+      "insulated": true,
+      "floor": 2,
+      "length": 20.78,
+      "pts": [
+        [
+          0.421,
+          7.32,
+          -11.65
+        ],
+        [
+          21.2,
+          7.32,
+          -11.65
+        ]
+      ],
+      "a": [
+        "HTO-R",
+        "f"
+      ],
+      "b": null,
+      "tap": null,
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-HS-R301": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 4.04,
+      "pts": [
+        [
+          1.9600000000000002,
+          6.95,
+          -11.35
+        ],
+        [
+          1.9600000000000002,
+          5.5,
+          -11.35
+        ],
+        [
+          1.9600000000000002,
+          5.5,
+          -11.0
+        ],
+        [
+          1.9600000000000002,
+          6.877199999999999,
+          -11.0
+        ],
+        [
+          1.9600000000000002,
+          6.877199999999999,
+          -10.139999999999999
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R301",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-HR-R301": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 1.51,
+      "pts": [
+        [
+          2.4400000000000004,
+          7.319999999999999,
+          -10.139999999999999
+        ],
+        [
+          2.4400000000000004,
+          7.319999999999999,
+          -11.65
+        ]
+      ],
+      "a": [
+        "R301",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-HS-R302": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 4.04,
+      "pts": [
+        [
+          4.16,
+          6.95,
+          -11.35
+        ],
+        [
+          4.16,
+          5.5,
+          -11.35
+        ],
+        [
+          4.16,
+          5.5,
+          -11.0
+        ],
+        [
+          4.16,
+          6.877199999999999,
+          -11.0
+        ],
+        [
+          4.16,
+          6.877199999999999,
+          -10.139999999999999
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R302",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-HR-R302": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 1.51,
+      "pts": [
+        [
+          4.640000000000001,
+          7.319999999999999,
+          -10.139999999999999
+        ],
+        [
+          4.640000000000001,
+          7.319999999999999,
+          -11.65
+        ]
+      ],
+      "a": [
+        "R302",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-HS-R303": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 3.94,
+      "pts": [
+        [
+          7.76,
+          6.95,
+          -11.35
+        ],
+        [
+          7.76,
+          5.5,
+          -11.35
+        ],
+        [
+          7.76,
+          5.5,
+          -11.0
+        ],
+        [
+          7.76,
+          6.924799999999999,
+          -11.0
+        ],
+        [
+          7.76,
+          6.924799999999999,
+          -10.28
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R303",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-HR-R303": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 1.37,
+      "pts": [
+        [
+          8.24,
+          7.319999999999999,
+          -10.28
+        ],
+        [
+          8.24,
+          7.319999999999999,
+          -11.65
+        ]
+      ],
+      "a": [
+        "R303",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-HS-R304": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 3.94,
+      "pts": [
+        [
+          9.959999999999999,
+          6.95,
+          -11.35
+        ],
+        [
+          9.959999999999999,
+          5.5,
+          -11.35
+        ],
+        [
+          9.959999999999999,
+          5.5,
+          -11.0
+        ],
+        [
+          9.959999999999999,
+          6.924799999999999,
+          -11.0
+        ],
+        [
+          9.959999999999999,
+          6.924799999999999,
+          -10.28
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R304",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 3,
+      "note": ""
+    },
+    "PL-HR-R304": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 1.37,
+      "pts": [
+        [
+          10.44,
+          7.319999999999999,
+          -10.28
+        ],
+        [
+          10.44,
+          7.319999999999999,
+          -11.65
+        ]
+      ],
+      "a": [
+        "R304",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-HS-D201": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 3.27,
+      "pts": [
+        [
+          2.75,
+          6.95,
+          -11.35
+        ],
+        [
+          2.75,
+          4.9,
+          -11.35
+        ],
+        [
+          2.75,
+          4.9,
+          -10.125
+        ]
+      ],
+      "a": null,
+      "b": [
+        "D201",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-HR-D201": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 3.54,
+      "pts": [
+        [
+          3.8499999999999996,
+          5.300000000000001,
+          -10.125
+        ],
+        [
+          3.8499999999999996,
+          5.300000000000001,
+          -11.65
+        ],
+        [
+          3.8499999999999996,
+          7.32,
+          -11.65
+        ]
+      ],
+      "a": [
+        "D201",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-HS-D202": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 3.27,
+      "pts": [
+        [
+          8.549999999999999,
+          6.95,
+          -11.35
+        ],
+        [
+          8.549999999999999,
+          4.9,
+          -11.35
+        ],
+        [
+          8.549999999999999,
+          4.9,
+          -10.125
+        ]
+      ],
+      "a": null,
+      "b": [
+        "D202",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-HR-D202": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 3.54,
+      "pts": [
+        [
+          9.65,
+          5.300000000000001,
+          -10.125
+        ],
+        [
+          9.65,
+          5.300000000000001,
+          -11.65
+        ],
+        [
+          9.65,
+          7.32,
+          -11.65
+        ]
+      ],
+      "a": [
+        "D202",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-HS-T202": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 2.36,
+      "pts": [
+        [
+          14.540000000000001,
+          6.95,
+          -11.35
+        ],
+        [
+          14.540000000000001,
+          5.35,
+          -11.35
+        ],
+        [
+          14.540000000000001,
+          5.35,
+          -10.59
+        ]
+      ],
+      "a": null,
+      "b": [
+        "T202",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-HR-T202": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 2.23,
+      "pts": [
+        [
+          15.06,
+          6.15,
+          -10.59
+        ],
+        [
+          15.06,
+          6.15,
+          -11.65
+        ],
+        [
+          15.06,
+          7.32,
+          -11.65
+        ]
+      ],
+      "a": [
+        "T202",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-HS-T201": {
+      "svc": "hto_s",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 2.36,
+      "pts": [
+        [
+          19.939999999999998,
+          6.95,
+          -11.35
+        ],
+        [
+          19.939999999999998,
+          5.35,
+          -11.35
+        ],
+        [
+          19.939999999999998,
+          5.35,
+          -10.59
+        ]
+      ],
+      "a": null,
+      "b": [
+        "T201",
+        "hto_in"
+      ],
+      "tap": "PL-HTO-S",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-HR-T201": {
+      "svc": "hto_r",
+      "dn": 50,
+      "insulated": true,
+      "floor": 2,
+      "length": 2.23,
+      "pts": [
+        [
+          20.46,
+          6.15,
+          -10.59
+        ],
+        [
+          20.46,
+          6.15,
+          -11.65
+        ],
+        [
+          20.46,
+          7.32,
+          -11.65
+        ]
+      ],
+      "a": [
+        "T201",
+        "hto_out"
+      ],
+      "b": null,
+      "tap": "PL-HTO-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CW-S": {
+      "svc": "cw_s",
+      "dn": 80,
+      "insulated": false,
+      "floor": 3,
+      "length": 21.58,
+      "pts": [
+        [
+          0.421,
+          11.45,
+          -11.46
+        ],
+        [
+          22.0,
+          11.45,
+          -11.46
+        ]
+      ],
+      "a": [
+        "CW-S",
+        "f"
+      ],
+      "b": null,
+      "tap": null,
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-CW-R": {
+      "svc": "cw_r",
+      "dn": 80,
+      "insulated": false,
+      "floor": 3,
+      "length": 21.58,
+      "pts": [
+        [
+          0.421,
+          11.45,
+          -11.68
+        ],
+        [
+          22.0,
+          11.45,
+          -11.68
+        ]
+      ],
+      "a": [
+        "CW-R",
+        "f"
+      ],
+      "b": null,
+      "tap": null,
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-CWS-E301": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.09,
+      "pts": [
+        [
+          1.9600000000000002,
+          11.45,
+          -11.46
+        ],
+        [
+          1.9600000000000002,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          2.2,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          2.2,
+          9.739999999999998,
+          -11.323000000000002
+        ]
+      ],
+      "a": null,
+      "b": [
+        "E301",
+        "cw_in"
+      ],
+      "tap": "PL-CW-S",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CWR-E301": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 0.91,
+      "pts": [
+        [
+          2.2,
+          10.899999999999999,
+          -11.323000000000002
+        ],
+        [
+          2.2,
+          10.899999999999999,
+          -11.68
+        ],
+        [
+          2.2,
+          11.45,
+          -11.68
+        ]
+      ],
+      "a": [
+        "E301",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CW-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWS-E302": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.09,
+      "pts": [
+        [
+          4.16,
+          11.45,
+          -11.46
+        ],
+        [
+          4.16,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          4.4,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          4.4,
+          9.739999999999998,
+          -11.323000000000002
+        ]
+      ],
+      "a": null,
+      "b": [
+        "E302",
+        "cw_in"
+      ],
+      "tap": "PL-CW-S",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CWR-E302": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 0.91,
+      "pts": [
+        [
+          4.4,
+          10.899999999999999,
+          -11.323000000000002
+        ],
+        [
+          4.4,
+          10.899999999999999,
+          -11.68
+        ],
+        [
+          4.4,
+          11.45,
+          -11.68
+        ]
+      ],
+      "a": [
+        "E302",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CW-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWS-E303": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.09,
+      "pts": [
+        [
+          7.76,
+          11.45,
+          -11.46
+        ],
+        [
+          7.76,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          8.0,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          8.0,
+          9.739999999999998,
+          -11.323000000000002
+        ]
+      ],
+      "a": null,
+      "b": [
+        "E303",
+        "cw_in"
+      ],
+      "tap": "PL-CW-S",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CWR-E303": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 0.91,
+      "pts": [
+        [
+          8.0,
+          10.899999999999999,
+          -11.323000000000002
+        ],
+        [
+          8.0,
+          10.899999999999999,
+          -11.68
+        ],
+        [
+          8.0,
+          11.45,
+          -11.68
+        ]
+      ],
+      "a": [
+        "E303",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CW-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWS-E304": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.09,
+      "pts": [
+        [
+          9.959999999999999,
+          11.45,
+          -11.46
+        ],
+        [
+          9.959999999999999,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          10.2,
+          9.739999999999998,
+          -11.46
+        ],
+        [
+          10.2,
+          9.739999999999998,
+          -11.323000000000002
+        ]
+      ],
+      "a": null,
+      "b": [
+        "E304",
+        "cw_in"
+      ],
+      "tap": "PL-CW-S",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CWR-E304": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 0.91,
+      "pts": [
+        [
+          10.2,
+          10.899999999999999,
+          -11.323000000000002
+        ],
+        [
+          10.2,
+          10.899999999999999,
+          -11.68
+        ],
+        [
+          10.2,
+          11.45,
+          -11.68
+        ]
+      ],
+      "a": [
+        "E304",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CW-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWS-T202": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 3.86,
+      "pts": [
+        [
+          15.74,
+          11.45,
+          -11.46
+        ],
+        [
+          15.74,
+          9.45,
+          -11.46
+        ],
+        [
+          15.98,
+          9.45,
+          -11.46
+        ],
+        [
+          15.98,
+          9.45,
+          -9.843000000000002
+        ]
+      ],
+      "a": null,
+      "b": [
+        "T202",
+        "cw_in"
+      ],
+      "tap": "PL-CW-S",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CWR-T202": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.54,
+      "pts": [
+        [
+          15.98,
+          10.75,
+          -9.843000000000002
+        ],
+        [
+          15.98,
+          10.75,
+          -11.68
+        ],
+        [
+          15.98,
+          11.45,
+          -11.68
+        ]
+      ],
+      "a": [
+        "T202",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CW-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWS-T201": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 3.86,
+      "pts": [
+        [
+          21.14,
+          11.45,
+          -11.46
+        ],
+        [
+          21.14,
+          9.45,
+          -11.46
+        ],
+        [
+          21.38,
+          9.45,
+          -11.46
+        ],
+        [
+          21.38,
+          9.45,
+          -9.843000000000002
+        ]
+      ],
+      "a": null,
+      "b": [
+        "T201",
+        "cw_in"
+      ],
+      "tap": "PL-CW-S",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CWR-T201": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.54,
+      "pts": [
+        [
+          21.38,
+          10.75,
+          -9.843000000000002
+        ],
+        [
+          21.38,
+          10.75,
+          -11.68
+        ],
+        [
+          21.38,
+          11.45,
+          -11.68
+        ]
+      ],
+      "a": [
+        "T201",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CW-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWS-TRAP": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 15.16,
+      "pts": [
+        [
+          13.1,
+          11.45,
+          -11.46
+        ],
+        [
+          13.1,
+          11.45,
+          -2.2
+        ],
+        [
+          19.0,
+          11.45,
+          -2.2
+        ]
+      ],
+      "a": null,
+      "b": null,
+      "tap": "PL-CW-S",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWR-TRAP": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 15.43,
+      "pts": [
+        [
+          13.4,
+          11.45,
+          -11.68
+        ],
+        [
+          13.4,
+          11.45,
+          -1.85
+        ],
+        [
+          19.0,
+          11.45,
+          -1.85
+        ]
+      ],
+      "a": null,
+      "b": null,
+      "tap": "PL-CW-R",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWS-CT301": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.5,
+      "pts": [
+        [
+          13.336999999999998,
+          11.45,
+          -2.2
+        ],
+        [
+          13.336999999999998,
+          9.17,
+          -2.2
+        ],
+        [
+          13.556999999999999,
+          9.17,
+          -2.2
+        ]
+      ],
+      "a": null,
+      "b": [
+        "CT301",
+        "cw_in"
+      ],
+      "tap": "PL-CWS-TRAP",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWR-CT301": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.02,
+      "pts": [
+        [
+          13.556999999999999,
+          10.0,
+          -2.2
+        ],
+        [
+          13.336999999999998,
+          10.0,
+          -2.2
+        ],
+        [
+          13.336999999999998,
+          10.0,
+          -1.85
+        ],
+        [
+          13.336999999999998,
+          11.45,
+          -1.85
+        ]
+      ],
+      "a": [
+        "CT301",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CWR-TRAP",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-CWS-CT302": {
+      "svc": "cw_s",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.5,
+      "pts": [
+        [
+          18.737000000000005,
+          11.45,
+          -2.2
+        ],
+        [
+          18.737000000000005,
+          9.17,
+          -2.2
+        ],
+        [
+          18.957000000000004,
+          9.17,
+          -2.2
+        ]
+      ],
+      "a": null,
+      "b": [
+        "CT302",
+        "cw_in"
+      ],
+      "tap": "PL-CWS-TRAP",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-CWR-CT302": {
+      "svc": "cw_r",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 2.02,
+      "pts": [
+        [
+          18.957000000000004,
+          10.0,
+          -2.2
+        ],
+        [
+          18.737000000000005,
+          10.0,
+          -2.2
+        ],
+        [
+          18.737000000000005,
+          10.0,
+          -1.85
+        ],
+        [
+          18.737000000000005,
+          11.45,
+          -1.85
+        ]
+      ],
+      "a": [
+        "CT302",
+        "cw_out"
+      ],
+      "b": null,
+      "tap": "PL-CWR-TRAP",
+      "elbows": 2,
+      "note": ""
+    },
+    "PL-N2-MAIN": {
+      "svc": "n2",
+      "dn": 40,
+      "insulated": false,
+      "floor": 3,
+      "length": 20.19,
+      "pts": [
+        [
+          0.413,
+          11.88,
+          -11.55
+        ],
+        [
+          20.6,
+          11.88,
+          -11.55
+        ]
+      ],
+      "a": [
+        "N2-IN",
+        "f"
+      ],
+      "b": null,
+      "tap": null,
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-N2-R301": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 5.04,
+      "pts": [
+        [
+          2.4784,
+          11.88,
+          -11.55
+        ],
+        [
+          2.4784,
+          11.88,
+          -9.3892
+        ],
+        [
+          2.4784,
+          9.00532,
+          -9.3892
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R301",
+        "n2_in"
+      ],
+      "tap": "PL-N2-MAIN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-N2-R302": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 5.04,
+      "pts": [
+        [
+          4.6784,
+          11.88,
+          -11.55
+        ],
+        [
+          4.6784,
+          11.88,
+          -9.3892
+        ],
+        [
+          4.6784,
+          9.00532,
+          -9.3892
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R302",
+        "n2_in"
+      ],
+      "tap": "PL-N2-MAIN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-N2-R303": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 4.97,
+      "pts": [
+        [
+          8.3456,
+          11.88,
+          -11.55
+        ],
+        [
+          8.3456,
+          11.88,
+          -9.4228
+        ],
+        [
+          8.3456,
+          9.03388,
+          -9.4228
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R303",
+        "n2_in"
+      ],
+      "tap": "PL-N2-MAIN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-N2-R304": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 4.97,
+      "pts": [
+        [
+          10.545599999999999,
+          11.88,
+          -11.55
+        ],
+        [
+          10.545599999999999,
+          11.88,
+          -9.4228
+        ],
+        [
+          10.545599999999999,
+          9.03388,
+          -9.4228
+        ]
+      ],
+      "a": null,
+      "b": [
+        "R304",
+        "n2_in"
+      ],
+      "tap": "PL-N2-MAIN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-N2-T202": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 4.88,
+      "pts": [
+        [
+          14.293000000000001,
+          11.88,
+          -11.55
+        ],
+        [
+          14.293000000000001,
+          11.88,
+          -9.4
+        ],
+        [
+          14.293000000000001,
+          9.15,
+          -9.4
+        ]
+      ],
+      "a": null,
+      "b": [
+        "T202",
+        "n2_in"
+      ],
+      "tap": "PL-N2-MAIN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-N2-T201": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 4.88,
+      "pts": [
+        [
+          19.693,
+          11.88,
+          -11.55
+        ],
+        [
+          19.693,
+          11.88,
+          -9.4
+        ],
+        [
+          19.693,
+          9.15,
+          -9.4
+        ]
+      ],
+      "a": null,
+      "b": [
+        "T201",
+        "n2_in"
+      ],
+      "tap": "PL-N2-MAIN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-N2-SOUTH": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 12.3,
+      "pts": [
+        [
+          5.45,
+          11.88,
+          -11.55
+        ],
+        [
+          5.45,
+          11.88,
+          -2.2
+        ],
+        [
+          8.4,
+          11.88,
+          -2.2
+        ]
+      ],
+      "a": null,
+      "b": null,
+      "tap": "PL-N2-MAIN",
+      "elbows": 1,
+      "note": ""
+    },
+    "PL-N2-V311A": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 0.36,
+      "pts": [
+        [
+          4.58,
+          11.88,
+          -2.2
+        ],
+        [
+          4.58,
+          11.5245,
+          -2.2
+        ]
+      ],
+      "a": null,
+      "b": [
+        "V311A",
+        "top_gas"
+      ],
+      "tap": "PL-N2-SOUTH",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-N2-V311B": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 3,
+      "length": 0.36,
+      "pts": [
+        [
+          8.18,
+          11.88,
+          -2.2
+        ],
+        [
+          8.18,
+          11.5245,
+          -2.2
+        ]
+      ],
+      "a": null,
+      "b": [
+        "V311B",
+        "top_gas"
+      ],
+      "tap": "PL-N2-SOUTH",
+      "elbows": 0,
+      "note": ""
+    },
+    "PL-N2-1F": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 1,
+      "length": 14.7,
+      "pts": [
+        [
+          5.45,
+          11.88,
+          -2.2
+        ],
+        [
+          5.45,
+          2.65,
+          -2.2
+        ],
+        [
+          5.45,
+          2.65,
+          -2.45
+        ],
+        [
+          9.6,
+          2.65,
+          -2.45
+        ],
+        [
+          9.6,
+          2.65,
+          -2.128
+        ],
+        [
+          9.6,
+          1.9040000000000001,
+          -2.128
+        ]
+      ],
+      "a": null,
+      "b": [
+        "V203",
+        "top_gas"
+      ],
+      "tap": "PL-N2-SOUTH",
+      "elbows": 4,
+      "note": ""
+    },
+    "PL-N2-T101": {
+      "svc": "n2",
+      "dn": 25,
+      "insulated": false,
+      "floor": 1,
+      "length": 1.07,
+      "pts": [
+        [
+          7.6,
+          2.65,
+          -2.45
+        ],
+        [
+          7.6,
+          2.65,
+          -2.128
+        ],
+        [
+          7.6,
+          1.9040000000000001,
+          -2.128
+        ]
+      ],
+      "a": null,
+      "b": [
+        "T101",
+        "top_gas"
+      ],
+      "tap": "PL-N2-1F",
+      "elbows": 1,
+      "note": ""
+    }
+  },
+  "devices": [
+    {
+      "tag": "V-SLR01",
+      "kind": "gate",
+      "line": "PL-SLR01",
+      "dn": 80,
+      "floor": 2,
+      "pos": [
+        2.2,
+        6.0649999999999995,
+        -9.25
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.865,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "V-SLR02",
+      "kind": "gate",
+      "line": "PL-SLR02",
+      "dn": 80,
+      "floor": 2,
+      "pos": [
+        4.4,
+        6.0649999999999995,
+        -9.25
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.865,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "V-SLR03",
+      "kind": "gate",
+      "line": "PL-SLR03",
+      "dn": 80,
+      "floor": 2,
+      "pos": [
+        8.0,
+        6.0649999999999995,
+        -9.25
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.865,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "V-SLR04",
+      "kind": "gate",
+      "line": "PL-SLR04",
+      "dn": 80,
+      "floor": 2,
+      "pos": [
+        10.2,
+        6.0649999999999995,
+        -9.25
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.865,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "V-CND1",
+      "kind": "ball",
+      "line": "PL-CND-HDR",
+      "dn": 40,
+      "floor": 2,
+      "pos": [
+        12.999500000000001,
+        6.045375,
+        -10.6
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.845,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "FI-201",
+      "kind": "rota",
+      "line": "PL-T202-FD",
+      "dn": 40,
+      "floor": 2,
+      "pos": [
+        12.8,
+        5.38761,
+        -9.4
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.188,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "inspection_only"
+    },
+    {
+      "tag": "V-T202F",
+      "kind": "ball",
+      "line": "PL-T202-FD",
+      "dn": 40,
+      "floor": 2,
+      "pos": [
+        13.242195,
+        5.6,
+        -9.4
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.4,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-DRY1",
+      "kind": "ball",
+      "line": "PL-DRY-HDR",
+      "dn": 40,
+      "floor": 2,
+      "pos": [
+        5.3104,
+        4.9,
+        -8.825
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 0.7,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-DRY2",
+      "kind": "ball",
+      "line": "PL-DRY202",
+      "dn": 40,
+      "floor": 2,
+      "pos": [
+        11.1104,
+        4.9,
+        -8.825
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 0.7,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "FI-CRU1",
+      "kind": "rota",
+      "line": "PL-CRU02",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        16.509999999999998,
+        1.35,
+        -8.6
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.35,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "inspection_only"
+    },
+    {
+      "tag": "CV-CRU1",
+      "kind": "check",
+      "line": "PL-CRU02",
+      "dn": 40,
+      "floor": 2,
+      "pos": [
+        17.311272999999996,
+        5.6,
+        -9.4
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.4,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "inspection_only"
+    },
+    {
+      "tag": "V-CRU1",
+      "kind": "ball",
+      "line": "PL-CRU02",
+      "dn": 40,
+      "floor": 2,
+      "pos": [
+        18.3317092,
+        5.6,
+        -9.4
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.4,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-SLV0",
+      "kind": "ball",
+      "line": "PL-SLV00",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        5.579844,
+        1.35,
+        -0.413
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.35,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "CV-SLV1",
+      "kind": "check",
+      "line": "PL-SLV02",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        7.6,
+        1.02,
+        -3.2957609999999997
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.02,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "inspection_only"
+    },
+    {
+      "tag": "FI-SLV1",
+      "kind": "rota",
+      "line": "PL-SLV02",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        7.6,
+        1.62,
+        -3.05
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.62,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "inspection_only"
+    },
+    {
+      "tag": "V-SLV2",
+      "kind": "ball",
+      "line": "PL-SLV02",
+      "dn": 40,
+      "floor": 3,
+      "pos": [
+        7.6,
+        9.6,
+        -3.05
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 1.4,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-SLV-01",
+      "kind": "ball",
+      "line": "PL-SLV-R301",
+      "dn": 40,
+      "floor": 3,
+      "pos": [
+        1.9216000000000002,
+        9.649999999999999,
+        -9.366
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 1.45,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "V-SLV-02",
+      "kind": "ball",
+      "line": "PL-SLV-R302",
+      "dn": 40,
+      "floor": 3,
+      "pos": [
+        4.121600000000001,
+        9.649999999999999,
+        -9.366
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 1.45,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "V-SLV-03",
+      "kind": "ball",
+      "line": "PL-SLV-R303",
+      "dn": 40,
+      "floor": 3,
+      "pos": [
+        7.6544,
+        9.649999999999999,
+        -9.394
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 1.45,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-SLV-04",
+      "kind": "ball",
+      "line": "PL-SLV-R304",
+      "dn": 40,
+      "floor": 3,
+      "pos": [
+        9.8544,
+        9.649999999999999,
+        -9.394
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 1.45,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "CV-REC",
+      "kind": "check",
+      "line": "PL-SLV-REC",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        6.35,
+        3.55,
+        -1.7165
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 3.55,
+        "d_edge": 0.0,
+        "ideal_ok": false,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "inspection_only"
+    },
+    {
+      "tag": "V-REC",
+      "kind": "ball",
+      "line": "PL-SLV-REC",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        6.35,
+        1.55,
+        -0.413
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.55,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-PRD1",
+      "kind": "ball",
+      "line": "PL-PRD01",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        9.372,
+        2.35,
+        -1.9
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 2.35,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "V-PRD2",
+      "kind": "ball",
+      "line": "PL-PRD02",
+      "dn": 40,
+      "floor": 1,
+      "pos": [
+        10.5786704,
+        1.18,
+        -3.2
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.18,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-SMP1",
+      "kind": "ball",
+      "line": "PL-SMP01",
+      "dn": 25,
+      "floor": 1,
+      "pos": [
+        10.2,
+        1.18,
+        -3.49995
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.18,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VAC-R",
+      "kind": "gate",
+      "line": "PL-VAC-R",
+      "dn": 80,
+      "floor": 3,
+      "pos": [
+        14.2,
+        10.5,
+        -3.1210000000000004
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 2.3,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "V-VAC-D201",
+      "kind": "gate",
+      "line": "PL-VAC-D201",
+      "dn": 80,
+      "floor": 3,
+      "pos": [
+        3.3,
+        9.649999999999999,
+        -10.14929
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 1.45,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "V-VAC-D202",
+      "kind": "gate",
+      "line": "PL-VAC-D202",
+      "dn": 80,
+      "floor": 3,
+      "pos": [
+        9.1,
+        9.649999999999999,
+        -10.14929
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 1.45,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "V-VAC-T",
+      "kind": "gate",
+      "line": "PL-VAC-T",
+      "dn": 80,
+      "floor": 3,
+      "pos": [
+        19.6,
+        10.5,
+        -3.1210000000000004
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 2.3,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "CV-TG1",
+      "kind": "check",
+      "line": "PL-TG-MAN",
+      "dn": 100,
+      "floor": 1,
+      "pos": [
+        22.5539,
+        3.15,
+        -2.05
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 3.15,
+        "d_edge": 0.0,
+        "ideal_ok": false,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "inspection_only"
+    },
+    {
+      "tag": "V-VP01",
+      "kind": "ball",
+      "line": "PL-VPS01",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        13.74,
+        1.5,
+        -3.55
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP02",
+      "kind": "ball",
+      "line": "PL-VPS02",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        15.74,
+        1.5,
+        -3.55
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP03",
+      "kind": "ball",
+      "line": "PL-VPS03",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        17.740000000000002,
+        1.5,
+        -3.55
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP04",
+      "kind": "ball",
+      "line": "PL-VPS04",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        19.740000000000002,
+        1.5,
+        -3.55
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP05",
+      "kind": "ball",
+      "line": "PL-VPS05",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        21.740000000000002,
+        1.5,
+        -3.55
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP06",
+      "kind": "ball",
+      "line": "PL-VPS06",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        14.1,
+        1.5,
+        -1.8149999999999997
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP07",
+      "kind": "ball",
+      "line": "PL-VPS07",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        16.1,
+        1.5,
+        -1.8149999999999997
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP08",
+      "kind": "ball",
+      "line": "PL-VPS08",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        18.1,
+        1.5,
+        -1.8149999999999997
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP09",
+      "kind": "ball",
+      "line": "PL-VPS09",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        20.1,
+        1.5,
+        -1.8149999999999997
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "V-VP10",
+      "kind": "ball",
+      "line": "PL-VPS10",
+      "dn": 50,
+      "floor": 1,
+      "pos": [
+        22.1,
+        1.5,
+        -1.8149999999999997
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 1.5,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "TV-R301",
+      "kind": "control",
+      "line": "PL-HS-R301",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        1.9600000000000002,
+        5.5,
+        -11.119504999999998
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.3,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "TV-R302",
+      "kind": "control",
+      "line": "PL-HS-R302",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        4.16,
+        5.5,
+        -11.119504999999998
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.3,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "TV-R303",
+      "kind": "control",
+      "line": "PL-HS-R303",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        7.76,
+        5.5,
+        -11.119504999999998
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.3,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "TV-R304",
+      "kind": "control",
+      "line": "PL-HS-R304",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        9.959999999999999,
+        5.5,
+        -11.119504999999998
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.3,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "TV-D201",
+      "kind": "control",
+      "line": "PL-HS-D201",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        2.75,
+        4.9,
+        -10.692252499999999
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 0.7,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "TV-D202",
+      "kind": "control",
+      "line": "PL-HS-D202",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        8.549999999999999,
+        4.9,
+        -10.692252499999999
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 0.7,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "TV-T202",
+      "kind": "control",
+      "line": "PL-HS-T202",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        14.540000000000001,
+        5.35,
+        -10.9247525
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.15,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": true
+      },
+      "access": "direct_floor_verified"
+    },
+    {
+      "tag": "TV-T201",
+      "kind": "control",
+      "line": "PL-HS-T201",
+      "dn": 50,
+      "floor": 2,
+      "pos": [
+        19.939999999999998,
+        5.35,
+        -10.9247525
+      ],
+      "operator_aid": null,
+      "ergo": {
+        "surface": "FLOOR_2F",
+        "surface_name": "2F Concrete Slab (EL +4.20 m)",
+        "h_rel": 1.15,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "rear_access_unverified"
+    },
+    {
+      "tag": "V-N2M",
+      "kind": "ball",
+      "line": "PL-N2-MAIN",
+      "dn": 40,
+      "floor": 3,
+      "pos": [
+        2.02796,
+        11.88,
+        -11.55
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_3F",
+        "surface_name": "3F Concrete Slab (EL +8.20 m)",
+        "h_rel": 3.68,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    },
+    {
+      "tag": "V-N2-1F",
+      "kind": "ball",
+      "line": "PL-N2-1F",
+      "dn": 25,
+      "floor": 1,
+      "pos": [
+        5.45,
+        2.8401000000000014,
+        -2.2
+      ],
+      "operator_aid": "chainwheel",
+      "ergo": {
+        "surface": "FLOOR_1F",
+        "surface_name": "1F Concrete Slab (EL +0.00 m)",
+        "h_rel": 2.84,
+        "d_edge": 0.0,
+        "ideal_ok": true,
+        "humanoid_stand_pose_verified": false
+      },
+      "access": "chainwheel"
+    }
+  ],
+  "services": {
+    "slurry": {
+      "name": "Solid-Bearing Process Slurry (DN80 Gravity Insulated)",
+      "color": [
+        0.1,
+        0.42,
+        0.86
+      ],
+      "insulated": true
+    },
+    "vapor": {
+      "name": "Overhead Vapor Lines (DN100 Insulated)",
+      "color": [
+        0.3,
+        0.62,
+        0.96
+      ],
+      "insulated": true
+    },
+    "proc": {
+      "name": "Process Condensate & Crude Distillate (DN40)",
+      "color": [
+        0.14,
+        0.52,
+        0.92
+      ],
+      "insulated": false
+    },
+    "solv": {
+      "name": "High-Boiling Solvent Feed & Recovery (DN40)",
+      "color": [
+        0.88,
+        0.58,
+        0.14
+      ],
+      "insulated": false
+    },
+    "prod": {
+      "name": "Purified Product Lines (DN40)",
+      "color": [
+        0.08,
+        0.74,
+        0.56
+      ],
+      "insulated": false
+    },
+    "vac": {
+      "name": "High-Vacuum Manifold & Headers (DN50-DN150)",
+      "color": [
+        0.38,
+        0.46,
+        0.95
+      ],
+      "insulated": false
+    },
+    "hto_s": {
+      "name": "Thermal Oil Supply (210 C, DN50-DN80 Insulated)",
+      "color": [
+        0.92,
+        0.38,
+        0.12
+      ],
+      "insulated": true
+    },
+    "hto_r": {
+      "name": "Thermal Oil Return (210 C, DN50-DN80 Insulated)",
+      "color": [
+        0.74,
+        0.26,
+        0.1
+      ],
+      "insulated": true
+    },
+    "cw_s": {
+      "name": "Cooling Water Supply (DN40-DN80)",
+      "color": [
+        0.12,
+        0.7,
+        0.92
+      ],
+      "insulated": false
+    },
+    "cw_r": {
+      "name": "Cooling Water Return (DN40-DN80)",
+      "color": [
+        0.06,
+        0.48,
+        0.76
+      ],
+      "insulated": false
+    },
+    "n2": {
+      "name": "Nitrogen Blanketing (DN25-DN40)",
+      "color": [
+        0.94,
+        0.78,
+        0.12
+      ],
+      "insulated": false
+    },
+    "tg": {
+      "name": "Vacuum Off-Gas Exhaust (DN40-DN100)",
+      "color": [
+        0.56,
+        0.64,
+        0.76
+      ],
+      "insulated": false
+    }
+  },
+  "device_notes": {
+    "V-SLR01": "R301 Bottom Gravity Slurry Discharge Gate Valve -> D201 (2F +1.86 m, Chainwheel-Operated)",
+    "V-SLR02": "R302 Bottom Gravity Slurry Discharge Gate Valve -> D201 (2F +1.86 m, Chainwheel-Operated)",
+    "V-SLR03": "R303 Bottom Gravity Slurry Discharge Gate Valve -> D202 (2F +1.86 m, Chainwheel-Operated)",
+    "V-SLR04": "R304 Bottom Gravity Slurry Discharge Gate Valve -> D202 (2F +1.86 m, Chainwheel-Operated)",
+    "V-CND1": "Overhead Condensate Header Isolation Ball Valve to V201 (2F +1.85 m)",
+    "FI-201": "Solvent Recovery Feed Rotameter to T202 (2F Eye-Level +1.19 m)",
+    "V-T202F": "T202 Solvent Recovery Column Feed Isolation Ball Valve (2F +1.40 m)",
+    "V-DRY1": "D201 Vacuum Dryer Distillate Isolation Ball Valve (2F +0.70 m)",
+    "V-DRY2": "D202 Vacuum Dryer Distillate Isolation Ball Valve (2F +0.70 m)",
+    "FI-CRU1": "Crude Distillate Feed Rotameter to T201 (1F Eye-Level +1.35 m)",
+    "CV-CRU1": "P201 Discharge Lift Check Valve",
+    "V-CRU1": "T201 Product Distillation Feed Isolation Ball Valve (2F +1.40 m)",
+    "V-SLV0": "Fresh Solvent Makeup Isolation Ball Valve (1F +1.35 m)",
+    "CV-SLV1": "P101 Solvent Pump Discharge Lift Check Valve",
+    "FI-SLV1": "Solvent Transfer Rotameter (1F Eye-Level +1.62 m)",
+    "V-SLV2": "3F Elevated Head Tanks V311A/B Feed Header Isolation Valve (3F +1.40 m)",
+    "V-SLV-01": "R301 Gravity Solvent Charging Ball Valve (3F +1.45 m)",
+    "V-SLV-02": "R302 Gravity Solvent Charging Ball Valve (3F +1.45 m)",
+    "V-SLV-03": "R303 Gravity Solvent Charging Ball Valve (3F +1.45 m)",
+    "V-SLV-04": "R304 Gravity Solvent Charging Ball Valve (3F +1.45 m)",
+    "CV-REC": "T202 Recovered Solvent Recycle Check Valve",
+    "V-REC": "Recovered Solvent Recycle Isolation Ball Valve (1F +1.55 m)",
+    "V-PRD1": "Purified Product Inlet Isolation Valve to V203 (1F +2.35 m, Chainwheel-Operated)",
+    "V-PRD2": "Purified Product Export Isolation Ball Valve (1F +1.18 m)",
+    "V-SMP1": "Product Vertical Sampling Station Isolation Valve (1F +1.18 m)",
+    "V-VAC-R": "Reaction & Drying High-Vacuum Main Gate Valve DN80 (3F +2.30 m, Chainwheel-Operated)",
+    "V-VAC-D201": "D201 Vacuum Rake Dryer Isolation Gate Valve DN80 (3F +1.45 m)",
+    "V-VAC-D202": "D202 Vacuum Rake Dryer Isolation Gate Valve DN80 (3F +1.45 m)",
+    "V-VAC-T": "Dual-Column Distillation High-Vacuum Main Gate Valve DN80 (3F +2.30 m, Chainwheel-Operated)",
+    "CV-TG1": "Vacuum Off-Gas Exhaust Header Non-Return Check Valve DN100",
+    "V-VP01": "VP101 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP02": "VP102 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP03": "VP103 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP04": "VP104 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP05": "VP105 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP06": "VP106 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP07": "VP107 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP08": "VP108 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP09": "VP109 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "V-VP10": "VP110 Suction Isolation Ball Valve DN50 (1F +1.50 m)",
+    "TV-R301": "R301 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)",
+    "TV-R302": "R302 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)",
+    "TV-R303": "R303 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)",
+    "TV-R304": "R304 Jacket Thermal Oil Pneumatic Control Valve (2F +1.30 m)",
+    "TV-D201": "D201 Jacket Thermal Oil Pneumatic Control Valve (2F +0.70 m)",
+    "TV-D202": "D202 Jacket Thermal Oil Pneumatic Control Valve (2F +0.70 m)",
+    "TV-T202": "T202 Jacket Thermal Oil Pneumatic Control Valve (2F +1.15 m)",
+    "TV-T201": "T201 Jacket Thermal Oil Pneumatic Control Valve (2F +1.15 m)",
+    "V-N2M": "Nitrogen Blanketing Main Isolation Ball Valve DN40 (3F +3.68 m, Chainwheel-Operated)",
+    "V-N2-1F": "1F Buffer Tanks Nitrogen Blanketing Header Valve (1F +2.84 m, Chainwheel-Operated)"
+  },
+  "room": {
+    "x": [
+      0.0,
+      24.0
+    ],
+    "y": [
+      0.0,
+      12.0
+    ],
+    "h": 12.6
+  },
+  "rules_report": {
+    "version": "0.3.1-3Story",
+    "score": 100.0,
+    "hard_passed": 14,
+    "hard_total": 14,
+    "soft_passed": 1,
+    "soft_total": 1,
+    "checks": [
+      {
+        "code": "PHYS-01",
+        "title": "Gravity-Only Solid-Bearing Slurry Discharge (>= DN80, Zero Uphill)",
+        "level": "hard",
+        "src": "Process Physics",
+        "passed": true,
+        "summary": "4/4 insulated DN80 3F reactor -> 2F vacuum rake dryer slurry chutes drop purely by gravity",
+        "violations": []
+      },
+      {
+        "code": "PHYS-01b",
+        "title": "Elevated Solvent Head Tanks Pure Gravity Feed to Reactors",
+        "level": "hard",
+        "src": "Process Physics",
+        "passed": true,
+        "summary": "Elevated 3F head tanks V311A/B gravity-feed R301-R304 strictly downward with zero uphill legs",
+        "violations": []
+      },
+      {
+        "code": "PHYS-02",
+        "title": "Close-Coupled Reactor Vapor -> Condenser -> Gravity Receiver Units",
+        "level": "hard",
+        "src": "Process Layout",
+        "passed": true,
+        "summary": "4/4 reactor-condenser-receiver sub-trains connected via short DN100 insulated vapor goosenecks",
+        "violations": []
+      },
+      {
+        "code": "PHYS-03",
+        "title": "High-Vacuum System (DN80-DN150 Mains, Dual Cold Traps, Buffer & 10 Pumps)",
+        "level": "hard",
+        "src": "Vacuum Engineering",
+        "passed": true,
+        "summary": "Dual cold traps CT301/CT302 + surge buffer V403 + 10/10 oil-free vacuum pumps connected in staggered parallel",
+        "violations": []
+      },
+      {
+        "code": "PHYS-04",
+        "title": "210 C Thermal Cladding, Thermal Oil & Cooling Water Closed Loops",
+        "level": "hard",
+        "src": "HG/T 20546 / Thermal Spec",
+        "passed": true,
+        "summary": "8/8 heated vessels insulated with dual HTO loops + 8/8 condensers & cold traps connected to CW loops",
+        "violations": []
+      },
+      {
+        "code": "PORT-01",
+        "title": "Zero Open Unconnected Equipment Flanges",
+        "level": "hard",
+        "src": "Piping Integrity",
+        "passed": true,
+        "summary": "All 141/141 equipment flanged nozzles closed (0 open flanges)",
+        "violations": []
+      },
+      {
+        "code": "PIPE-07",
+        "title": "Zero 3D Collisions (Piping vs Columns, Beams, Rooms, Stairs & Equipment)",
+        "level": "hard",
+        "src": "HG/T 20549 PIPE-07",
+        "passed": true,
+        "summary": "0 clashes with columns, floor beams, MCC/control rooms, staircases, safety showers or equipment across all 3 floors",
+        "violations": []
+      },
+      {
+        "code": "PIPE-06",
+        "title": "Pipe-to-Pipe Outer Clearance >= 25 mm (Including Cladding)",
+        "level": "hard",
+        "src": "HG/T 20549 / RV PG-14",
+        "passed": true,
+        "summary": "All 117 pipelines collision-free (min outer surface clearance 33 mm)",
+        "violations": []
+      },
+      {
+        "code": "PIPE-02/15",
+        "title": "Orthogonal Multi-Story Piping & ASME R=1.5D 90-deg Elbows",
+        "level": "hard",
+        "src": "HG/T 20549 / RV PG-17",
+        "passed": true,
+        "summary": "117 orthogonal pipelines with 185 compliant R=1.5D long-radius elbows",
+        "violations": []
+      },
+      {
+        "code": "VLV-01/02",
+        "title": "Ergonomic Valve Reach (0.65-1.85 m Above Floor or Chainwheel)",
+        "level": "hard",
+        "src": "HG/T 20549 VLV-01/02",
+        "passed": true,
+        "summary": "All 50 inline valves & instruments within reachable height or equipped with chainwheels",
+        "violations": []
+      },
+      {
+        "code": "INS-06",
+        "title": "Vertical Upflow Rotameters at Eye Level (1.1-1.7 m, >=300 mm Straight)",
+        "level": "hard",
+        "src": "HG/T 20549 INS-06",
+        "passed": true,
+        "summary": "3/3 vertical upflow rotameters at eye level with >= 300 mm upstream straight run",
+        "violations": []
+      },
+      {
+        "code": "HDR-01",
+        "title": "Central 4.0 m Walkway Headroom >= 2.20 m on All 3 Floors",
+        "level": "hard",
+        "src": "HG/T 20546 HDR-01",
+        "passed": true,
+        "summary": "Clear >= 2.20 m overhead headroom verified across 1F, 2F, and 3F central aisles",
+        "violations": []
+      },
+      {
+        "code": "ACC-05",
+        "title": "3F Reactor Manways & Solid Feeder Hoppers <= 1.0 m Above Deck",
+        "level": "hard",
+        "src": "HG/T 20546.5 ACC-05",
+        "passed": true,
+        "summary": "6/6 charging points on 3F solid slab verified at <= 0.89 m ergonomic height",
+        "violations": []
+      },
+      {
+        "code": "VLV-08/17",
+        "title": "No Downward Valve Stems & Horizontal Check Valve Orientation",
+        "level": "hard",
+        "src": "HG/T 20549 / SH12",
+        "passed": true,
+        "summary": "50/50 valve stems and check-valve orientations compliant",
+        "violations": []
+      },
+      {
+        "code": "SUP-V3",
+        "title": "Floor Penetration Sleeves (100 mm Curb), Beam Trapezes & Wall Brackets",
+        "level": "soft",
+        "src": "Multi-Story Pipe Support",
+        "passed": true,
+        "summary": "17 sealed floor penetration sleeves, 17 shared beam trapeze hangers, and 18 wall cantilever brackets",
+        "violations": []
+      }
+    ]
+  },
+  "floors": [
+    {
+      "level": 1,
+      "name": "1F Ground Floor (Vacuum Station & Buffer Tanks)",
+      "elevation_m": 0.0
+    },
+    {
+      "level": 2,
+      "name": "2F Process Deck (Vacuum Rake Dryers & Distillation Kettles)",
+      "elevation_m": 4.2
+    },
+    {
+      "level": 3,
+      "name": "3F Reactor Deck (Batch Reactors, Condensers & Cold Traps)",
+      "elevation_m": 8.2
+    }
+  ],
+  "stats": {
+    "floors": 3,
+    "equipment": 42,
+    "gantries": 0,
+    "lines": 117,
+    "valves": 47,
+    "rotameters": 3,
+    "elbows": 185,
+    "length_m": 593.3,
+    "tris": 565640,
+    "rules_score": 100.0,
+    "operable_valves_direct": 34,
+    "operable_valves_chainwheel": 9,
+    "humanoid_verified_valves": 23,
+    "rear_access_valves": 11,
+    "inspection_only_instruments": 7,
+    "physics_colliders": 956
+  },
+  "navigation": {
+    "coordinate_system": "Isaac Sim Z-up meters",
+    "central_walkway": {
+      "y_range_m": [
+        4.4,
+        7.6
+      ],
+      "headroom_min_m": 2.2,
+      "per_floor": {
+        "1F": {
+          "min_clear_width_m": 3.25,
+          "blocked_x_ranges_m": []
+        },
+        "2F": {
+          "min_clear_width_m": 3.25,
+          "blocked_x_ranges_m": [
+            [
+              12.38,
+              14.83
+            ]
+          ]
+        },
+        "3F": {
+          "min_clear_width_m": 3.25,
+          "blocked_x_ranges_m": [
+            [
+              12.38,
+              14.83
+            ]
+          ]
+        }
+      },
+      "note": "1F central walkway is continuous. On 2F and 3F the railed central equipment hoistway (x 12.40-14.80 m) interrupts the walkway; robots must bypass through the south bay."
+    },
+    "floor_openings": [
+      {
+        "floor": 2,
+        "kind": "hoistway",
+        "rect_xy_m": [
+          12.4,
+          4.6,
+          14.8,
+          7.2
+        ],
+        "railed": true,
+        "elevation_m": 4.2
+      },
+      {
+        "floor": 2,
+        "kind": "stair",
+        "rect_xy_m": [
+          21.7,
+          4.25,
+          23.75,
+          7.75
+        ],
+        "railed": true,
+        "elevation_m": 4.2
+      },
+      {
+        "floor": 2,
+        "kind": "chute1",
+        "rect_xy_m": [
+          2.95,
+          8.9,
+          3.65,
+          9.6
+        ],
+        "railed": false,
+        "elevation_m": 4.2
+      },
+      {
+        "floor": 2,
+        "kind": "chute2",
+        "rect_xy_m": [
+          8.75,
+          8.9,
+          9.45,
+          9.6
+        ],
+        "railed": false,
+        "elevation_m": 4.2
+      },
+      {
+        "floor": 3,
+        "kind": "R301",
+        "rect_xy_m": [
+          1.52,
+          8.57,
+          2.88,
+          9.93
+        ],
+        "railed": false,
+        "elevation_m": 8.2
+      },
+      {
+        "floor": 3,
+        "kind": "R302",
+        "rect_xy_m": [
+          3.72,
+          8.57,
+          5.08,
+          9.93
+        ],
+        "railed": false,
+        "elevation_m": 8.2
+      },
+      {
+        "floor": 3,
+        "kind": "R303",
+        "rect_xy_m": [
+          7.18,
+          8.43,
+          8.82,
+          10.07
+        ],
+        "railed": false,
+        "elevation_m": 8.2
+      },
+      {
+        "floor": 3,
+        "kind": "R304",
+        "rect_xy_m": [
+          9.38,
+          8.43,
+          11.02,
+          10.07
+        ],
+        "railed": false,
+        "elevation_m": 8.2
+      },
+      {
+        "floor": 3,
+        "kind": "T202",
+        "rect_xy_m": [
+          14.45,
+          9.05,
+          15.15,
+          9.75
+        ],
+        "railed": false,
+        "elevation_m": 8.2
+      },
+      {
+        "floor": 3,
+        "kind": "T201",
+        "rect_xy_m": [
+          19.85,
+          9.05,
+          20.55,
+          9.75
+        ],
+        "railed": false,
+        "elevation_m": 8.2
+      },
+      {
+        "floor": 3,
+        "kind": "hoistway",
+        "rect_xy_m": [
+          12.4,
+          4.6,
+          14.8,
+          7.2
+        ],
+        "railed": true,
+        "elevation_m": 8.2
+      },
+      {
+        "floor": 3,
+        "kind": "stair",
+        "rect_xy_m": [
+          21.7,
+          4.25,
+          23.75,
+          7.75
+        ],
+        "railed": true,
+        "elevation_m": 8.2
+      }
+    ],
+    "staircase": {
+      "footprint_xy_m": [
+        21.75,
+        4.3,
+        23.7,
+        7.7
+      ],
+      "type": "dog-leg, 2 flights per storey",
+      "flight_width_m": 1.58,
+      "entry_points": {
+        "1F": {
+          "up": [
+            21.3,
+            5.15
+          ]
+        },
+        "2F": {
+          "arrive": [
+            21.3,
+            6.85
+          ],
+          "up": [
+            21.3,
+            5.15
+          ]
+        },
+        "3F": {
+          "arrive": [
+            21.3,
+            6.85
+          ]
+        }
+      },
+      "note": "Lower flight starts at the west edge (south half) and rises east to a landing; upper flight rises west and arrives at the west edge (north half) on the next floor's central walkway."
+    },
+    "default_spawn_zup_m": [
+      18.5,
+      6.0,
+      0.0
+    ]
+  },
+  "scene_id": "002_multistory_batch_distillation_plant",
+  "scene_title": "Three-Story Batch Reaction, Vacuum Drying & Dual-Column Distillation Workshop"
+}

@@ -13,7 +13,9 @@ training/
 ├── README.md
 ├── configs/
 │   ├── 001_inspection_waypoints.json      # 10 verified collision-free patrol waypoints (clr >= 0.49 m)
-│   └── 001_humanoid_valve_tasks.json      # 17 floor-accessible manual ball valves + verified standing poses
+│   ├── 001_humanoid_valve_tasks.json      # 17 floor-accessible manual ball valves + verified standing poses
+│   ├── 002_inspection_waypoints.json      # 24 multi-floor (1F->2F->3F) patrol waypoints, stair transitions (geometry-verified)
+│   └── 002_humanoid_valve_tasks.json      # 23 floor-operable ball/gate/control valves + standing poses (geometry-verified)
 ├── go2_inspection/
 │   ├── chemscape_go2_env_cfg.py           # Isaac Lab ManagerBasedRLEnvCfg (Unitree Go2 + RayCaster LiDAR)
 │   └── train_go2_inspection.py            # Preview, rsl_rl PPO parallel training, and checkpoint playback
@@ -95,3 +97,20 @@ All 17 ground-accessible manual ball valves in `001_resin_purification_pilot` ha
 ```
 
 Once assembled, export the saved stage (`plant_humanoid_VT007.usd`) directly into your Isaac Lab humanoid manipulation environment or collect teleoperation / IK demonstrations into **LeRobot** format for ACT / Diffusion Policy / VLA fine-tuning.
+
+---
+
+## Scene 002 (Three-Story Plant): Geometry-Verified Configs
+
+Scene `002_multistory_batch_distillation_plant` ships two task configs generated from a per-floor occupancy-grid analysis. That analysis covers equipment, pipes, valves, columns, rooms, safety showers and floor openings in the `0–1.9 m` body band above each slab.
+
+- `configs/002_inspection_waypoints.json`: `24` patrol waypoints on 1F, 2F and 3F (Z includes the floor elevation), with `stair_transitions` pairs for the dog-leg staircase. Every waypoint has `min_clearance_m` and is connected to the stair arrival point for a `0.35 m` body radius. On 2F/3F the route bypasses the railed central hoistway through the south bay.
+- `configs/002_humanoid_valve_tasks.json`: `23` standing poses (position + yaw facing the valve) for every ball / gate / control valve that can be operated from the floor. Chainwheel valves (`9`) are listed separately. `11` rear-access valves are excluded because no collision-free pose connects to the walkways.
+
+```bash
+# Humanoid valve task in Scene 002 (stand height follows the valve's floor: 1F / 2F / 3F)
+~/.local/share/ov/pkg/isaac-sim-*/python.sh training/humanoid_valves/mount_rusty_valves.py \
+    --scene 002_multistory_batch_distillation_plant --spawn-g1
+```
+
+> **Status:** Geometry-verified only. The Go2 PPO trainer and pretrained checkpoint currently target Scene 001; multi-floor RL training (including stair traversal) on Scene 002 has not been run yet.

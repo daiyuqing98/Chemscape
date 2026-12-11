@@ -13,19 +13,20 @@ This script bridges Chemscape workshops with articulated valve manipulation (e.g
 Usage (Isaac Sim Python on Linux/Windows RTX):
     ~/.local/share/ov/pkg/isaac-sim-*/python.sh training/humanoid_valves/mount_rusty_valves.py \
         --target-valve V-T007 --spawn-g1
+    ~/.local/share/ov/pkg/isaac-sim-*/python.sh training/humanoid_valves/mount_rusty_valves.py \
+        --scene 002_multistory_batch_distillation_plant --spawn-g1
 """
 import argparse
 import json
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_USD = REPO_ROOT / "downloads" / "scenes" / "001_resin_purification_pilot" / "plant_isaac.usd"
-TASKS_JSON = REPO_ROOT / "training" / "configs" / "001_humanoid_valve_tasks.json"
-
 parser = argparse.ArgumentParser(description="Mount articulated valves & spawn Unitree G1 in Chemscape")
-parser.add_argument("--usd", type=str, default=str(DEFAULT_USD), help="Path to plant_isaac.usd")
-parser.add_argument("--target-valve", type=str, default="V-T007", help="Valve tag from 001_humanoid_valve_tasks.json")
-parser.add_argument("--all-tier1", action="store_true", help="Mount articulated valves on all 6 Tier-1 floor valves")
+parser.add_argument("--scene", type=str, default="001_resin_purification_pilot",
+                    help="Scene ID (001_resin_purification_pilot or 002_multistory_batch_distillation_plant)")
+parser.add_argument("--usd", type=str, default=None, help="Path to plant_isaac.usd (default: downloads/scenes/<scene>/plant_isaac.usd)")
+parser.add_argument("--target-valve", type=str, default=None, help="Valve tag from <scene_prefix>_humanoid_valve_tasks.json (default: first Tier-1 starter)")
+parser.add_argument("--all-tier1", action="store_true", help="Mount articulated valves on all Tier-1 starter valves of the scene")
 parser.add_argument("--valve-usd", type=str, default=None, help="Optional Rusty Valve articulated USD asset path")
 parser.add_argument("--damping", type=float, default=2.5, help="Revolute joint damping (N*m*s/rad) for built-in lever")
 parser.add_argument("--spawn-g1", action="store_true", help="Spawn official NVIDIA Isaac Sim Unitree G1 facing target valve")
@@ -99,11 +100,14 @@ def create_builtin_articulated_lever(stage, parent_path: str, pos_xyz: tuple[flo
 
 
 def main() -> None:
-    usd_path = Path(args.usd).resolve()
+    usd_path = Path(args.usd).resolve() if args.usd else (REPO_ROOT / "downloads" / "scenes" / args.scene / "plant_isaac.usd")
+    TASKS_JSON = REPO_ROOT / "training" / "configs" / f"{args.scene.split('_')[0]}_humanoid_valve_tasks.json"
     assert usd_path.exists(), f"USD not found: {usd_path}. Run scripts/download_scene.py first."
 
     task_doc = json.loads(TASKS_JSON.read_text(encoding="utf-8"))
     by_tag = {t["valve_tag"]: t for t in task_doc["tasks"]}
+    if args.target_valve is None:
+        args.target_valve = task_doc["tier1_recommended_starters"][0]
     if args.target_valve not in by_tag:
         raise ValueError(f"Unknown floor valve '{args.target_valve}'. Tier-1 starters: {task_doc['tier1_recommended_starters']}")
 
@@ -136,11 +140,12 @@ def main() -> None:
 
     # Spawn Unitree G1 humanoid facing the primary target valve
     primary = by_tag[args.target_valve]
-    sx, sy, _ = primary["recommended_stand_zup_m"]
+    sx, sy, sz = primary["recommended_stand_zup_m"]
+    pelvis_z = sz + 0.78   # G1 pelvis height above the local floor slab (1F/2F/3F)
     yaw = primary["recommended_stand_yaw_deg"]
-    print(f"\n[Chemscape] Recommended Humanoid Stance for {args.target_valve} ({primary['description']}):")
+    print(f"\n[Chemscape] Recommended Humanoid Stance for {args.target_valve} ({primary.get('description') or primary.get('pipeline', '')}):")
     print(f"  • Valve Pose (Z-up):  {primary['valve_pos_zup_m']} (height +{primary['ergonomic_height_m']:.2f} m)")
-    print(f"  • Stand Pose (Z-up):  ({sx:.3f}, {sy:.3f}, 0.78) | yaw = {yaw:.1f}° | clearance = {primary['stand_clearance_m']:.2f} m")
+    print(f"  • Stand Pose (Z-up):  ({sx:.3f}, {sy:.3f}, {pelvis_z:.2f}) | yaw = {yaw:.1f}° | clearance = {primary['stand_clearance_m']:.2f} m")
 
     if args.spawn_g1:
         assets_root = get_assets_root_path()
@@ -155,9 +160,9 @@ def main() -> None:
                 if prim.IsValid():
                     xf = UsdGeom.Xformable(prim)
                     xf.ClearXformOpOrder()
-                    xf.AddTranslateOp().Set(Gf.Vec3d(sx, sy, 0.78))
+                    xf.AddTranslateOp().Set(Gf.Vec3d(sx, sy, pelvis_z))
                     xf.AddRotateZOp().Set(yaw)
-                print(f"[Chemscape] Spawned Unitree G1 at ({sx:.2f}, {sy:.2f}, 0.78) facing {args.target_valve}!")
+                print(f"[Chemscape] Spawned Unitree G1 at ({sx:.2f}, {sy:.2f}, {pelvis_z:.2f}) facing {args.target_valve}!")
             except Exception as exc:
                 print(f"[Chemscape] Could not auto-spawn Unitree G1 from {g1_url}: {exc}")
 
