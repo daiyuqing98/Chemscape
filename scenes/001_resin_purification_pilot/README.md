@@ -8,7 +8,7 @@
 
 ## Robot Training Overview
 
-Synthesized directly from a real 2D industrial P&ID into a realistic, physics-ready **virtual chemical plant workshop** engineered for training **humanoid robots** (loco-manipulation & valve turning) and **industrial inspection robots** (quadrupeds & AMRs performing autonomous patrol, SLAM, and instrument reading):
+Synthesized directly from a real 2D industrial P&ID into a realistic, physics-ready **virtual chemical plant workshop** engineered for training **industrial inspection robots** (quadrupeds & AMRs performing autonomous patrol, SLAM, obstacle avoidance, and instrument reading):
 
 - **Core Process Skid (`X: 0–12.6 m`)**:
   - Process Water IBC (`U001`), Elevated Dissolving Tank (`A001`) with `+1.00 m` steel charging platform (`PLT1`)
@@ -19,17 +19,15 @@ Synthesized directly from a real 2D industrial P&ID into a realistic, physics-re
 - **Downstream Battery-Limit Zone (`X: 12.6–17.0 m`)**:
   - Distillation Vessel (`A006`), Washing Vessel (`A007`), AODD Pump (`PD003`), Bag Filter (`BFB`), and Purified Product Outlet (`PROD`)
 
-## Humanoid & Inspection Robot Affordances
+## Inspection Robot Affordances & Plant Geometry
 
 | Property | Value | Training Use Case |
 | :--- | :--- | :--- |
-| **Main Walkway Clear Width** | `≥ 1.25 m` | Inspection patrol & SLAM for Unitree Go2, Spot, ANYmal, Nova Carter, G1/H1 |
-| **Portal Pipe-Bridge Headroom** | `+2.36 m` (`≥ 2.20 m` spec) | Safe full-height passage for humanoid & quadruped robots under `GNT2` / `GNT4` |
+| **Main Walkway Clear Width** | `≥ 1.25 m` | Inspection patrol & SLAM for Unitree Go2, Spot, ANYmal, Nova Carter |
+| **Portal Pipe-Bridge Headroom** | `+2.36 m` (`≥ 2.20 m` spec) | Safe full-height passage for inspection robots & mast-mounted LiDAR/PTZ under `GNT2` / `GNT4` |
 | **Ceiling Hanger Rods** | `0` | Clean floor-mounted gantries (`4`), stanchions (`35`), wall bracket (`1`) |
 | **Static Physics Colliders** | `361` (`UsdPhysics.CollisionAPI`) | Contact-accurate locomotion, obstacle avoidance & LiDAR/depth raycasting |
-| **Manual Valve Workspace** | `23/23` within `0.7–1.6 m` | Humanoid whole-body reaching & manual valve turning (drop-in Rusty Valve anchors) |
-| **Platform Valve Reach** | `≤ 400 mm` from platform edge | Safe humanoid manipulation from grated platforms without over-reaching |
-| **Adjacent Valve Clearance** | `≥ 100 mm` | Collision-free end-effector / dexterous hand approach around valve handles |
+| **Inline Valves & Instruments** | `30` (`23` manual ball valves + `7` instruments/fittings) | Exact Z-up coordinates & ergonomic height metadata in `valve_anchors.json` |
 | **Visual Inspection Targets** | `3` glass rotameters (`FI-1`–`FI-3`) + spill bund | Vision-language inspection & gauge reading along patrol routes |
 
 ## OpenUSD Stage Hierarchy (`plant_isaac.usd`)

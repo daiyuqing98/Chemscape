@@ -49,10 +49,7 @@ Every number below comes from a per-floor occupancy-grid analysis (5 cm cells; e
 | **Walkable floors** | `3` solid slabs + 1 OSHA/GB walkable dog-leg staircase (`28.3°` 1F→2F / `27.1°` 2F→3F, `1.58 m` clear flight width) | `14` solid closed-riser steps per flight (`15.0 cm` / `14.3 cm` risers × `27.9 cm` treads), `1.20 m` solid intermediate landing, flush slab-to-stair nosing, baked-in anti-slip `UsdPhysics.MaterialAPI` (`μ = 1.0`) |
 | **Central walkway** | `3.25 m` min clear width, `≥ 2.20 m` headroom | **1F: continuous.** **2F / 3F:** the railed equipment hoistway (`x 12.40–14.80 m`) interrupts the walkway; robots bypass it through the south bay |
 | **Static physics colliders** | `956` (`UsdPhysics.CollisionAPI`, triangle mesh) | Contact-accurate locomotion & LiDAR raycasting |
-| **Inline valves & instruments** | `50` total: `27` ball, `8` gate, `8` control, `4` check, `3` rotameters (`21` on 1F, `19` on 2F, `10` on 3F) | Ball / gate / control = `43` operable valves |
-| **Humanoid-operable from the floor** | **`23`** valves with a verified standing pose (`14` on 1F, `7` on 2F, `2` on 3F) | See `training/configs/002_humanoid_valve_tasks.json` |
-| **Chainwheel-operated** | `9` valves (`+1.86 m` to `+3.68 m` above slab) | Chainwheel drop modelled; suitable for chain-pull manipulation tasks |
-| **Rear-access only** | `11` valves (3F reactor-top solvent & dryer vacuum valves, 2F thermal-oil control valves) | Within reach height, but no collision-free standing pose is connected to the walkways. Flagged `access = rear_access_unverified` |
+| **Inline valves & instruments** | `50` total: `27` ball, `8` gate, `8` control, `4` check, `3` rotameters (`21` on 1F, `19` on 2F, `10` on 3F) | Structured Z-up coordinates & floor metadata exported in `valve_anchors.json` |
 | **Inspection-only targets** | `4` check valves + `3` eye-level rotameters (`FI-201`, `FI-CRU1`, `FI-SLV1`), plus pressure / vacuum / level gauges and `BUND1` | Vision-language gauge reading & leak inspection |
 | **Piping integrity** | `117` pipelines (`593.3 m`, `187` R=1.5D elbows), `141/141` closed nozzles | `0` clashes with columns, beams, rooms, stairs, showers or equipment (min pipe-to-pipe outer gap `33 mm` incl. insulation) |
 
@@ -78,7 +75,6 @@ Scene `002_multistory_batch_distillation_plant` has been **end-to-end physics-ve
 ### Training Configs
 
 - [`training/configs/002_inspection_waypoints.json`](../../training/configs/002_inspection_waypoints.json): `24` collision-checked Go2 / Spot / Carter patrol waypoints across 1F → 2F → 3F (min clearance `≥ 0.42 m`, connected through the verified walkable staircase).
-- [`training/configs/002_humanoid_valve_tasks.json`](../../training/configs/002_humanoid_valve_tasks.json): `23` geometry-verified humanoid standing poses (position + yaw facing the valve) for every floor-operable valve, each with clearance and difficulty tier.
 - [`training/go2_inspection/train_go2_stairs.py`](../../training/go2_inspection/train_go2_stairs.py) & [`training/go2_inspection/eval_scene002_stairs.py`](../../training/go2_inspection/eval_scene002_stairs.py): Reproducible Isaac Lab stair-policy training and full 51-waypoint Scene 002 USD verification scripts.
 
 ---

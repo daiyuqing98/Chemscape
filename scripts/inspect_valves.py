@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inspect robot-reachable SE(3) valve and instrument anchors for any Chemscape scene (no Isaac Sim required)."""
+"""Inspect SE(3) inline valve and instrument anchors for any Chemscape scene (no Isaac Sim required)."""
 import argparse
 import json
 from pathlib import Path
@@ -8,7 +8,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Inspect valve manipulation anchors for a Chemscape scene")
+    parser = argparse.ArgumentParser(description="Inspect inline valve and instrument anchors for a Chemscape scene")
     parser.add_argument("--scene", type=str, default="001_resin_purification_pilot", help="Scene ID")
     parser.add_argument(
         "--kind",

@@ -5,7 +5,6 @@
   "github_repo": "https://github.com/daiyuqing98/Chemscape",
   "hf_dataset_repo": "CC199398/Chemscape",
   "hf_space_url": "https://huggingface.co/spaces/CC199398/Chemscape",
-  "companion_project": "https://github.com/rusty-valve/rusty-valve",
   "scenes": [
     {
       "id": "001_resin_purification_pilot",
@@ -84,10 +83,7 @@
         "total_pipe_length_m": 593.3,
         "physics_colliders": 956,
         "collisions": 0,
-        "code_audit_score": 100.0,
-        "humanoid_verified_valves": 23,
-        "chainwheel_valves": 9,
-        "rear_access_valves": 11
+        "code_audit_score": 100.0
       },
       "robot_navigation": {
         "main_aisle_width_m": 3.25,
@@ -121,8 +117,7 @@
         "preview_f1_png": "scenes/002_multistory_batch_distillation_plant/preview_f1_vacuum.png"
       },
       "training_configs": {
-        "inspection_waypoints": "training/configs/002_inspection_waypoints.json",
-        "humanoid_valve_tasks": "training/configs/002_humanoid_valve_tasks.json"
+        "inspection_waypoints": "training/configs/002_inspection_waypoints.json"
       }
     }
   ]
