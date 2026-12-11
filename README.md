@@ -6,6 +6,7 @@
 
 *Procedural P&ID-to-3D Scene Generator & Open-Source Simulation-Ready Chemical Workshops (OpenUSD · NVIDIA Isaac Sim · glTF 2.0)*
 
+[![DeepSynth](https://img.shields.io/badge/DeepSynth-HF%20Organization-1e40af.svg?style=flat-square)](https://huggingface.co/Deep-Synth)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0ea5e9.svg?style=flat-square)](LICENSE)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-CC199398%2FChemscape-1d4ed8.svg?style=flat-square)](https://huggingface.co/datasets/CC199398/Chemscape)
 [![Live 3D Viewer](https://img.shields.io/badge/%F0%9F%A4%97%20Space-Interactive%203D%20Viewer-0284c7.svg?style=flat-square)](https://huggingface.co/spaces/CC199398/Chemscape)
@@ -17,6 +18,8 @@
 </p>
 
 </div>
+
+> **Part of [DeepSynth](https://huggingface.co/Deep-Synth)** — Chemscape focuses on standards-compliant chemical plant scene generation. For contact-rich interactive valve models (with torque/resistance curves), manipulation benchmarks, and robot exams, see our sister project **[Rusty Valve](https://github.com/rusty-valve/rusty-valve)**.
 
 ---
 
