@@ -33,7 +33,7 @@ parser.add_argument("--usd", type=str, required=True, help="Path to Scene 002 pl
 parser.add_argument("--checkpoint", type=str, required=True, help="Path to trained athletic stair policy_actor.pt")
 parser.add_argument("--out_dir", type=str, default="/workspace/go2_scene002_rtx_v2")
 parser.add_argument("--max_steps", type=int, default=12000, help="Max 50 Hz policy steps")
-parser.add_argument("--spp", type=int, default=8, help="RTX PathTracing samples per pixel")
+parser.add_argument("--spp", type=int, default=6, help="RTX PathTracing samples per pixel (6 spp + OptiX temporal denoiser @ 25Hz = crisp 1080p)")
 parser.add_argument("--dry_run", action="store_true", help="Physics-only verification without RTX rendering")
 parser.add_argument("--snapshot_only", action="store_true", help="Fast ~2-min 10-angle PathTracing audit sheet before full video")
 AppLauncher.add_app_launcher_args(parser)
@@ -763,7 +763,8 @@ def main():
                         print(f"  [SNAP] Captured {k}", flush=True)
             continue
 
-        # Full 1080p RTX PathTracing video capture (punchy pacing, 0 blank stair frames)
+        # Native 25 Hz (step % 2 == 0) capture -> 25 FPS playback = EXACT 1.00x real-time constant speed!
+        # Zero speed-up, zero variable timelapse jumps, silky-smooth OptiX temporal denoising.
         in_stairwell = (rx >= 17.55) and ("stair" in wstage or rx >= 18.0)
         is_highlight_floor = (
             (wstage == "1F_patrol")
@@ -771,8 +772,8 @@ def main():
             or (wstage == "3F_patrol" and rx < 11.8 and ry > 3.6)
             or (wstage == "1F_finish")
         )
-        want_front = (step % 4 == 0) if (in_stairwell or is_highlight_floor) else (step % 10 == 0)
-        want_stair = in_stairwell and (step % 4 == 0)
+        want_front = (step % 2 == 0)
+        want_stair = in_stairwell and (step % 2 == 0)
 
         if want_front or want_stair:
             f_eye, f_tgt = compute_front34_pose(rx, ry, rz, yaw, wstage)
@@ -782,8 +783,8 @@ def main():
                 front_eye_smooth = f_eye.copy()
                 front_tgt_smooth = f_tgt.copy()
             else:
-                front_eye_smooth = 0.78 * front_eye_smooth + 0.22 * f_eye
-                front_tgt_smooth = 0.75 * front_tgt_smooth + 0.25 * f_tgt
+                front_eye_smooth = 0.88 * front_eye_smooth + 0.12 * f_eye
+                front_tgt_smooth = 0.85 * front_tgt_smooth + 0.15 * f_tgt
             last_front_region = cur_f_reg
             cam_front.set_world_poses_from_view(
                 eyes=torch.tensor([front_eye_smooth.tolist()], device=device),
@@ -799,8 +800,8 @@ def main():
                     stair_eye_smooth = s_eye.copy()
                     stair_tgt_smooth = s_tgt.copy()
                 else:
-                    stair_eye_smooth = 0.85 * stair_eye_smooth + 0.15 * s_eye
-                    stair_tgt_smooth = 0.75 * stair_tgt_smooth + 0.25 * s_tgt
+                    stair_eye_smooth = 0.90 * stair_eye_smooth + 0.10 * s_eye
+                    stair_tgt_smooth = 0.85 * stair_tgt_smooth + 0.15 * s_tgt
                 last_stair_zone = s_zone
                 cam_stair.set_world_poses_from_view(
                     eyes=torch.tensor([stair_eye_smooth.tolist()], device=device),
@@ -813,7 +814,7 @@ def main():
             sim.render()
 
             if want_front:
-                cam_front.update(dt * decimation * 4)
+                cam_front.update(dt * decimation * 2)
                 rgb_f = cam_front.data.output["rgb"][0, :, :, :3].cpu().numpy().astype(np.uint8)
                 stage_map = {
                     "1F_patrol": ("1F Vacuum Station Patrol", f"EL +0.00 m  |  Torso Z = {rz:.2f} m"),
@@ -843,7 +844,7 @@ def main():
                     hero4["Descend_Front"] = rgb_f.copy()
 
             if want_stair:
-                cam_stair.update(dt * decimation * 4)
+                cam_stair.update(dt * decimation * 2)
                 rgb_s = cam_stair.data.output["rgb"][0, :, :, :3].cpu().numpy().astype(np.uint8)
                 stair_writer.append_data(draw_hud_badge(rgb_s, stair_label, f"Torso Z = {rz:.2f} m  |  t = {step*0.02:.1f} s  |  0 Falls"))
                 frames_stair += 1
