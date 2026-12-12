@@ -3,8 +3,8 @@
   "schema_version": "1.0",
   "license": "MIT",
   "github_repo": "https://github.com/daiyuqing98/Chemscape",
-  "hf_dataset_repo": "CC199398/Chemscape",
-  "hf_space_url": "https://huggingface.co/spaces/CC199398/Chemscape",
+  "hf_dataset_repo": "Deep-Synth/Chemscape",
+  "hf_space_url": "https://huggingface.co/spaces/Deep-Synth/Chemscape",
   "scenes": [
     {
       "id": "001_resin_purification_pilot",

@@ -58,7 +58,7 @@ This spawns **Unitree Go2** at `WP01_MainAisle_Start` (`10.80, 3.30, 0.42`) and 
 
 - Uses `env_spacing = 22.0 m` so 64–256 parallel `17×10 m` chemical workshops tile cleanly with zero cross-environment overlap.
 - `RayCaster` simulates a 3D LiDAR scanning all `361` static `UsdPhysics` colliders; `ContactSensor` penalizes base/thigh collisions with pumps, drums, and steel gantry legs.
-- Pretrained diagonal-trot checkpoint (`model_419.pt`, **95.9% alternation match, 100% survival**) & 1080p RTX videos are hosted on Hugging Face at [`checkpoints/001_go2_diagonal_trot/`](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/001_go2_diagonal_trot).
+- Pretrained diagonal-trot checkpoint (`model_419.pt`, **95.9% alternation match, 100% survival**) & 1080p RTX videos are hosted on Hugging Face at [`checkpoints/001_go2_diagonal_trot/`](https://huggingface.co/datasets/Deep-Synth/Chemscape/tree/main/checkpoints/001_go2_diagonal_trot).
 
 ### 4. Evaluate & Record Video
 
@@ -75,7 +75,7 @@ This spawns **Unitree Go2** at `WP01_MainAisle_Start` (`10.80, 3.30, 0.42`) and 
 Scene `002_multistory_batch_distillation_plant` has been **physics-verified in NVIDIA Isaac Lab 2.1.0** for full three-story Unitree Go2 patrol and dog-leg staircase ascent/descent (`51 / 51` waypoints, `112` steps across `1F → 2F → 3F → 2F → 1F`, `max Z = 8.597 m`, `0` falls, `0.0 N` base contact):
 
 - `configs/002_inspection_waypoints.json`: `24` patrol waypoints on 1F, 2F and 3F (Z includes the floor elevation), with `stair_transitions` pairs for the OSHA/GB-compliant `28.3° / 27.1°` solid closed-riser dog-leg staircase (`15.0 cm / 14.3 cm` risers × `27.9 cm` treads, `1.20 m` landings, baked-in `μ = 1.0` anti-slip `PhysicsMaterial`).
-- **Pretrained Stair Policy & 720p RTX Videos:** Hosted on Hugging Face at [`checkpoints/002_go2_multistory_stairs/`](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/002_go2_multistory_stairs).
+- **Pretrained Stair Policy & 720p RTX Videos:** Hosted on Hugging Face at [`checkpoints/002_go2_multistory_stairs/`](https://huggingface.co/datasets/Deep-Synth/Chemscape/tree/main/checkpoints/002_go2_multistory_stairs).
 
 ```bash
 # 1. Download Scene 002 USD:

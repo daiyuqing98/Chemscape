@@ -21,7 +21,7 @@ def load_index() -> dict:
 
 def main() -> None:
     index = load_index()
-    default_hf_repo = index.get("hf_dataset_repo", "CC199398/Chemscape")
+    default_hf_repo = index.get("hf_dataset_repo", "Deep-Synth/Chemscape")
     released_ids = [s["id"] for s in index["scenes"] if s.get("status") == "released"]
 
     parser = argparse.ArgumentParser(description="Download Chemscape 3D scenes from Hugging Face")
@@ -67,7 +67,7 @@ def main() -> None:
     if not args.repo_id or "/" not in args.repo_id:
         print(
             "[Error] Invalid Hugging Face repo ID.\n"
-            "Pass `--repo-id <owner>/<repo>` (default: CC199398/Chemscape)."
+            "Pass `--repo-id <owner>/<repo>` (default: Deep-Synth/Chemscape)."
         )
         sys.exit(1)
 

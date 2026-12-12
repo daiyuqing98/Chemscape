@@ -8,8 +8,8 @@
 
 [![DeepSynth](https://img.shields.io/badge/DeepSynth-HF%20Organization-1e40af.svg?style=flat-square)](https://huggingface.co/Deep-Synth)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0ea5e9.svg?style=flat-square)](LICENSE)
-[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-CC199398%2FChemscape-1d4ed8.svg?style=flat-square)](https://huggingface.co/datasets/CC199398/Chemscape)
-[![Live 3D Viewer](https://img.shields.io/badge/%F0%9F%A4%97%20Space-Interactive%203D%20Viewer-0284c7.svg?style=flat-square)](https://huggingface.co/spaces/CC199398/Chemscape)
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Deep-Synth%2FChemscape-1d4ed8.svg?style=flat-square)](https://huggingface.co/datasets/Deep-Synth/Chemscape)
+[![Live 3D Viewer](https://img.shields.io/badge/%F0%9F%A4%97%20Space-Interactive%203D%20Viewer-0284c7.svg?style=flat-square)](https://huggingface.co/spaces/Deep-Synth/Chemscape)
 [![Released Scenes](https://img.shields.io/badge/Released%20Workshops-2%20Scenes%20(001%20%26%20002)-0284c7.svg?style=flat-square)](#-released-virtual-chemical-workshops-2-scenes)
 [![Isaac Sim](https://img.shields.io/badge/NVIDIA%20Isaac%20Sim-4.2%20%7C%204.5%20%7C%205.0+-0369a1.svg?style=flat-square)](#-quick-start-nvidia-isaac-sim)
 
@@ -40,7 +40,7 @@ Chemscape currently ships **2 complete, code-audited virtual chemical plant scen
 
 ## Released Virtual Chemical Workshops (2 Scenes)
 
-Large 3D assets (`.usd`, `.glb`) and pretrained checkpoints are hosted on [Hugging Face Datasets (`CC199398/Chemscape`)](https://huggingface.co/datasets/CC199398/Chemscape) to keep this GitHub repository lightweight and fast to clone.
+Large 3D assets (`.usd`, `.glb`) and pretrained checkpoints are hosted on [Hugging Face Datasets (`Deep-Synth/Chemscape`)](https://huggingface.co/datasets/Deep-Synth/Chemscape) to keep this GitHub repository lightweight and fast to clone.
 
 | Scene ID | Virtual Chemical Workshop | Stories | Footprint (m) | Equipment | Pipelines | Valve & Instrument Anchors | Physics Colliders | Code Audit | Status |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -50,7 +50,7 @@ Large 3D assets (`.usd`, `.glb`) and pretrained checkpoints are hosted on [Huggi
 | `004_bio_desulfurization_tower` | Biogas Desulfurization & Scrubber Workshop | `1F` | — | — | — | — | — | — | 🔜 Upcoming |
 | `005_rto_thermal_oxidizer` | Regenerative Thermal Oxidizer (3-Chamber RTO) | `1F` | — | — | — | — | — | — | 🔜 Upcoming |
 
-> **Inspect both workshops in your browser (zero install):** Open the interactive [Chemscape 3D Viewer Space](https://huggingface.co/spaces/CC199398/Chemscape) and switch between **Scene 001** and **Scene 002** (with 1F / 2F / 3F floor slicing) to inspect every equipment unit, pipeline service, valve/instrument Z-up coordinate, and engineering code audit.
+> **Inspect both workshops in your browser (zero install):** Open the interactive [Chemscape 3D Viewer Space](https://huggingface.co/spaces/Deep-Synth/Chemscape) and switch between **Scene 001** and **Scene 002** (with 1F / 2F / 3F floor slicing) to inspect every equipment unit, pipeline service, valve/instrument Z-up coordinate, and engineering code audit.
 
 ### Visual Gallery: Scene 001 vs. Scene 002
 
@@ -83,7 +83,7 @@ Using a stair-capable **industrial inspection Unitree Go2** (equipped with ChemS
 
 - **Full Round-Trip 3-Story Mission**: **`51 / 51` waypoints (`100.0%`)** across `1F Patrol → 1F→2F Climb → 2F Rake Dryers (Hoistway Bypass) → 2F→3F Climb → 3F Reactor Deck → 3F→2F→1F Descent` (`187.6 s` sim time)
 - **Athletic Stair-Climbing & Descent Posture**: **`112` consecutive solid stair steps** (`56` ascending + `56` descending, `16.4 m` cumulative elevation `Z = 0.0 → 4.2 → 8.2 → 4.2 → 0.0 m`, peak torso `Z = 8.59 m`) + **`4` × `180°` landing U-turns** · **`3.24°`** mean hip abduction on stairs (tucked, zero-splay upright gait) · **`0` falls** · **`0.0 N` peak base contact**
-- **Pretrained Stair Checkpoint & 1080p RTX Path-Traced Videos**: Hosted on [Hugging Face (`checkpoints/002_go2_multistory_stairs/`)](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/002_go2_multistory_stairs) (zero-blank stair highlights + smooth front-3/4 patrol movies)
+- **Pretrained Stair Checkpoint & 1080p RTX Path-Traced Videos**: Hosted on [Hugging Face (`checkpoints/002_go2_multistory_stairs/`)](https://huggingface.co/datasets/Deep-Synth/Chemscape/tree/main/checkpoints/002_go2_multistory_stairs) (zero-blank stair highlights + smooth front-3/4 patrol movies)
 
 <p align="center">
   <img src="assets/002_go2_stairs_rtx.gif" alt="Unitree Go2 Climbing and Descending Scene 002 Dog-Leg Industrial Stairs (1080p RTX Path Tracing)" width="88%">
@@ -103,7 +103,7 @@ Trained an **industrial inspection Unitree Go2** (3D LiDAR + dual-lens optical/t
 
 - **Diagonal Trot Alternation Match**: **`95.9%`** (`FL+RR` alternating crisply with `FR+RL` at `10.0–10.8 cm` peak swing foot clearance, zero floor skating)
 - **Upright Industrial Posture**: **`0.37–0.39 m`** steady torso height · **`100.0%` episode survival** (`1000 / 1000` steps) · **`0` collisions** passing beneath the `+2.36 m` portal pipe bridge (`GNT2`)
-- **Pretrained Checkpoint & 1080p RTX Videos**: Hosted on [Hugging Face (`checkpoints/001_go2_diagonal_trot/`)](https://huggingface.co/datasets/CC199398/Chemscape/tree/main/checkpoints/001_go2_diagonal_trot)
+- **Pretrained Checkpoint & 1080p RTX Videos**: Hosted on [Hugging Face (`checkpoints/001_go2_diagonal_trot/`)](https://huggingface.co/datasets/Deep-Synth/Chemscape/tree/main/checkpoints/001_go2_diagonal_trot)
 
 <p align="center">
   <img src="assets/001_go2_trot_patrol_rtx.gif" alt="Trained Unitree Go2 Industrial Inspection Patrol in Chemscape (NVIDIA Isaac Sim RTX)" width="88%">
@@ -267,7 +267,7 @@ If you use **Chemscape** in industrial inspection robotics, multi-story navigati
   author       = {Dai, Yuqing and Chemscape Contributors},
   year         = {2026},
   howpublished = {\url{https://github.com/daiyuqing98/Chemscape}},
-  note         = {Dataset hosted at https://huggingface.co/datasets/CC199398/Chemscape}
+  note         = {Dataset hosted at https://huggingface.co/datasets/Deep-Synth/Chemscape}
 }
 ```
 
